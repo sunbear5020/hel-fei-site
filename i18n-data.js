@@ -1122,10 +1122,10 @@ window.FEI_I18N_DATA = {
       "ja": "都市の森・森林癒し環境",
       "zh": "城市森林·森林疗愈环境"
     },
-    "고대 향의 역사와 후각 과학을 연결해 맞춤 향수 추천과 DIY 조향 가이드를 제공하고, AI로 새로운 향료 분자와 배합을 탐색하는 플랫폼입니다.": {
-      "en": "A platform that connects the history of ancient aromas with olfactory science to offer personalised fragrance recommendations and DIY blending guides, and explores new fragrance molecules and blends with AI.",
-      "ja": "古代の香りの歴史と嗅覚科学をつなぎ、パーソナルな香水の推薦とDIY調香ガイドを提供し、AIで新たな香料分子と配合を探るプラットフォームです。",
-      "zh": "连接古代香史与嗅觉科学，提供个性化香水推荐与DIY调香指南，并以AI探索新香料分子与配方的平台。"
+    "고대 향의 역사와 후각 과학을 연결해 맞춤 향수 추천과 DIY 조향 가이드를 제공하고, GC-MS 조성표를 공개 분자 라이브러리에 매칭해 배합으로 재구성하며, AI로 새로운 향료 분자와 배합을 탐색하는 플랫폼입니다. v0.3은 매칭 커버리지와 미매칭 성분을 그대로 보여 주고, 조성 재구성·안전 상한·노트 균형 진단을 한 흐름으로 잇습니다.": {
+      "en": "A platform that connects the history of ancient aromas with olfactory science to offer personalised fragrance recommendations and DIY blending guides, matches a GC-MS composition table against a public molecule library and rebuilds it as a blend, and explores new fragrance molecules and blends with AI. v0.3 reports match coverage and unmatched peaks as they are, and carries the reconstruction into the safety gate and a note-balance diagnosis in one flow.",
+      "ja": "古代の香りの歴史と嗅覚科学をつなぎ、パーソナルな香水の推薦とDIY調香ガイドを提供、GC-MSの組成表を公開分子ライブラリに照合して配合へ再構成し、AIで新たな香料分子と配合を探るプラットフォームです。v0.3はマッチングのカバレッジと未マッチ成分をそのまま示し、組成の再構成・安全上限・ノートバランス診断を一つの流れにつなぎます。",
+      "zh": "连接古代香史与嗅觉科学，提供个性化香水推荐与DIY调香指南，将GC-MS组成表与公开分子库比对并重构为配方，并以AI探索新香料分子与配方的平台。v0.3如实呈现匹配覆盖率与未匹配成分，并把组成重构、安全上限与香调平衡诊断串成一条流程。"
     },
     "구성 모듈": {
       "en": "Modules",
@@ -1142,10 +1142,10 @@ window.FEI_I18N_DATA = {
       "ja": "提供機能",
       "zh": "功能"
     },
-    "맞춤 향수 추천 · DIY 조향 가이드 · 분자 탐색": {
-      "en": "Personalised fragrance recommendations · DIY blending guides · molecular exploration",
-      "ja": "パーソナル香水の推薦・DIY調香ガイド・分子探索",
-      "zh": "个性化香水推荐·DIY调香指南·分子探索"
+    "맞춤 향수 추천 · DIY 조향 가이드 · GC-MS 조성 분석 · 분자 탐색": {
+      "en": "Personalised recommendations · DIY blending guides · GC-MS composition analysis · molecular exploration",
+      "ja": "パーソナル香水の推薦・DIY調香ガイド・GC-MS組成分析・分子探索",
+      "zh": "个性化香水推荐·DIY调香指南·GC-MS组成分析·分子探索"
     },
     "Tobii에서 내보낸 원자료를 정제해 응시(Fixation) · 도약(Saccade) · 관심영역(AOI)을 정량분석하고, 히트맵과 스캔패스로 시각화하며, AI로 자연·인공 환경요소를 분할하는 연구용 독립 분석 소프트웨어입니다. From Gaze Data to Visual Intelligence.": {
       "en": "A standalone research tool that cleans raw data exported from Tobii, quantifies fixations, saccades and areas of interest, visualises them as heatmaps and scanpaths, and uses AI to segment natural and built environmental elements. From Gaze Data to Visual Intelligence.",
