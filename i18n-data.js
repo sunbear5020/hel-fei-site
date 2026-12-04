@@ -1147,10 +1147,15 @@ window.FEI_I18N_DATA = {
       "ja": "パーソナル香水の推薦・DIY調香ガイド・GC-MS組成分析・分子探索",
       "zh": "个性化香水推荐·DIY调香指南·GC-MS组成分析·分子探索"
     },
-    "Tobii에서 내보낸 원자료를 정제해 응시(Fixation) · 도약(Saccade) · 관심영역(AOI)을 정량분석하고, 히트맵과 스캔패스로 시각화하며, AI로 자연·인공 환경요소를 분할하는 연구용 독립 분석 소프트웨어입니다. From Gaze Data to Visual Intelligence.": {
-      "en": "A standalone research tool that cleans raw data exported from Tobii, quantifies fixations, saccades and areas of interest, visualises them as heatmaps and scanpaths, and uses AI to segment natural and built environmental elements. From Gaze Data to Visual Intelligence.",
-      "ja": "Tobiiから書き出した原資料を整え、注視（Fixation）・サッケード（Saccade）・関心領域（AOI）を定量分析し、ヒートマップとスキャンパスで可視化、さらにAIで自然物・人工物の環境要素を分割する研究用の独立分析ソフトウェアです。From Gaze Data to Visual Intelligence.",
-      "zh": "对Tobii导出的原始资料进行清洗，定量分析注视（Fixation）·眼跳（Saccade）·兴趣区（AOI），以热力图与扫描路径可视化，并用AI分割自然与人工环境要素的研究用独立分析软件。From Gaze Data to Visual Intelligence."
+    "Tobii에서 내보낸 원자료를 정제해 응시(Fixation) · 도약(Saccade) · 관심영역(AOI)을 정량분석하고, 히트맵과 스캔패스로 시각화하며, AI로 자연·인공 환경요소를 분할하는 연구용 독립 분석 소프트웨어입니다. v0.3은 Ambient/Focal K-계수와 시간창 분석으로 시청 중 주의 모드의 변화를 보여 주고, BCEA·NNI·스캔패스 유사도로 시선의 분산과 피험자 간 일치도를 함께 보고합니다. From Gaze Data to Visual Intelligence.": {
+      "en": "A standalone research tool that cleans raw data exported from Tobii, quantifies fixations, saccades and areas of interest, visualises them as heatmaps and scanpaths, and uses AI to segment natural and built environmental elements. v0.3 tracks how attention shifts while viewing through the Ambient/Focal coefficient K and time-bin analysis, and reports gaze dispersion together with inter-subject agreement through BCEA, NNI and scanpath similarity. From Gaze Data to Visual Intelligence.",
+      "ja": "Tobiiから書き出した原資料を整え、注視（Fixation）・サッケード（Saccade）・関心領域（AOI）を定量分析し、ヒートマップとスキャンパスで可視化、さらにAIで自然物・人工物の環境要素を分割する研究用の独立分析ソフトウェアです。v0.3はAmbient/FocalのK係数と時間窓分析で視聴中の注意モードの変化を示し、BCEA・NNI・スキャンパス類似度で視線の分散と被験者間の一致度を併せて報告します。From Gaze Data to Visual Intelligence.",
+      "zh": "对Tobii导出的原始资料进行清洗，定量分析注视（Fixation）·眼跳（Saccade）·兴趣区（AOI），以热力图与扫描路径可视化，并用AI分割自然与人工环境要素的研究用独立分析软件。v0.3以Ambient/Focal K系数与时间窗分析呈现观看过程中注意模式的转变，并以BCEA·NNI·扫描路径相似度同时报告视线分散与受试者间一致度。From Gaze Data to Visual Intelligence."
+    },
+    "응시·도약·AOI 분석 · Ambient/Focal K · BCEA·NNI·스캔패스 유사도": {
+      "en": "Fixation, saccade and AOI analysis · Ambient/Focal K · BCEA, NNI and scanpath similarity",
+      "ja": "注視・サッケード・AOI分析 · Ambient/Focal K · BCEA・NNI・スキャンパス類似度",
+      "zh": "注视·眼跳·AOI分析 · Ambient/Focal K · BCEA·NNI·扫描路径相似度"
     },
     "입력 자료": {
       "en": "Input data",
