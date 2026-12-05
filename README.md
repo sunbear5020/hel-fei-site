@@ -180,8 +180,10 @@ python3 tools/build_i18n.py --check   # 번역 없는 국문 문자열 확인 �
 
 ## 논문 목록·피인용 수 자동 갱신 (월 1회)
 
-`.github/workflows/update-publications.yml`이 매월 1일 06:00 KST에
-`tools/update_publications.py`를 실행합니다.
+워크플로 정의는 `.github/update-publications.yml.template`에 있습니다. GitHub App의
+`workflows` 권한 제한으로 `.github/workflows/`에 바로 푸시할 수 없어 템플릿으로 두었습니다.
+GitHub 웹에서 이 파일을 `.github/workflows/update-publications.yml`로 옮기면(또는 같은 내용으로
+새 파일을 만들면) 매월 1일 06:00 KST에 `tools/update_publications.py`가 자동 실행됩니다.
 
 - OpenAlex(저자 ORCID `0000-0002-7099-2223`)에서 논문과 피인용 수를 받고, OpenAlex에 없는
   DOI는 Crossref에서 피인용 수를 보완합니다.
