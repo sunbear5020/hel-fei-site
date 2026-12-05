@@ -559,8 +559,8 @@ window.FEI_I18N_DATA = {
     },
     "산림청과 한국산림복지진흥원, 국립산림과학원, 한국연구재단, 그리고 기업·병원·대학과 함께 수행한 연구과제 21건입니다. 최근 4년 과제는 연도를 눌러 골라 보시고, 2023년 이전의 주요 완료 과제는 아래에 함께 모았습니다.": {
       "en": "Twenty-one projects carried out with the Korea Forest Service, the Korea Forest Welfare Institute, the National Institute of Forest Science, the National Research Foundation of Korea, and partners in industry, hospitals and universities. Use the year buttons for the last four years; selected completed projects from before 2023 are gathered below.",
-      "ja": "山林庁、森林福祉振興院、国立山林科学院、韓国研究財団、そして企業・病院・大学とともに進めた研究課題21件です。直近4年の課題は年を押して絞り込めます。2023年以前の主な完了課題は下にまとめています。",
-      "zh": "与山林厅、森林福祉振兴院、国立山林科学院、韩国研究财团以及企业、医院、大学共同完成的21项研究课题。近四年的课题可按年份筛选，2023年以前的主要已完成课题汇总于下方。"
+      "ja": "山林庁、韓国森林福祉振興院、国立山林科学院、韓国研究財団、そして企業・病院・大学とともに進めた研究課題21件です。直近4年の課題は年を押して絞り込めます。2023年以前の主な完了課題は下にまとめています。",
+      "zh": "与山林厅、韩国森林福祉振兴院、国立山林科学院、韩国研究财团以及企业、医院、大学共同完成的21项研究课题。近四年的课题可按年份筛选，2023年以前的主要已完成课题汇总于下方。"
     },
     "2024–2027": {
       "en": "2024–2027",
@@ -654,8 +654,8 @@ window.FEI_I18N_DATA = {
     },
     "산림청 · 한국산림복지진흥원 · 2026": {
       "en": "Korea Forest Service · Korea Forest Welfare Institute · 2026",
-      "ja": "山林庁・森林福祉振興院・2026",
-      "zh": "山林厅·森林福祉振兴院·2026"
+      "ja": "山林庁・韓国森林福祉振興院・2026",
+      "zh": "山林厅·韩国森林福祉振兴院·2026"
     },
     "산림복지 중점사업 효과성 검증 및 지표 표준화": {
       "en": "Validating priority forest welfare programmes and standardizing indicators",
@@ -664,8 +664,8 @@ window.FEI_I18N_DATA = {
     },
     "한국산림복지진흥원 · 2026": {
       "en": "Korea Forest Welfare Institute · 2026",
-      "ja": "森林福祉振興院・2026",
-      "zh": "森林福祉振兴院·2026"
+      "ja": "韓国森林福祉振興院・2026",
+      "zh": "韩国森林福祉振兴院·2026"
     },
     "홍릉숲 경관기능 개선 연구": {
       "en": "Improving landscape function in Hongneung Forest",
@@ -694,8 +694,8 @@ window.FEI_I18N_DATA = {
     },
     "한국산림복지진흥원 · 2025": {
       "en": "Korea Forest Welfare Institute · 2025",
-      "ja": "森林福祉振興院・2025",
-      "zh": "森林福祉振兴院·2025"
+      "ja": "韓国森林福祉振興院・2025",
+      "zh": "韩国森林福祉振兴院·2025"
     },
     "산림복지 역점협력사업 효과성 설문 코딩 및 분석": {
       "en": "Coding and analysis of effectiveness surveys for forest welfare priority partnership programmes",

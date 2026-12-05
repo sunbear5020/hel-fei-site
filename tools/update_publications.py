@@ -396,7 +396,11 @@ def main():
         "matched_dois": sum(1 for doi in site_dois if doi in citations),
         "citations_updated": updated,
         "added": added,
-        "candidates": sorted(candidates, key=lambda c: (c["year"] or 0), reverse=True),
+        "candidates": sorted(
+            [c for c in candidates if c["doi"] not in added],
+            key=lambda c: (c["year"] or 0),
+            reverse=True,
+        ),
         "site_dois_without_citation_source": sorted(
             doi for doi in site_dois if doi not in citations
         ),
