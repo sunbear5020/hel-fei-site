@@ -1,0 +1,164 @@
+{
+  "updated": "2026-12-05",
+  "openalex_works": 47,
+  "site_papers": 50,
+  "site_papers_with_doi": 42,
+  "matched_dois": 42,
+  "citations_updated": 34,
+  "added": [],
+  "candidates": [
+    {
+      "doi": "10.1051/bioconf/202519202006",
+      "title": "Detection of Edible Insect Kolbe (Protaetia brevitarsis seulensis) Powder Adulteration Using FTIR Spectroscopy and Chemometrics: A Regression-Based Analysis",
+      "year": 2025,
+      "cited_by_count": 0,
+      "type": "conference-paper",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.7744/kjoas.510425",
+      "title": "Water stress level classification of sweet potato using infrared thermal imaging and plant growth indicators",
+      "year": 2024,
+      "cited_by_count": 4,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.2166/wpt.2024.235",
+      "title": "Characterization of flowback and produced water from shale oil and gas wells fractured with different levels of recycled water",
+      "year": 2024,
+      "cited_by_count": 2,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.31818/jknst.2024.6.7.2.153",
+      "title": "AI-based Mental Health Analysis and Management Strategies for Military Personnel",
+      "year": 2024,
+      "cited_by_count": 0,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.12998/wjcc.v12.i7.1260",
+      "title": "Effectiveness of sensory integration therapy in children, focusing on Korean children: A systematic review and meta-analysis",
+      "year": 2024,
+      "cited_by_count": 40,
+      "type": "review",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.2139/ssrn.5053558",
+      "title": "Water-Induced Regeneration of Active Acid Sites in Al-Mcm-41-So4 During Continuous Fructose Dehydration",
+      "year": 2024,
+      "cited_by_count": 0,
+      "type": "preprint",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.12998/wjcc.v11.i32.7822",
+      "title": "Analysis of the effectiveness of cognitive rehabilitation for patients with chronic mental illness: A meta-analysis",
+      "year": 2023,
+      "cited_by_count": 5,
+      "type": "review",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.1161/str.54.suppl_1.wmp109",
+      "title": "Abstract WMP109: Aged Maternal Biome Impairs Offspring Health",
+      "year": 2023,
+      "cited_by_count": 0,
+      "type": "conference-abstract",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.1289/isee.2022.p-0906",
+      "title": "Indicators of psychosocial and physiological effects of forest therapy: A systematic review",
+      "year": 2022,
+      "cited_by_count": 0,
+      "type": "conference-abstract",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.24299/kier.2022.351.83",
+      "title": "Effects of Learning Presence and Flow on the Learning Satisfaction of Learner's in a Graduate School of Education Class Utilizing the Metaverse Platform Gather.Town",
+      "year": 2022,
+      "cited_by_count": 8,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.3342/kjorl-hns.2020.00542",
+      "title": "A Case Report of Blepharotosis as a Complication of Endoscopic Sinus Surgery",
+      "year": 2021,
+      "cited_by_count": 0,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.1016/j.jns.2020.116904",
+      "title": "Choroid plexus changes on magnetic resonance imaging in multiple sclerosis and neuromyelitis optica spectrum disorder",
+      "year": 2020,
+      "cited_by_count": 43,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.1212/wnl.94.15_supplement.2263",
+      "title": "Serum biomarkers and patient age in multiple sclerosis and aquaporin-4 antibody-positive neuromyelitis optica spectrum disorders (2263)",
+      "year": 2020,
+      "cited_by_count": 0,
+      "type": "conference-abstract",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.3342/kjorl-hns.2019.00689",
+      "title": "Clinical Comparison of Transoral Removal with Sublingual Gland Preservation versus without Sublingual Gland Preservation versus Submandibular Gland Resection for Proximal Duct Stone of Submandibular Gland: Prospective Study",
+      "year": 2020,
+      "cited_by_count": 0,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.17340/jkna.2019.4.20",
+      "title": "A Successful Stent-Assisted Coil Embolization in a Patient with Oculomotor Palsy Due to Partially Thrombosed-Aneurysm in Cavernous Internal Carotid Artery",
+      "year": 2019,
+      "cited_by_count": 1,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.1007/s12541-019-00055-7",
+      "title": "Comparison of PZT, PZT Based 1–3 Composite and PMN–PT Acoustic Emission Sensors for Glass Fiber Reinforced Plastics",
+      "year": 2019,
+      "cited_by_count": 14,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.17340/jkna.2015.3.8",
+      "title": "Ceftazidime-Induced Nonconvulsive Status Epilepticus",
+      "year": 2015,
+      "cited_by_count": 0,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.17340/jkna.2015.3.15",
+      "title": "Hashimoto's Encephalopathy Presented with Nonspecific Vasogenic Edema in Brain Magnetic Resonance Imaging",
+      "year": 2015,
+      "cited_by_count": 0,
+      "type": "article",
+      "reason": "review-required"
+    },
+    {
+      "doi": "10.1007/s13760-015-0447-7",
+      "title": "Focal persistent inflammation of atopic myelitis: a radiological demonstration",
+      "year": 2015,
+      "cited_by_count": 0,
+      "type": "article",
+      "reason": "review-required"
+    }
+  ],
+  "site_dois_without_citation_source": []
+}

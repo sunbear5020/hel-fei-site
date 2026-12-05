@@ -8,12 +8,18 @@
 <meta name="keywords" content="경상국립대학교, 김건우, 김건우 교수, 경상국립대 김건우, 산림환경자원학과, 환경산림과학부, 인간환경연구실, FEI · HEL, FEI, HEL, 산림치유, 숲결, 산림복지, 산림환경, 미기상, 산림치유 효과, 가명정보 결합, 경상국립대학교 산림환경자원학과 교수" />
 <meta name="author" content="김건우 (Geonwoo Kim), FEI · HEL, Gyeongsang National University" />
 <link rel="canonical" href="https://sunbear5020.github.io/hel-fei-site/" />
+<link rel="alternate" hreflang="ko" href="https://sunbear5020.github.io/hel-fei-site/" />
+<link rel="alternate" hreflang="en" href="https://sunbear5020.github.io/hel-fei-site/?lang=en" />
+<link rel="alternate" hreflang="ja" href="https://sunbear5020.github.io/hel-fei-site/?lang=ja" />
+<link rel="alternate" hreflang="zh-Hans" href="https://sunbear5020.github.io/hel-fei-site/?lang=zh" />
+<link rel="alternate" hreflang="x-default" href="https://sunbear5020.github.io/hel-fei-site/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="FEI · HEL 인간환경연구실 · 경상국립대학교" />
 <meta property="og:title" content="경상국립대학교 김건우 교수 · FEI · HEL 인간환경연구실" />
 <meta property="og:description" content="“인간은 환경의 일부” — 자연에는 공식이 있습니다. 우리는 그 공식을 사람의 건강으로 번역합니다. 경상국립대학교 FEI · HEL 인간환경연구실." />
 <meta property="og:url" content="https://sunbear5020.github.io/hel-fei-site/" />
 <meta property="og:image" content="https://sunbear5020.github.io/hel-fei-site/assets/hero-banner.jpg" />
+<meta property="og:image:secure_url" content="https://sunbear5020.github.io/hel-fei-site/assets/hero-banner.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="3200" />
 <meta property="og:image:height" content="1185" />
@@ -91,7 +97,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@300;400;500&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64" />
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-<link rel="stylesheet" href="style.css?v=20261118g" />
+<link rel="stylesheet" href="style.css?v=20261205a" />
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
@@ -185,7 +191,10 @@
       <!-- hero-art:start -->
       <div class="hero-stage">
         <div class="hero-plate" data-depth="0.4">
-          <img class="hero-photo" src="assets/hero-banner.jpg" width="3200" height="1185" alt="등대와 배낭을 멘 하이커, 날아오르는 새, 사진을 찍는 사람과 자전거를 타는 사람, 나무를 심는 아이, 물가를 걷는 작은 곰과 여우, 순록을 하나의 숲 지형 실루엣으로 겹쳐 놓은 아트워크" decoding="async" fetchpriority="high" />
+          <picture class="hero-picture">
+            <source srcset="assets/hero-banner.webp" type="image/webp" />
+            <img class="hero-photo" src="assets/hero-banner.jpg" width="3200" height="1185" alt="등대와 배낭을 멘 하이커, 날아오르는 새, 사진을 찍는 사람과 자전거를 타는 사람, 나무를 심는 아이, 물가를 걷는 작은 곰과 여우, 순록을 하나의 숲 지형 실루엣으로 겹쳐 놓은 아트워크" decoding="async" fetchpriority="high" />
+          </picture>
         </div>
         <div class="hero-fx" aria-hidden="true">
           <span class="hero-glow" data-depth="0.9"></span>
@@ -591,8 +600,8 @@
           <h3>내 소개글 작성하기</h3>
           <p data-i18n-html="bio-cta-copy">
             이름, 한 줄 소개, 연구 관심사와 키워드, 이메일·링크를 적으면 카드 미리보기와
-            <code>members.js</code> 형식의 JSON이 바로 만들어집니다. JSON을 복사해 파일에 붙이거나
-            메일로 보내면 이 페이지에 실립니다. 작성 시간은 3분이면 충분합니다.
+            <code>members.js</code> 형식의 JSON이 바로 만들어집니다. JSON을 복사해 파일에 붙이거나,
+            GitHub Issue로 제출하거나 메일로 보내면 이 페이지에 실립니다. 작성 시간은 3분이면 충분합니다.
           </p>
         </div>
         <div class="bio-cta-actions">
@@ -854,7 +863,7 @@
         <p class="eyebrow">Research projects</p>
         <h2 class="display">주요 연구과제</h2>
         <p class="section-desc">
-          산림청과 산림복지진흥원, 국립산림과학원, 한국연구재단, 그리고 기업·병원·대학과 함께
+          산림청과 한국산림복지진흥원, 국립산림과학원, 한국연구재단, 그리고 기업·병원·대학과 함께
           수행한 연구과제 21건입니다. 최근 4년 과제는 연도를 눌러 골라 보시고, 2023년 이전의
           주요 완료 과제는 아래에 함께 모았습니다.
         </p>
@@ -862,6 +871,31 @@
 
       <div class="project-wrap reveal">
         <h3 class="subhead">2024–2027 <span class="pub-total">15건</span></h3>
+
+        <div class="pub-search" data-search="projects">
+          <div class="pub-search-bar">
+            <svg class="pub-search-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4 14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <label class="visually-hidden" for="projectSearch">과제 검색</label>
+            <input class="pub-search-input" id="projectSearch" type="search" placeholder="과제명·발주처·키워드로 검색" autocomplete="off" aria-controls="projectItems" />
+            <button class="pub-search-clear" type="button" data-search-clear hidden aria-label="검색어 지우기">
+              <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </button>
+            <span class="pub-search-count" data-search-count aria-live="polite">15건</span>
+          </div>
+          <div class="pub-search-chips" role="group" aria-label="빠른 검색어">
+            <span class="pub-search-chips-label">빠른 검색</span>
+            <button class="pub-chip" type="button" data-search-chip="산림치유">산림치유</button>
+            <button class="pub-chip" type="button" data-search-chip="산림복지">산림복지</button>
+            <button class="pub-chip" type="button" data-search-chip="가상현실">가상현실</button>
+            <button class="pub-chip" type="button" data-search-chip="탄소중립">탄소중립</button>
+            <button class="pub-chip" type="button" data-search-chip="산림청">산림청</button>
+            <button class="pub-chip" type="button" data-search-chip="국립산림과학원">국립산림과학원</button>
+          </div>
+          <p class="pub-empty" data-search-empty hidden>
+            <span class="pub-empty-msg" data-search-empty-msg>조건에 맞는 연구과제가 없습니다.</span>
+            <button class="pub-empty-reset" type="button" data-search-reset>검색 초기화</button>
+          </p>
+        </div>
 
         <div class="pub-filter project-filter" role="group" aria-label="연도별로 연구과제 보기">
           <button class="project-filter-btn is-active" type="button" data-year="all" aria-pressed="true" aria-label="전체 연구과제 15건">전체<span>15</span></button>
@@ -908,7 +942,7 @@
             <span class="project-year">2026</span>
             <div class="project-body">
               <p class="project-title">제3차 산림복지진흥계획 수립 용역</p>
-              <p class="project-meta">산림청 · 산림복지진흥원 · 2026</p>
+              <p class="project-meta">산림청 · 한국산림복지진흥원 · 2026</p>
             </div>
             <span class="project-status is-ongoing">진행 중</span>
           </li>
@@ -916,7 +950,7 @@
             <span class="project-year">2026</span>
             <div class="project-body">
               <p class="project-title">산림복지 중점사업 효과성 검증 및 지표 표준화</p>
-              <p class="project-meta">산림복지진흥원 · 2026</p>
+              <p class="project-meta">한국산림복지진흥원 · 2026</p>
             </div>
             <span class="project-status is-ongoing">진행 중</span>
           </li>
@@ -940,7 +974,7 @@
             <span class="project-year">2025</span>
             <div class="project-body">
               <p class="project-title">산림복지 인프라 현황 분석 및 적정 시설규모 산출 연구용역</p>
-              <p class="project-meta">산림복지진흥원 · 2025</p>
+              <p class="project-meta">한국산림복지진흥원 · 2025</p>
             </div>
             <span class="project-status is-done">완료</span>
           </li>
@@ -948,7 +982,7 @@
             <span class="project-year">2025</span>
             <div class="project-body">
               <p class="project-title">산림복지 역점협력사업 효과성 설문 코딩 및 분석</p>
-              <p class="project-meta">산림복지진흥원 · 2025</p>
+              <p class="project-meta">한국산림복지진흥원 · 2025</p>
             </div>
             <span class="project-status is-done">완료</span>
           </li>
@@ -980,7 +1014,7 @@
             <span class="project-year">2024</span>
             <div class="project-body">
               <p class="project-title">산림치유DB 데이터표준화</p>
-              <p class="project-meta">산림복지진흥원 · 2024</p>
+              <p class="project-meta">한국산림복지진흥원 · 2024</p>
             </div>
             <span class="project-status is-done">완료</span>
           </li>
@@ -1056,8 +1090,8 @@
         <p class="eyebrow">Publications &amp; news</p>
         <h2 class="display">논문과 소식</h2>
         <p class="section-desc">
-          2013년부터 지금까지 연구실이 발표한 논문 50편을 한자리에 모았습니다.
-          연도를 눌러 골라 보실 수 있고, 각 항목은 DOI나 원문으로 연결됩니다.
+          2013년부터 지금까지 연구실이 발표한 논문을 한자리에 모았습니다.
+          연도를 누르거나 검색어로 골라 보실 수 있고, 각 항목은 DOI나 원문으로 연결됩니다.
         </p>
       </header>
 
@@ -1134,6 +1168,31 @@
       <div class="pub-list reveal">
         <h3 class="subhead">전체 논문 <span class="pub-total">50편</span></h3>
 
+        <div class="pub-search" data-search="publications">
+          <div class="pub-search-bar">
+            <svg class="pub-search-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4 14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <label class="visually-hidden" for="pubSearch">논문 검색</label>
+            <input class="pub-search-input" id="pubSearch" type="search" placeholder="제목·저자·저널로 검색" autocomplete="off" aria-controls="pubItems" />
+            <button class="pub-search-clear" type="button" data-search-clear hidden aria-label="검색어 지우기">
+              <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </button>
+            <span class="pub-search-count" data-search-count aria-live="polite">50편</span>
+          </div>
+          <div class="pub-search-chips" role="group" aria-label="빠른 검색어">
+            <span class="pub-search-chips-label">빠른 검색</span>
+            <button class="pub-chip" type="button" data-search-chip="BVOC">BVOC</button>
+            <button class="pub-chip" type="button" data-search-chip="열환경">열환경</button>
+            <button class="pub-chip" type="button" data-search-chip="VR">VR</button>
+            <button class="pub-chip" type="button" data-search-chip="가명정보">가명정보</button>
+            <button class="pub-chip" type="button" data-search-chip="산림치유">산림치유</button>
+            <button class="pub-chip" type="button" data-search-chip="도시숲">도시숲</button>
+          </div>
+          <p class="pub-empty" data-search-empty hidden>
+            <span class="pub-empty-msg" data-search-empty-msg>조건에 맞는 논문이 없습니다.</span>
+            <button class="pub-empty-reset" type="button" data-search-reset>검색 초기화</button>
+          </p>
+        </div>
+
         <div class="pub-filter" role="group" aria-label="연도별로 논문 보기">
           <button class="pub-filter-btn is-active" type="button" data-year="all" aria-pressed="true" aria-label="전체 논문 50편">전체<span>50</span></button>
           <button class="pub-filter-btn" type="button" data-year="2026" aria-pressed="false" aria-label="2026년 6편">2026<span>6</span></button>
@@ -1203,7 +1262,7 @@
   <span class="pub-year">2025</span>
   <div class="pub-body">
     <p class="pub-title">Optimizing season-specific MET for thermal comfort under open and closed urban forest canopies</p>
-    <p class="pub-meta">Song D., Kim S., Park M., Kim C., Song C., Park B.-J., Joung D., Kim G. · <em>Forests</em>, 16(9), 1424</p>
+    <p class="pub-meta">Song D., Kim S., Park M., Kim C., Song C., Park B.-J., Joung D., Kim G. · <em>Forests</em>, 16(9), 1424 <span class="pub-cites">피인용 1</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f16091424" target="_blank" rel="noopener">doi:10.3390/f16091424</a>
   </div>
 </li>
@@ -1211,7 +1270,7 @@
   <span class="pub-year">2025</span>
   <div class="pub-body">
     <p class="pub-title">Thermal conditions modulate urban forest therapy outcomes: a meta-analytic review</p>
-    <p class="pub-meta">Song D., Kim S., Park M., Kim C., Song C., Kim G. · <em>Scientific Reports</em>, 15(1), 39222 <span class="pub-cites">피인용 4</span></p>
+    <p class="pub-meta">Song D., Kim S., Park M., Kim C., Song C., Kim G. · <em>Scientific Reports</em>, 15(1), 39222 <span class="pub-cites">피인용 5</span></p>
     <a class="pub-doi" href="https://doi.org/10.1038/s41598-025-24331-x" target="_blank" rel="noopener">doi:10.1038/s41598-025-24331-x</a>
   </div>
 </li>
@@ -1235,7 +1294,7 @@
   <span class="pub-year">2024</span>
   <div class="pub-body">
     <p class="pub-title">Thermal comfort simulation-based forest management scenarios for forest healing</p>
-    <p class="pub-meta">Song D., Park S., Lee Y., Kim G. · <em>Forests</em>, 15(11), 1859 <span class="pub-cites">피인용 2</span></p>
+    <p class="pub-meta">Song D., Park S., Lee Y., Kim G. · <em>Forests</em>, 15(11), 1859 <span class="pub-cites">피인용 3</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f15111859" target="_blank" rel="noopener">doi:10.3390/f15111859</a>
   </div>
 </li>
@@ -1243,7 +1302,7 @@
   <span class="pub-year">2024</span>
   <div class="pub-body">
     <p class="pub-title">산림치유지도사 양성현황과 교육과정 개선에 관한 연구</p>
-    <p class="pub-meta">김수진, 박수진, 하시연, 이연희, 이미진, 최예지, 김건우 · <em>농업생명과학연구 (Journal of Agriculture &amp; Life Science)</em>, 58(5), 81–96 <span class="badge">KCI</span></p>
+    <p class="pub-meta">김수진, 박수진, 하시연, 이연희, 이미진, 최예지, 김건우 · <em>농업생명과학연구 (Journal of Agriculture &amp; Life Science)</em>, 58(5), 81–96 <span class="badge">KCI</span> <span class="pub-cites">피인용 1</span></p>
     <a class="pub-doi" href="https://doi.org/10.14397/jals.2024.58.5.81" target="_blank" rel="noopener">doi:10.14397/jals.2024.58.5.81</a>
   </div>
 </li>
@@ -1267,7 +1326,7 @@
   <span class="pub-year">2023</span>
   <div class="pub-body">
     <p class="pub-title">Indicators of the psychosocial and physiological effects of forest therapy: A systematic review</p>
-    <p class="pub-meta">Chun H., Choi Y.Y., Cho I., Nam H.K., Kim G., Park S., Cho S.-I. · <em>Forests</em>, 14(7), 1407 <span class="pub-cites">피인용 26</span></p>
+    <p class="pub-meta">Chun H., Choi Y.Y., Cho I., Nam H.K., Kim G., Park S., Cho S.-I. · <em>Forests</em>, 14(7), 1407 <span class="pub-cites">피인용 23</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f14071407" target="_blank" rel="noopener">doi:10.3390/f14071407</a>
   </div>
 </li>
@@ -1275,7 +1334,7 @@
   <span class="pub-year">2023</span>
   <div class="pub-body">
     <p class="pub-title">Effects of a forest therapy program on physical health, mental health, and health behaviors</p>
-    <p class="pub-meta">Chun H., Cho I., Choi Y.Y., Park S., Kim G., Cho S.-I. · <em>Forests</em>, 14(11), 2236 <span class="pub-cites">피인용 23</span></p>
+    <p class="pub-meta">Chun H., Cho I., Choi Y.Y., Park S., Kim G., Cho S.-I. · <em>Forests</em>, 14(11), 2236 <span class="pub-cites">피인용 19</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f14112236" target="_blank" rel="noopener">doi:10.3390/f14112236</a>
   </div>
 </li>
@@ -1283,7 +1342,7 @@
   <span class="pub-year">2023</span>
   <div class="pub-body">
     <p class="pub-title">Use of measurement tools to validate the health effects of forest healing programs: A qualitative analysis</p>
-    <p class="pub-meta">Chun H., Cho I., Choi Y.Y., Park S., Kim G., Cho S.-I. · <em>Forests</em>, 14(12), 2405 <span class="pub-cites">피인용 5</span></p>
+    <p class="pub-meta">Chun H., Cho I., Choi Y.Y., Park S., Kim G., Cho S.-I. · <em>Forests</em>, 14(12), 2405 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f14122405" target="_blank" rel="noopener">doi:10.3390/f14122405</a>
   </div>
 </li>
@@ -1291,7 +1350,7 @@
   <span class="pub-year">2023</span>
   <div class="pub-body">
     <p class="pub-title">Real-time phytoncide monitoring in forests: A comparative study of SIFT-MS and conventional GC-MS methods</p>
-    <p class="pub-meta">Choi Y., Kim G., Kim S., Cho J.H., Park S. · <em>Forests</em>, 14(11), 2184 <span class="pub-cites">피인용 5</span></p>
+    <p class="pub-meta">Choi Y., Kim G., Kim S., Cho J.H., Park S. · <em>Forests</em>, 14(11), 2184 <span class="pub-cites">피인용 4</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f14112184" target="_blank" rel="noopener">doi:10.3390/f14112184</a>
   </div>
 </li>
@@ -1307,7 +1366,7 @@
   <span class="pub-year">2023</span>
   <div class="pub-body">
     <p class="pub-title">Psychological effects of forest healing camps on atopic dermatitis and their families</p>
-    <p class="pub-meta">Kim S., Choi Y., Kim G., Park S. · <em>Forests</em>, 14(4), 758 <span class="pub-cites">피인용 3</span></p>
+    <p class="pub-meta">Kim S., Choi Y., Kim G., Park S. · <em>Forests</em>, 14(4), 758 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f14040758" target="_blank" rel="noopener">doi:10.3390/f14040758</a>
   </div>
 </li>
@@ -1339,7 +1398,7 @@
   <span class="pub-year">2022</span>
   <div class="pub-body">
     <p class="pub-title">What activities in forests are beneficial for human health? A systematic review</p>
-    <p class="pub-meta">Park S., Kim E., Kim G., Kim S., Choi Y., Paek D. · <em>International Journal of Environmental Research and Public Health</em>, 19(5), 2692 <span class="pub-cites">피인용 46</span></p>
+    <p class="pub-meta">Park S., Kim E., Kim G., Kim S., Choi Y., Paek D. · <em>International Journal of Environmental Research and Public Health</em>, 19(5), 2692 <span class="pub-cites">피인용 39</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/ijerph19052692" target="_blank" rel="noopener">doi:10.3390/ijerph19052692</a>
   </div>
 </li>
@@ -1355,7 +1414,7 @@
   <span class="pub-year">2022</span>
   <div class="pub-body">
     <p class="pub-title">A model combining forest environment images and online microclimate data instead of on-site measurements to predict phytoncide emissions</p>
-    <p class="pub-meta">Choi Y., Park S., Kim S., Kim E., Kim G. · <em>Forests</em>, 13(11), 1895 <span class="pub-cites">피인용 4</span></p>
+    <p class="pub-meta">Choi Y., Park S., Kim S., Kim E., Kim G. · <em>Forests</em>, 13(11), 1895 <span class="pub-cites">피인용 3</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f13111895" target="_blank" rel="noopener">doi:10.3390/f13111895</a>
   </div>
 </li>
@@ -1371,7 +1430,7 @@
   <span class="pub-year">2021</span>
   <div class="pub-body">
     <p class="pub-title">Evidence-based status of forest healing program in South Korea</p>
-    <p class="pub-meta">Park S., Kim S., Kim G., Choi Y., Kim E., Paek D. · <em>International Journal of Environmental Research and Public Health</em>, 18(19), 10368 <span class="pub-cites">피인용 64</span></p>
+    <p class="pub-meta">Park S., Kim S., Kim G., Choi Y., Kim E., Paek D. · <em>International Journal of Environmental Research and Public Health</em>, 18(19), 10368 <span class="pub-cites">피인용 51</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/ijerph181910368" target="_blank" rel="noopener">doi:10.3390/ijerph181910368</a>
   </div>
 </li>
@@ -1379,7 +1438,7 @@
   <span class="pub-year">2021</span>
   <div class="pub-body">
     <p class="pub-title">Can different forest structures lead to different levels of therapeutic effects? A systematic review and meta-analysis</p>
-    <p class="pub-meta">Kim E., Park S., Kim S., Choi Y., Cho J., Cho S.-I., Chun H., Kim G. · <em>Healthcare</em>, 9(11), 1427 <span class="pub-cites">피인용 31</span></p>
+    <p class="pub-meta">Kim E., Park S., Kim S., Choi Y., Cho J., Cho S.-I., Chun H., Kim G. · <em>Healthcare</em>, 9(11), 1427 <span class="pub-cites">피인용 34</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/healthcare9111427" target="_blank" rel="noopener">doi:10.3390/healthcare9111427</a>
   </div>
 </li>
@@ -1387,7 +1446,7 @@
   <span class="pub-year">2021</span>
   <div class="pub-body">
     <p class="pub-title">Physiological and psychological assessments for the establishment of evidence-based forest healing programs</p>
-    <p class="pub-meta">Park S., Choi Y., Kim G., Kim E., Kim S., Paek D. · <em>International Journal of Environmental Research and Public Health</em>, 18(17), 9283 <span class="pub-cites">피인용 22</span></p>
+    <p class="pub-meta">Park S., Choi Y., Kim G., Kim E., Kim S., Paek D. · <em>International Journal of Environmental Research and Public Health</em>, 18(17), 9283 <span class="pub-cites">피인용 19</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/ijerph18179283" target="_blank" rel="noopener">doi:10.3390/ijerph18179283</a>
   </div>
 </li>
@@ -1395,7 +1454,7 @@
   <span class="pub-year">2021</span>
   <div class="pub-body">
     <p class="pub-title">Prediction of natural volatile organic compounds emitted by bamboo groves in urban forests</p>
-    <p class="pub-meta">Choi Y., Kim G., Park S., Kim E., Kim S. · <em>Forests</em>, 12(5), 543 <span class="pub-cites">피인용 15</span></p>
+    <p class="pub-meta">Choi Y., Kim G., Park S., Kim E., Kim S. · <em>Forests</em>, 12(5), 543 <span class="pub-cites">피인용 12</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/f12050543" target="_blank" rel="noopener">doi:10.3390/f12050543</a>
   </div>
 </li>
@@ -1403,7 +1462,7 @@
   <span class="pub-year">2021</span>
   <div class="pub-body">
     <p class="pub-title">Statistical evidence for managing forest density in consideration of natural volatile organic compounds</p>
-    <p class="pub-meta">Choi Y., Kim G., Park S., Lee S., Kim S., Kim E. · <em>Atmosphere</em>, 12(9), 1113 <span class="pub-cites">피인용 11</span></p>
+    <p class="pub-meta">Choi Y., Kim G., Park S., Lee S., Kim S., Kim E. · <em>Atmosphere</em>, 12(9), 1113 <span class="pub-cites">피인용 7</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/atmos12091113" target="_blank" rel="noopener">doi:10.3390/atmos12091113</a>
   </div>
 </li>
@@ -1411,7 +1470,7 @@
   <span class="pub-year">2021</span>
   <div class="pub-body">
     <p class="pub-title">Development of a prediction model for NVOC concentration with changing microclimate in Camellia japonica temple forest</p>
-    <p class="pub-meta">Kim G., Park B.-J., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 66(1), 105–113 <span class="pub-cites">피인용 4</span></p>
+    <p class="pub-meta">Kim G., Park B.-J., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 66(1), 105–113 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.5109/4363558" target="_blank" rel="noopener">doi:10.5109/4363558</a>
   </div>
 </li>
@@ -1419,7 +1478,7 @@
   <span class="pub-year">2020</span>
   <div class="pub-body">
     <p class="pub-title">Is it possible to predict the concentration of natural volatile organic compounds in forest atmosphere?</p>
-    <p class="pub-meta">Kim G., Park S., Kwak D. · <em>International Journal of Environmental Research and Public Health</em>, 17(21), 7875 <span class="pub-cites">피인용 17</span></p>
+    <p class="pub-meta">Kim G., Park S., Kwak D. · <em>International Journal of Environmental Research and Public Health</em>, 17(21), 7875 <span class="pub-cites">피인용 12</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/ijerph17217875" target="_blank" rel="noopener">doi:10.3390/ijerph17217875</a>
   </div>
 </li>
@@ -1427,7 +1486,7 @@
   <span class="pub-year">2017</span>
   <div class="pub-body">
     <p class="pub-title">Development of a prediction model for NVOCs concentration with changing microclimate in Pinus densiflora forest</p>
-    <p class="pub-meta">Kim G., Park C.H., Lee S.G., Joung D., Lee J.D., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 21(3), 11–21 <span class="pub-cites">피인용 11</span></p>
+    <p class="pub-meta">Kim G., Park C.H., Lee S.G., Joung D., Lee J.D., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 21(3), 11–21 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.34272/forest.2017.21.3.002" target="_blank" rel="noopener">doi:10.34272/forest.2017.21.3.002</a>
   </div>
 </li>
@@ -1435,7 +1494,7 @@
   <span class="pub-year">2017</span>
   <div class="pub-body">
     <p class="pub-title">Characteristics of therapeutic factors in mixed forests of the central temperate zone in winter</p>
-    <p class="pub-meta">Park C.H., Kim G., Lee S.G., Lee J.D., Joung D., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 21(4), 55–64 <span class="pub-cites">피인용 7</span></p>
+    <p class="pub-meta">Park C.H., Kim G., Lee S.G., Lee J.D., Joung D., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 21(4), 55–64 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.34272/forest.2017.21.4.006" target="_blank" rel="noopener">doi:10.34272/forest.2017.21.4.006</a>
   </div>
 </li>
@@ -1443,7 +1502,7 @@
   <span class="pub-year">2016</span>
   <div class="pub-body">
     <p class="pub-title">Case study on the changes in the physical environment in forest healing spaces</p>
-    <p class="pub-meta">Kim G., Park B.-J., Yeon P., Lee S., Joung D., Park C., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 61(2), 375–381 <span class="pub-cites">피인용 11</span></p>
+    <p class="pub-meta">Kim G., Park B.-J., Yeon P., Lee S., Joung D., Park C., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 61(2), 375–381 <span class="pub-cites">피인용 7</span></p>
     <a class="pub-doi" href="https://doi.org/10.5109/1686502" target="_blank" rel="noopener">doi:10.5109/1686502</a>
   </div>
 </li>
@@ -1451,7 +1510,7 @@
   <span class="pub-year">2016</span>
   <div class="pub-body">
     <p class="pub-title">The influence of inhaling woody essential oil during work on attention: with emphasis on physiological and psychological evaluations</p>
-    <p class="pub-meta">Lee S.G., Joung D., Kim G., Park C.H., Park B.-J. · <em>Journal of Korean Society for People, Plants and Environment</em>, 19(5), 465–470 <span class="pub-cites">피인용 7</span></p>
+    <p class="pub-meta">Lee S.G., Joung D., Kim G., Park C.H., Park B.-J. · <em>Journal of Korean Society for People, Plants and Environment</em>, 19(5), 465–470 <span class="pub-cites">피인용 4</span></p>
     <a class="pub-doi" href="https://doi.org/10.11628/ksppe.2016.19.5.465" target="_blank" rel="noopener">doi:10.11628/ksppe.2016.19.5.465</a>
   </div>
 </li>
@@ -1459,7 +1518,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">The prefrontal cortex activity and psychological effects of viewing forest landscapes in autumn season</p>
-    <p class="pub-meta">Joung D., Kim G., Choi Y., Lim H., Park S., Woo J.-M., Park B.-J. · <em>International Journal of Environmental Research and Public Health</em>, 12(7), 7235–7243 <span class="pub-cites">피인용 145</span></p>
+    <p class="pub-meta">Joung D., Kim G., Choi Y., Lim H., Park S., Woo J.-M., Park B.-J. · <em>International Journal of Environmental Research and Public Health</em>, 12(7), 7235–7243 <span class="pub-cites">피인용 115</span></p>
     <a class="pub-doi" href="https://doi.org/10.3390/ijerph120707235" target="_blank" rel="noopener">doi:10.3390/ijerph120707235</a>
   </div>
 </li>
@@ -1467,7 +1526,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">The effect of forest activities on attitude toward forest and mental health of elementary school students</p>
-    <p class="pub-meta">Kim S.A., Joung D., Kim G., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 19(4), 35–43 <span class="pub-cites">피인용 24</span></p>
+    <p class="pub-meta">Kim S.A., Joung D., Kim G., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 19(4), 35–43 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.34272/forest.2015.19.4.004" target="_blank" rel="noopener">doi:10.34272/forest.2015.19.4.004</a>
   </div>
 </li>
@@ -1475,7 +1534,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">The effects of forest activities on attitudes toward forest, stress, self-esteem and mental health of children in community child centers</p>
-    <p class="pub-meta">Kim S.A., Joung D., Yeom D., Kim G., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 19(3), 51–58 <span class="pub-cites">피인용 23</span></p>
+    <p class="pub-meta">Kim S.A., Joung D., Yeom D., Kim G., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 19(3), 51–58 <span class="pub-cites">피인용 4</span></p>
     <a class="pub-doi" href="https://doi.org/10.34272/forest.2015.19.3.006" target="_blank" rel="noopener">doi:10.34272/forest.2015.19.3.006</a>
   </div>
 </li>
@@ -1483,7 +1542,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">A study on the characteristic analysis for the facilities of the Korea forest welfare for life cycle</p>
-    <p class="pub-meta">Park B.-J., Yeom D., Kim S.B., Kyeon C., Joung D., Kim G., Choi Y. · <em>Journal of Korean Forest Society</em>, 104(2), 285–293 <span class="pub-cites">피인용 12</span></p>
+    <p class="pub-meta">Park B.-J., Yeom D., Kim S.B., Kyeon C., Joung D., Kim G., Choi Y. · <em>Journal of Korean Forest Society</em>, 104(2), 285–293 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.14578/jkfs.2015.104.2.285" target="_blank" rel="noopener">doi:10.14578/jkfs.2015.104.2.285</a>
   </div>
 </li>
@@ -1491,7 +1550,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">A study of an expert opinion survey for designing a forest healing program</p>
-    <p class="pub-meta">Yeom D., Joung D., Kim G., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 19(2), 1–12 <span class="pub-cites">피인용 11</span></p>
+    <p class="pub-meta">Yeom D., Joung D., Kim G., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 19(2), 1–12 <span class="pub-cites">피인용 0</span></p>
     <a class="pub-doi" href="https://doi.org/10.34272/forest.2015.19.2.001" target="_blank" rel="noopener">doi:10.34272/forest.2015.19.2.001</a>
   </div>
 </li>
@@ -1499,7 +1558,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">The effect of tree density of Pinus koraiensis forest on the thermal comfort and the physiological response of human body in summer season</p>
-    <p class="pub-meta">Park B.-J., Kyeon C., Choi Y., Yeom D., Kim G., Joung D. · <em>Journal of Korean Forest Society</em>, 104(2), 261–266 <span class="pub-cites">피인용 10</span></p>
+    <p class="pub-meta">Park B.-J., Kyeon C., Choi Y., Yeom D., Kim G., Joung D. · <em>Journal of Korean Forest Society</em>, 104(2), 261–266 <span class="pub-cites">피인용 2</span></p>
     <a class="pub-doi" href="https://doi.org/10.14578/jkfs.2015.104.2.261" target="_blank" rel="noopener">doi:10.14578/jkfs.2015.104.2.261</a>
   </div>
 </li>
@@ -1507,7 +1566,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">Healing environments of major tree species in Kyushu University forests: A case study</p>
-    <p class="pub-meta">Kim G., Park B.-J., Joung D., Yeom D., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 60(2), 477–483 <span class="pub-cites">피인용 9</span></p>
+    <p class="pub-meta">Kim G., Park B.-J., Joung D., Yeom D., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 60(2), 477–483 <span class="pub-cites">피인용 3</span></p>
     <a class="pub-doi" href="https://doi.org/10.5109/1543412" target="_blank" rel="noopener">doi:10.5109/1543412</a>
   </div>
 </li>
@@ -1515,7 +1574,7 @@
   <span class="pub-year">2015</span>
   <div class="pub-body">
     <p class="pub-title">Primary concentration measurements of natural volatile organic compounds in atmosphere using the headspace solid–phase microextraction method within the forest</p>
-    <p class="pub-meta">Kim G., Park B.-J., Joung D., Yeom D., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 60(2), 471–476 <span class="pub-cites">피인용 8</span></p>
+    <p class="pub-meta">Kim G., Park B.-J., Joung D., Yeom D., Koga S. · <em>Journal of the Faculty of Agriculture, Kyushu University</em>, 60(2), 471–476 <span class="pub-cites">피인용 4</span></p>
     <a class="pub-doi" href="https://doi.org/10.5109/1543411" target="_blank" rel="noopener">doi:10.5109/1543411</a>
   </div>
 </li>
@@ -1523,7 +1582,7 @@
   <span class="pub-year">2014</span>
   <div class="pub-body">
     <p class="pub-title">Physiological effects of walking and viewing on human at a urban arboretums</p>
-    <p class="pub-meta">Park B.-J., Ka J.N., Lee M.S., Kim S.A., Park M.W., Choi Y., Joung D., Kwon C.W., Yeom D., Park S., Lee J.W., Kim G. · <em>Journal of Korean Society of Forest Science</em>, 103(4), 664–669 <span class="pub-cites">피인용 11</span></p>
+    <p class="pub-meta">Park B.-J., Ka J.N., Lee M.S., Kim S.A., Park M.W., Choi Y., Joung D., Kwon C.W., Yeom D., Park S., Lee J.W., Kim G. · <em>Journal of Korean Society of Forest Science</em>, 103(4), 664–669 <span class="pub-cites">피인용 7</span></p>
     <a class="pub-doi" href="https://doi.org/10.14578/jkfs.2014.103.4.664" target="_blank" rel="noopener">doi:10.14578/jkfs.2014.103.4.664</a>
   </div>
 </li>
@@ -1531,7 +1590,7 @@
   <span class="pub-year">2014</span>
   <div class="pub-body">
     <p class="pub-title">Relationship between NVOCs concentration and Korean red pine (Pinus densiflora S. et Z.) forest environment in spring season</p>
-    <p class="pub-meta">Kim G., Kwon C., Yeom D., Joung D., Choi Y., Park B.-J. · <em>Journal of Korean Forest Society</em>, 103(3), 483–489 <span class="pub-cites">피인용 13</span></p>
+    <p class="pub-meta">Kim G., Kwon C., Yeom D., Joung D., Choi Y., Park B.-J. · <em>Journal of Korean Forest Society</em>, 103(3), 483–489 <span class="pub-cites">피인용 4</span></p>
     <a class="pub-doi" href="https://doi.org/10.14578/jkfs.2014.103.3.483" target="_blank" rel="noopener">doi:10.14578/jkfs.2014.103.3.483</a>
   </div>
 </li>
@@ -1539,7 +1598,7 @@
   <span class="pub-year">2013</span>
   <div class="pub-body">
     <p class="pub-title">Effect of thermal environment of forest and grass area on human physiological response: focused on the university students at Keumkang Arboretum</p>
-    <p class="pub-meta">Joung D., Choi Y., Kwon C., Yeom D., Kim G., Kang K., Kim Y. 외 · <em>The Journal of the Korean Institute of Forest Recreation</em>, 17(4), 143–148 <span class="pub-cites">피인용 12</span></p>
+    <p class="pub-meta">Joung D., Choi Y., Kwon C., Yeom D., Kim G., Kang K., Kim Y. 외 · <em>The Journal of the Korean Institute of Forest Recreation</em>, 17(4), 143–148 <span class="pub-cites">피인용 3</span></p>
     <a class="pub-doi" href="https://doi.org/10.34272/forest.2013.17.4.014" target="_blank" rel="noopener">doi:10.34272/forest.2013.17.4.014</a>
   </div>
 </li>
@@ -1547,16 +1606,18 @@
   <span class="pub-year">2013</span>
   <div class="pub-body">
     <p class="pub-title">Realationship between NVOC and Korean red pine (Pinus densiflora) forest environment in winter season</p>
-    <p class="pub-meta">Kim G., Kwon C., Lim H., Yeom D., Choi Y., Joung D., Lim H., Shin H.-S., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 17(4), 133–141 <span class="pub-cites">피인용 8</span></p>
+    <p class="pub-meta">Kim G., Kwon C., Lim H., Yeom D., Choi Y., Joung D., Lim H., Shin H.-S., Park B.-J. · <em>The Journal of the Korean Institute of Forest Recreation</em>, 17(4), 133–141 <span class="pub-cites">피인용 0</span></p>
     <a class="pub-doi" href="https://doi.org/10.34272/forest.2013.17.4.013" target="_blank" rel="noopener">doi:10.34272/forest.2013.17.4.013</a>
   </div>
 </li>
         </ol>
-        <p class="pub-note" data-i18n-html="pub-note">
-          전체 목록과 피인용 정보는
-          <a href="https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ" target="_blank" rel="noopener">Google Scholar</a>와
-          <a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a>에서도 확인하실 수 있습니다.
-          표기한 피인용 수는 2026년 11월 기준입니다.
+        <p class="pub-note">
+          <span data-i18n-html="pub-note">
+            전체 목록과 피인용 정보는
+            <a href="https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ" target="_blank" rel="noopener">Google Scholar</a>와
+            <a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a>에서도 확인하실 수 있습니다.
+          </span>
+          <span class="pub-updated" id="pubUpdated">피인용 수: OpenAlex · 2026-12-05 갱신</span>
         </p>
       </div>
     </div>
@@ -1969,7 +2030,8 @@
     <div class="bio-body">
       <p class="bio-help" data-i18n-html="bio-help">
         아래에 적은 내용이 카드 미리보기와 <code>members.js</code> 형식의 JSON으로 바로 만들어집니다.
-        JSON을 복사해 <code>data/members.js</code>의 내 항목에 붙이거나, 메일로 보내면 연구실에서 반영합니다.
+        JSON을 복사해 <code>data/members.js</code>의 내 항목에 붙이거나, GitHub Issue로 바로 제출하거나,
+        메일로 보내면 연구실에서 반영합니다. GitHub Issue는 GitHub 계정으로 로그인해 제출합니다.
       </p>
 
       <div class="bio-fields">
@@ -2032,6 +2094,7 @@
 
     <footer class="bio-actions">
       <button class="btn btn-primary" id="bioCopyJson" type="button">JSON 복사</button>
+      <a class="btn btn-quiet" id="bioIssue" href="https://github.com/sunbear5020/hel-fei-site/issues/new" target="_blank" rel="noopener">GitHub Issue로 제출</a>
       <button class="btn btn-quiet" id="bioMail" type="button">메일로 보내기</button>
       <button class="btn btn-quiet" id="bioDownload" type="button">파일로 내려받기</button>
       <button class="btn btn-text" id="bioReset" type="button">비우기</button>
@@ -2063,10 +2126,10 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="i18n-data.js?v=20261118d"></script>
+<script src="i18n-data.js?v=20261205a"></script>
 <script src="i18n.js?v=20261116b"></script>
 <script src="data/members.js?v=20261116g"></script>
 <script src="data/members-i18n.js?v=20261116b"></script>
-<script src="app.js?v=20261116i"></script>
+<script src="app.js?v=20261205a"></script>
 </body>
 </html>

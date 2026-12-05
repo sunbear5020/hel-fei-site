@@ -557,7 +557,7 @@ window.FEI_I18N_DATA = {
       "ja": "主な研究課題",
       "zh": "主要研究课题"
     },
-    "산림청과 산림복지진흥원, 국립산림과학원, 한국연구재단, 그리고 기업·병원·대학과 함께 수행한 연구과제 21건입니다. 최근 4년 과제는 연도를 눌러 골라 보시고, 2023년 이전의 주요 완료 과제는 아래에 함께 모았습니다.": {
+    "산림청과 한국산림복지진흥원, 국립산림과학원, 한국연구재단, 그리고 기업·병원·대학과 함께 수행한 연구과제 21건입니다. 최근 4년 과제는 연도를 눌러 골라 보시고, 2023년 이전의 주요 완료 과제는 아래에 함께 모았습니다.": {
       "en": "Twenty-one projects carried out with the Korea Forest Service, the Korea Forest Welfare Institute, the National Institute of Forest Science, the National Research Foundation of Korea, and partners in industry, hospitals and universities. Use the year buttons for the last four years; selected completed projects from before 2023 are gathered below.",
       "ja": "山林庁、森林福祉振興院、国立山林科学院、韓国研究財団、そして企業・病院・大学とともに進めた研究課題21件です。直近4年の課題は年を押して絞り込めます。2023年以前の主な完了課題は下にまとめています。",
       "zh": "与山林厅、森林福祉振兴院、国立山林科学院、韩国研究财团以及企业、医院、大学共同完成的21项研究课题。近四年的课题可按年份筛选，2023年以前的主要已完成课题汇总于下方。"
@@ -652,7 +652,7 @@ window.FEI_I18N_DATA = {
       "ja": "第3次森林福祉振興計画の策定業務",
       "zh": "第三次森林福祉振兴计划制定研究"
     },
-    "산림청 · 산림복지진흥원 · 2026": {
+    "산림청 · 한국산림복지진흥원 · 2026": {
       "en": "Korea Forest Service · Korea Forest Welfare Institute · 2026",
       "ja": "山林庁・森林福祉振興院・2026",
       "zh": "山林厅·森林福祉振兴院·2026"
@@ -662,7 +662,7 @@ window.FEI_I18N_DATA = {
       "ja": "森林福祉重点事業の効果検証と指標の標準化",
       "zh": "森林福祉重点项目成效验证与指标标准化"
     },
-    "산림복지진흥원 · 2026": {
+    "한국산림복지진흥원 · 2026": {
       "en": "Korea Forest Welfare Institute · 2026",
       "ja": "森林福祉振興院・2026",
       "zh": "森林福祉振兴院·2026"
@@ -692,7 +692,7 @@ window.FEI_I18N_DATA = {
       "ja": "森林福祉インフラの現況分析と適正施設規模の算出研究",
       "zh": "森林福祉基础设施现状分析与适宜设施规模测算研究"
     },
-    "산림복지진흥원 · 2025": {
+    "한국산림복지진흥원 · 2025": {
       "en": "Korea Forest Welfare Institute · 2025",
       "ja": "森林福祉振興院・2025",
       "zh": "森林福祉振兴院·2025"
@@ -736,11 +736,6 @@ window.FEI_I18N_DATA = {
       "en": "Data standardization for the forest healing database",
       "ja": "森林癒しDBのデータ標準化",
       "zh": "森林疗愈数据库数据标准化"
-    },
-    "산림복지진흥원 · 2024": {
-      "en": "Korea Forest Welfare Institute · 2024",
-      "ja": "森林福祉振興院・2024",
-      "zh": "森林福祉振兴院·2024"
     },
     "기후위험 요인에 따른 부문별 리스크 정밀 평가 연구": {
       "en": "Detailed sectoral risk assessment of climate hazard factors",
@@ -1447,10 +1442,10 @@ window.FEI_I18N_DATA = {
       "ja": "論文とお知らせ",
       "zh": "论文与动态"
     },
-    "2013년부터 지금까지 연구실이 발표한 논문 50편을 한자리에 모았습니다. 연도를 눌러 골라 보실 수 있고, 각 항목은 DOI나 원문으로 연결됩니다.": {
-      "en": "All 50 papers published by the lab since 2013, gathered in one place. Choose a year to narrow the list; each entry links to its DOI or full text.",
-      "ja": "2013年から現在までに研究室が発表した論文50編を一堂に集めました。年を押して絞り込むことができ、各項目はDOIや原文へリンクしています。",
-      "zh": "汇集实验室自2013年以来发表的50篇论文。可按年份筛选，每条均可跳转至DOI或原文。"
+    "2013년부터 지금까지 연구실이 발표한 논문을 한자리에 모았습니다. 연도를 누르거나 검색어로 골라 보실 수 있고, 각 항목은 DOI나 원문으로 연결됩니다.": {
+      "en": "Every paper published by the lab since 2013, gathered in one place. Choose a year or search by keyword to narrow the list; each entry links to its DOI or full text.",
+      "ja": "2013年から現在までに研究室が発表した論文を一堂に集めました。年を押すかキーワードで絞り込むことができ、各項目はDOIや原文へリンクしています。",
+      "zh": "汇集实验室自2013年以来发表的论文。可按年份或关键词筛选，每条均可跳转至DOI或原文。"
     },
     "News": {
       "en": "News",
@@ -2866,6 +2861,106 @@ window.FEI_I18N_DATA = {
       "en": "Open original",
       "ja": "原文を見る",
       "zh": "查看原文"
+    },
+    "논문 검색": {
+      "en": "Search publications",
+      "ja": "論文を検索",
+      "zh": "搜索论文"
+    },
+    "제목·저자·저널로 검색": {
+      "en": "Search title, author or journal",
+      "ja": "タイトル・著者・誌名で検索",
+      "zh": "搜索标题、作者或期刊"
+    },
+    "과제 검색": {
+      "en": "Search projects",
+      "ja": "課題を検索",
+      "zh": "搜索课题"
+    },
+    "과제명·발주처·키워드로 검색": {
+      "en": "Search project, funder or keyword",
+      "ja": "課題名・発注機関・キーワードで検索",
+      "zh": "搜索课题名、委托机构或关键词"
+    },
+    "검색어 지우기": {
+      "en": "Clear search",
+      "ja": "検索語を消す",
+      "zh": "清除搜索词"
+    },
+    "빠른 검색": {
+      "en": "Quick search",
+      "ja": "クイック検索",
+      "zh": "快速搜索"
+    },
+    "빠른 검색어": {
+      "en": "Quick search terms",
+      "ja": "クイック検索語",
+      "zh": "快速搜索词"
+    },
+    "검색 초기화": {
+      "en": "Reset search",
+      "ja": "検索をリセット",
+      "zh": "重置搜索"
+    },
+    "조건에 맞는 논문이 없습니다.": {
+      "en": "No papers match this search.",
+      "ja": "条件に合う論文がありません。",
+      "zh": "没有符合条件的论文。"
+    },
+    "조건에 맞는 연구과제가 없습니다.": {
+      "en": "No projects match this search.",
+      "ja": "条件に合う研究課題がありません。",
+      "zh": "没有符合条件的研究课题。"
+    },
+    "이 연도의 논문이 없습니다.": {
+      "en": "There are no papers in this year.",
+      "ja": "この年の論文はありません。",
+      "zh": "该年份没有论文。"
+    },
+    "이 연도의 연구과제가 없습니다.": {
+      "en": "There are no projects in this year.",
+      "ja": "この年の研究課題はありません。",
+      "zh": "该年份没有研究课题。"
+    },
+    "열환경": {
+      "en": "Thermal environment",
+      "ja": "熱環境",
+      "zh": "热环境"
+    },
+    "가명정보": {
+      "en": "Pseudonymized data",
+      "ja": "仮名情報",
+      "zh": "去标识化信息"
+    },
+    "도시숲": {
+      "en": "Urban forest",
+      "ja": "都市の森",
+      "zh": "城市森林"
+    },
+    "가상현실": {
+      "en": "Virtual reality",
+      "ja": "仮想現実",
+      "zh": "虚拟现实"
+    },
+    "탄소중립": {
+      "en": "Carbon neutrality",
+      "ja": "カーボンニュートラル",
+      "zh": "碳中和"
+    },
+    "산림복지": {
+      "en": "Forest welfare",
+      "ja": "森林福祉",
+      "zh": "森林福祉"
+    },
+    "산림청": {
+      "en": "Korea Forest Service",
+      "ja": "山林庁",
+      "zh": "山林厅"
+    },
+    "GitHub Issue로 제출": {
+      "en": "Submit as a GitHub Issue",
+      "ja": "GitHub Issueで提出",
+      "zh": "通过 GitHub Issue 提交"
     }
   },
   "html": {
@@ -2875,14 +2970,14 @@ window.FEI_I18N_DATA = {
       "zh": "填补森林与健康之间<br />空白的研究室"
     },
     "pub-note": {
-      "en": "The full list and citation counts are also available on <a href=\"https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar</a> and <a href=\"https://orcid.org/0000-0002-7099-2223\" target=\"_blank\" rel=\"noopener\">ORCID</a>. Citation counts shown are as of November 2026.",
-      "ja": "全リストと被引用情報は <a href=\"https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar</a> と <a href=\"https://orcid.org/0000-0002-7099-2223\" target=\"_blank\" rel=\"noopener\">ORCID</a> でもご確認いただけます。表示している被引用数は2026年11月時点のものです。",
-      "zh": "完整列表与被引信息也可在 <a href=\"https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar</a> 与 <a href=\"https://orcid.org/0000-0002-7099-2223\" target=\"_blank\" rel=\"noopener\">ORCID</a> 查看。所示被引次数以2026年11月为准。"
+      "en": "The full list and citation counts are also available on <a href=\"https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar</a> and <a href=\"https://orcid.org/0000-0002-7099-2223\" target=\"_blank\" rel=\"noopener\">ORCID</a>.",
+      "ja": "全リストと被引用情報は <a href=\"https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar</a> と <a href=\"https://orcid.org/0000-0002-7099-2223\" target=\"_blank\" rel=\"noopener\">ORCID</a> でもご確認いただけます。",
+      "zh": "完整列表与被引信息也可在 <a href=\"https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar</a> 与 <a href=\"https://orcid.org/0000-0002-7099-2223\" target=\"_blank\" rel=\"noopener\">ORCID</a> 查看。"
     },
     "bio-help": {
-      "en": "What you write below becomes a card preview and JSON in the <code>members.js</code> format at once. Copy the JSON into your entry in <code>data/members.js</code>, or send it by email, and the lab will add it.",
-      "ja": "下に入力した内容は、カードのプレビューと <code>members.js</code> 形式のJSONとしてすぐに作られます。JSONをコピーして <code>data/members.js</code> のご自身の項目に貼り付けるか、メールでお送りいただければ研究室で反映します。",
-      "zh": "下方填写的内容会立即生成卡片预览和 <code>members.js</code> 格式的 JSON。把 JSON 复制到 <code>data/members.js</code> 中你的条目，或通过邮件发送，实验室会为其更新。"
+      "en": "What you write below becomes a card preview and JSON in the <code>members.js</code> format at once. Copy the JSON into your entry in <code>data/members.js</code>, submit it as a GitHub Issue (sign in with your GitHub account), or send it by email, and the lab will add it.",
+      "ja": "下に入力した内容は、カードのプレビューと <code>members.js</code> 形式のJSONとしてすぐに作られます。JSONをコピーして <code>data/members.js</code> のご自身の項目に貼り付けるか、GitHub Issueで提出（GitHubアカウントでログイン）、またはメールでお送りいただければ研究室で反映します。",
+      "zh": "下方填写的内容会立即生成卡片预览和 <code>members.js</code> 格式的 JSON。把 JSON 复制到 <code>data/members.js</code> 中你的条目，或通过 GitHub Issue 提交（使用 GitHub 账号登录），或通过邮件发送，实验室会为其更新。"
     },
     "roster-note": {
       "en": "Press a card to expand the profile. Members who have not registered a profile yet are marked <em>coming soon</em>.",
@@ -2890,9 +2985,9 @@ window.FEI_I18N_DATA = {
       "zh": "点击卡片可展开简介。尚未登记简介的成员显示为<em>待补充</em>。"
     },
     "bio-cta-copy": {
-      "en": "Enter a name, one-line summary, research interests and keywords, email and links, and a card preview and JSON in the <code>members.js</code> format are built right away. Copy the JSON into the file or send it by email and it will be published on this page. Three minutes is enough.",
-      "ja": "氏名、一行紹介、研究関心とキーワード、メール・リンクを入力すると、カードのプレビューと <code>members.js</code> 形式のJSONがすぐに作られます。JSONをファイルに貼り付けるか、メールでお送りいただければ本ページに掲載されます。所要時間は3分ほどです。",
-      "zh": "填写姓名、一句话简介、研究兴趣与关键词、邮箱和链接，即可立即生成卡片预览和 <code>members.js</code> 格式的 JSON。把 JSON 粘贴到文件或通过邮件发送，就会发布在本页面。三分钟足够。"
+      "en": "Enter a name, one-line summary, research interests and keywords, email and links, and a card preview and JSON in the <code>members.js</code> format are built right away. Copy the JSON into the file, submit it as a GitHub Issue, or send it by email, and it will be published on this page. Three minutes is enough.",
+      "ja": "氏名、一行紹介、研究関心とキーワード、メール・リンクを入力すると、カードのプレビューと <code>members.js</code> 形式のJSONがすぐに作られます。JSONをファイルに貼り付けるか、GitHub Issueで提出、またはメールでお送りいただければ本ページに掲載されます。所要時間は3分ほどです。",
+      "zh": "填写姓名、一句话简介、研究兴趣与关键词、邮箱和链接，即可立即生成卡片预览和 <code>members.js</code> 格式的 JSON。把 JSON 粘贴到文件、通过 GitHub Issue 提交或通过邮件发送，就会发布在本页面。三分钟足够。"
     },
     "member-noscript": {
       "en": "Member profiles are shown with JavaScript. You can read the content in <a href=\"data/members.js\">data/members.js</a>.",
@@ -2936,6 +3031,48 @@ window.FEI_I18N_DATA = {
       "en": "{1} photos",
       "ja": "写真{1}枚",
       "zh": "{1}张照片"
+    },
+    {
+      "re": "^(\\d+)편 중 (\\d+)편$",
+      "en": "{2} of {1} papers",
+      "ja": "{1}編中{2}編",
+      "zh": "{1}篇中{2}篇"
+    },
+    {
+      "re": "^(\\d+)건 중 (\\d+)건$",
+      "en": "{2} of {1} projects",
+      "ja": "{1}件中{2}件",
+      "zh": "{1}项中{2}项"
+    },
+    {
+      "re": "^(\\d+)편$",
+      "en": "{1} papers",
+      "ja": "{1}編",
+      "zh": "{1}篇"
+    },
+    {
+      "re": "^(\\d+)건$",
+      "en": "{1} projects",
+      "ja": "{1}件",
+      "zh": "{1}项"
+    },
+    {
+      "re": "^‘(.+)’와 일치하는 논문이 없습니다\\.$",
+      "en": "No papers match “{1}”.",
+      "ja": "「{1}」に一致する論文がありません。",
+      "zh": "没有与“{1}”匹配的论文。"
+    },
+    {
+      "re": "^‘(.+)’와 일치하는 연구과제가 없습니다\\.$",
+      "en": "No projects match “{1}”.",
+      "ja": "「{1}」に一致する研究課題がありません。",
+      "zh": "没有与“{1}”匹配的研究课题。"
+    },
+    {
+      "re": "^피인용 수: OpenAlex · (\\d{4})-(\\d{2})-(\\d{2}) 갱신$",
+      "en": "Citations: OpenAlex · updated {1}-{2}-{3}",
+      "ja": "被引用数：OpenAlex・{1}-{2}-{3} 更新",
+      "zh": "被引次数：OpenAlex · {1}-{2}-{3} 更新"
     }
   ]
 };

@@ -10,24 +10,24 @@ BLOCKS = {
     "pub-note": {
         "en": ('The full list and citation counts are also available on '
                '<a href="https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ" target="_blank" rel="noopener">Google Scholar</a> '
-               'and <a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a>. '
-               'Citation counts shown are as of November 2026.'),
+               'and <a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a>.'),
         "ja": ('全リストと被引用情報は '
                '<a href="https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ" target="_blank" rel="noopener">Google Scholar</a> と '
-               '<a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a> でもご確認いただけます。'
-               '表示している被引用数は2026年11月時点のものです。'),
+               '<a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a> でもご確認いただけます。'),
         "zh": ('完整列表与被引信息也可在 '
                '<a href="https://scholar.google.com/citations?hl=ko&amp;user=WHwl92YAAAAJ" target="_blank" rel="noopener">Google Scholar</a> 与 '
-               '<a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a> 查看。'
-               '所示被引次数以2026年11月为准。'),
+               '<a href="https://orcid.org/0000-0002-7099-2223" target="_blank" rel="noopener">ORCID</a> 查看。'),
     },
     "bio-help": {
         "en": ('What you write below becomes a card preview and JSON in the <code>members.js</code> format at once. '
-               'Copy the JSON into your entry in <code>data/members.js</code>, or send it by email, and the lab will add it.'),
+               'Copy the JSON into your entry in <code>data/members.js</code>, submit it as a GitHub Issue '
+               '(sign in with your GitHub account), or send it by email, and the lab will add it.'),
         "ja": ('下に入力した内容は、カードのプレビューと <code>members.js</code> 形式のJSONとしてすぐに作られます。'
-               'JSONをコピーして <code>data/members.js</code> のご自身の項目に貼り付けるか、メールでお送りいただければ研究室で反映します。'),
+               'JSONをコピーして <code>data/members.js</code> のご自身の項目に貼り付けるか、GitHub Issueで提出（GitHubアカウントでログイン）、'
+               'またはメールでお送りいただければ研究室で反映します。'),
         "zh": ('下方填写的内容会立即生成卡片预览和 <code>members.js</code> 格式的 JSON。'
-               '把 JSON 复制到 <code>data/members.js</code> 中你的条目，或通过邮件发送，实验室会为其更新。'),
+               '把 JSON 复制到 <code>data/members.js</code> 中你的条目，或通过 GitHub Issue 提交（使用 GitHub 账号登录），'
+               '或通过邮件发送，实验室会为其更新。'),
     },
     "roster-note": {
         "en": ("Press a card to expand the profile. Members who have not registered a profile yet are marked <em>coming soon</em>."),
@@ -36,13 +36,13 @@ BLOCKS = {
     },
     "bio-cta-copy": {
         "en": ('Enter a name, one-line summary, research interests and keywords, email and links, and a card preview '
-               'and JSON in the <code>members.js</code> format are built right away. Copy the JSON into the file or send it by email '
-               'and it will be published on this page. Three minutes is enough.'),
+               'and JSON in the <code>members.js</code> format are built right away. Copy the JSON into the file, submit it '
+               'as a GitHub Issue, or send it by email, and it will be published on this page. Three minutes is enough.'),
         "ja": ('氏名、一行紹介、研究関心とキーワード、メール・リンクを入力すると、カードのプレビューと '
-               '<code>members.js</code> 形式のJSONがすぐに作られます。JSONをファイルに貼り付けるか、メールでお送りいただければ本ページに掲載されます。'
-               '所要時間は3分ほどです。'),
+               '<code>members.js</code> 形式のJSONがすぐに作られます。JSONをファイルに貼り付けるか、GitHub Issueで提出、'
+               'またはメールでお送りいただければ本ページに掲載されます。所要時間は3分ほどです。'),
         "zh": ('填写姓名、一句话简介、研究兴趣与关键词、邮箱和链接，即可立即生成卡片预览和 '
-               '<code>members.js</code> 格式的 JSON。把 JSON 粘贴到文件或通过邮件发送，就会发布在本页面。三分钟足够。'),
+               '<code>members.js</code> 格式的 JSON。把 JSON 粘贴到文件、通过 GitHub Issue 提交或通过邮件发送，就会发布在本页面。三分钟足够。'),
     },
     "member-noscript": {
         "en": ('Member profiles are shown with JavaScript. You can read the content in '
@@ -448,4 +448,76 @@ EXTRA += [
      "11月23日に亀尾ホテル金烏山で開かれた「2026 亀尾未来都市フォーラム」公開フォーラム第1部で、空き家など農山村の遊休資源を滞在空間として活用し、訪問・滞在が定住につながる支援策を発表した内容が、慶北毎日などのメディアで報じられました。",
      "11月23日在龟尾金乌山酒店举行的“2026 龟尾未来城市论坛”公开论坛第一部分中，发表了将空置房等农山村闲置资源用作停留空间、并让访问与短期停留走向定居的支持方案，相关内容获庆北每日等媒体报道。"),
     ("원문 보기", "Open original", "原文を見る", "查看原文"),
+]
+
+PATTERNS += [
+    # search result counts ("50편 중 3편", "15건 중 3건", "6편")
+    {
+        "re": r"^(\d+)편 중 (\d+)편$",
+        "en": "{2} of {1} papers",
+        "ja": "{1}編中{2}編",
+        "zh": "{1}篇中{2}篇",
+    },
+    {
+        "re": r"^(\d+)건 중 (\d+)건$",
+        "en": "{2} of {1} projects",
+        "ja": "{1}件中{2}件",
+        "zh": "{1}项中{2}项",
+    },
+    {
+        "re": r"^(\d+)편$",
+        "en": "{1} papers",
+        "ja": "{1}編",
+        "zh": "{1}篇",
+    },
+    {
+        "re": r"^(\d+)건$",
+        "en": "{1} projects",
+        "ja": "{1}件",
+        "zh": "{1}项",
+    },
+    # empty search states
+    {
+        "re": r"^‘(.+)’와 일치하는 논문이 없습니다\.$",
+        "en": "No papers match “{1}”.",
+        "ja": "「{1}」に一致する論文がありません。",
+        "zh": "没有与“{1}”匹配的论文。",
+    },
+    {
+        "re": r"^‘(.+)’와 일치하는 연구과제가 없습니다\.$",
+        "en": "No projects match “{1}”.",
+        "ja": "「{1}」に一致する研究課題がありません。",
+        "zh": "没有与“{1}”匹配的研究课题。",
+    },
+    # citation data timestamp (rewritten by tools/update_publications.py)
+    {
+        "re": r"^피인용 수: OpenAlex · (\d{4})-(\d{2})-(\d{2}) 갱신$",
+        "en": "Citations: OpenAlex · updated {1}-{2}-{3}",
+        "ja": "被引用数：OpenAlex・{1}-{2}-{3} 更新",
+        "zh": "被引次数：OpenAlex · {1}-{2}-{3} 更新",
+    },
+]
+
+EXTRA += [
+    # search & filter UI (publications · projects)
+    ("논문 검색", "Search publications", "論文を検索", "搜索论文"),
+    ("제목·저자·저널로 검색", "Search title, author or journal", "タイトル・著者・誌名で検索", "搜索标题、作者或期刊"),
+    ("과제 검색", "Search projects", "課題を検索", "搜索课题"),
+    ("과제명·발주처·키워드로 검색", "Search project, funder or keyword", "課題名・発注機関・キーワードで検索", "搜索课题名、委托机构或关键词"),
+    ("검색어 지우기", "Clear search", "検索語を消す", "清除搜索词"),
+    ("빠른 검색", "Quick search", "クイック検索", "快速搜索"),
+    ("빠른 검색어", "Quick search terms", "クイック検索語", "快速搜索词"),
+    ("검색 초기화", "Reset search", "検索をリセット", "重置搜索"),
+    ("조건에 맞는 논문이 없습니다.", "No papers match this search.", "条件に合う論文がありません。", "没有符合条件的论文。"),
+    ("조건에 맞는 연구과제가 없습니다.", "No projects match this search.", "条件に合う研究課題がありません。", "没有符合条件的研究课题。"),
+    ("이 연도의 논문이 없습니다.", "There are no papers in this year.", "この年の論文はありません。", "该年份没有论文。"),
+    ("이 연도의 연구과제가 없습니다.", "There are no projects in this year.", "この年の研究課題はありません。", "该年份没有研究课题。"),
+    ("열환경", "Thermal environment", "熱環境", "热环境"),
+    ("가명정보", "Pseudonymized data", "仮名情報", "去标识化信息"),
+    ("도시숲", "Urban forest", "都市の森", "城市森林"),
+    ("가상현실", "Virtual reality", "仮想現実", "虚拟现实"),
+    ("탄소중립", "Carbon neutrality", "カーボンニュートラル", "碳中和"),
+    ("산림복지", "Forest welfare", "森林福祉", "森林福祉"),
+    ("산림청", "Korea Forest Service", "山林庁", "山林厅"),
+    ("GitHub Issue로 제출", "Submit as a GitHub Issue", "GitHub Issueで提出", "通过 GitHub Issue 提交"),
 ]

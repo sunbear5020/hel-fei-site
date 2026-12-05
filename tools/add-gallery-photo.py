@@ -6,8 +6,8 @@
         --caption "테이블마운틴에서" \
         --tag "케이프타운"
 
-- assets/gallery/thumb/<slug>.jpg (720×720, 그리드용)
-- assets/gallery/full/<slug>.jpg  (긴 변 1500px, 크게 보기용)
+- assets/gallery/thumb/<slug>.webp (720×720, 그리드용)
+- assets/gallery/full/<slug>.webp  (긴 변 1500px, 크게 보기용)
 - gallery.json 끝에 항목 한 줄 추가
 
 Pillow 가 필요합니다: python3 -m pip install pillow
@@ -66,20 +66,20 @@ def main():
     os.makedirs(FULL_DIR, exist_ok=True)
 
     im = ImageOps.exif_transpose(Image.open(args.image)).convert("RGB")
-    thumb_path = os.path.join(THUMB_DIR, f"{slug}.jpg")
-    full_path = os.path.join(FULL_DIR, f"{slug}.jpg")
-    square(im, THUMB).save(thumb_path, "JPEG", quality=80, optimize=True, progressive=True)
-    long_edge(im, FULL).save(full_path, "JPEG", quality=82, optimize=True, progressive=True)
+    thumb_path = os.path.join(THUMB_DIR, f"{slug}.webp")
+    full_path = os.path.join(FULL_DIR, f"{slug}.webp")
+    square(im, THUMB).save(thumb_path, "WEBP", quality=76, method=6)
+    long_edge(im, FULL).save(full_path, "WEBP", quality=78, method=6)
 
     with open(GALLERY_JSON, encoding="utf-8") as fh:
         data = json.load(fh)
     photos = data["photos"] if isinstance(data, dict) else data
-    if any(p.get("thumb", "").endswith(f"/{slug}.jpg") for p in photos):
+    if any(p.get("thumb", "").endswith((f"/{slug}.jpg", f"/{slug}.webp")) for p in photos):
         sys.exit(f"같은 이름의 사진이 이미 있습니다: {slug}")
 
     entry = {
-        "src": f"assets/gallery/full/{slug}.jpg",
-        "thumb": f"assets/gallery/thumb/{slug}.jpg",
+        "src": f"assets/gallery/full/{slug}.webp",
+        "thumb": f"assets/gallery/thumb/{slug}.webp",
         "alt": args.alt or args.caption or slug,
         "caption": args.caption,
         "tag": args.tag,

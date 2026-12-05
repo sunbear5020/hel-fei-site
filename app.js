@@ -204,57 +204,220 @@
     });
   }
 
-  /* ---------- Publication year filter ---------- */
+  /* =========================================================
+     Publication & project search (keyword · author · year)
+     One filter drives both lists: text search and year buttons
+     combine (AND), the count follows the visible set, and an
+     empty state offers a reset. Synonyms bridge Korean/English
+     terms a visitor would try (BVOC ↔ NVOC ↔ phytoncide, …).
+     ========================================================= */
 
-  var pubFilterBtns = Array.prototype.slice.call(doc.querySelectorAll(".pub-list .pub-filter-btn"));
-  var pubItems = Array.prototype.slice.call(doc.querySelectorAll("#pubItems > li"));
+  var SEARCH_SYNONYMS = [
+    ["bvoc", "nvocs", "nvoc", "voc", "vococs", "휘발성유기화합물", "피톤치드", "phytoncide", "phytoncides", "volatile organic compound", "volatile organic compounds", "natural volatile organic compounds"],
+    ["vr", "ar", "가상현실", "증강현실", "virtual reality", "augmented reality", "immersive", "초실감"],
+    ["열환경", "온열", "열쾌적", "thermal", "thermal comfort", "heat", "utci", "pmv", "pet", "미기상", "microclimate"],
+    ["가명정보", "가명결합", "가명", "pseudonymized", "pseudonymised", "anonymized", "anonymised", "de-identified", "linked data"],
+    ["산림치유", "숲치유", "forest therapy", "forest healing", "forest healing program"],
+    ["산림복지", "forest welfare", "forest recreation"],
+    ["도시숲", "urban forest", "urban forests"],
+    ["탄소중립", "carbon neutral", "carbon neutrality", "net zero"],
+    ["기후", "climate", "climate change"],
+    ["대기질", "air quality", "pm2.5", "pm10", "미세먼지"],
+    ["경관", "landscape", "scenery"],
+    ["인공지능", "ai", "machine learning", "머신러닝", "deep learning", "딥러닝"],
+    ["gps", "이동경로", "등산", "hiking", "trail"],
+    ["스트레스", "stress"],
+    ["우울", "불안", "depression", "anxiety", "mental health", "정신건강"],
+    ["김건우", "kim g", "kim geonwoo", "geonwoo kim", "geonwoo-kim"],
+    ["송도윤", "song d", "song doyun", "doyun song"],
+    ["조서영", "jo s", "jo seoyeong", "seoyeong cho"],
+    ["박종혜", "park j", "park jonghye", "jonghye park"],
+    ["권가은", "kwon g", "kwon gaeun", "gaeun kwon"],
+    ["김시언", "kim s", "kim sieon", "sieon kim"],
+    ["박민서", "park m", "park minseo", "minseo park"],
+    ["조정민", "jo j", "jo jeongmin", "jeongmin jo"]
+  ];
 
-  if (pubFilterBtns.length && pubItems.length) {
-    var applyPubYear = function (year) {
-      pubItems.forEach(function (li) {
-        var show = year === "all" || li.getAttribute("data-year") === year;
-        if (show) li.removeAttribute("hidden");
-        else li.setAttribute("hidden", "");
+  function fold(value) {
+    var text = String(value == null ? "" : value).toLowerCase();
+    if (text.normalize) text = text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    return text
+      .replace(/[‘’“”'"`·.,;:!?()[\]{}<>/\\|–—]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  var FOLDED_SYNONYMS = SEARCH_SYNONYMS.map(function (group) {
+    return group.map(fold);
+  });
+
+  function searchTerms(query) {
+    return fold(query)
+      .split(" ")
+      .filter(Boolean)
+      .map(function (token) {
+        for (var i = 0; i < FOLDED_SYNONYMS.length; i += 1) {
+          if (FOLDED_SYNONYMS[i].indexOf(token) >= 0) return FOLDED_SYNONYMS[i];
+        }
+        return [token];
       });
-      pubFilterBtns.forEach(function (btn) {
-        var on = btn.getAttribute("data-year") === year;
+  }
+
+  function matchesTerms(index, terms) {
+    for (var i = 0; i < terms.length; i += 1) {
+      var alternatives = terms[i];
+      var hit = false;
+      for (var j = 0; j < alternatives.length; j += 1) {
+        if (index.indexOf(alternatives[j]) >= 0) {
+          hit = true;
+          break;
+        }
+      }
+      if (!hit) return false;
+    }
+    return true;
+  }
+
+  var searchControllers = [];
+
+  function setupPubSearch(config) {
+    var wrap = doc.querySelector('[data-search="' + config.name + '"]');
+    var list = doc.getElementById(config.listId);
+    if (!wrap || !list) return;
+
+    var input = wrap.querySelector(".pub-search-input");
+    var clearBtn = wrap.querySelector("[data-search-clear]");
+    var countEl = wrap.querySelector("[data-search-count]");
+    var emptyEl = wrap.querySelector("[data-search-empty]");
+    var emptyMsg = wrap.querySelector("[data-search-empty-msg]");
+    var resetBtn = wrap.querySelector("[data-search-reset]");
+    var chips = Array.prototype.slice.call(wrap.querySelectorAll("[data-search-chip]"));
+    var yearButtons = Array.prototype.slice.call(
+      doc.querySelectorAll(config.filterSelector)
+    );
+    var items = Array.prototype.slice.call(list.children).filter(function (li) {
+      return li.tagName === "LI";
+    });
+    if (!input || !items.length) return;
+
+    var state = { year: "all", query: "" };
+
+    function indexItems() {
+      items.forEach(function (li) {
+        li.__searchIndex = fold(
+          li.textContent + " " + (li.getAttribute("data-keywords") || "")
+        );
+      });
+    }
+
+    function labelFor(total, shown) {
+      if (!state.query) return total + config.unit;
+      return total + config.unit + " 중 " + shown + config.unit;
+    }
+
+    function refresh() {
+      var terms = state.query ? searchTerms(state.query) : [];
+      var yearTotal = 0;
+      var shown = 0;
+
+      items.forEach(function (li) {
+        var inYear = state.year === "all" || li.getAttribute("data-year") === state.year;
+        if (inYear) yearTotal += 1;
+        var ok = inYear && (!terms.length || matchesTerms(li.__searchIndex || "", terms));
+        if (ok) {
+          li.removeAttribute("hidden");
+          shown += 1;
+        } else {
+          li.setAttribute("hidden", "");
+        }
+      });
+
+      if (countEl) countEl.textContent = labelFor(yearTotal, shown);
+      if (clearBtn) clearBtn.hidden = !state.query;
+      if (emptyEl) emptyEl.hidden = shown !== 0;
+      if (emptyMsg && shown === 0) {
+        emptyMsg.textContent = state.query
+          ? config.emptyQuery.replace("{q}", state.query)
+          : config.emptyYear;
+      }
+
+      yearButtons.forEach(function (btn) {
+        var on = btn.getAttribute("data-year") === state.year;
         btn.classList.toggle("is-active", on);
         btn.setAttribute("aria-pressed", on ? "true" : "false");
       });
-    };
 
-    pubFilterBtns.forEach(function (btn) {
+      chips.forEach(function (chip) {
+        var on = state.query && fold(chip.getAttribute("data-search-chip")) === fold(state.query);
+        chip.classList.toggle("is-active", !!on);
+        chip.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function setQuery(value) {
+      state.query = String(value || "").trim();
+      input.value = state.query;
+      refresh();
+    }
+
+    input.addEventListener("input", function () {
+      state.query = input.value.trim();
+      refresh();
+    });
+    input.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        setQuery("");
+      }
+    });
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function () {
+        setQuery("");
+        input.focus();
+      });
+    }
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function () {
+        state.year = "all";
+        setQuery("");
+        input.focus();
+      });
+    }
+    yearButtons.forEach(function (btn) {
       btn.addEventListener("click", function () {
-        applyPubYear(btn.getAttribute("data-year"));
+        state.year = btn.getAttribute("data-year");
+        refresh();
       });
     });
-  }
-
-  /* ---------- Research project year filter ---------- */
-
-  var projFilterBtns = Array.prototype.slice.call(doc.querySelectorAll(".project-filter-btn"));
-  var projItems = Array.prototype.slice.call(doc.querySelectorAll("#projectItems > li"));
-
-  if (projFilterBtns.length && projItems.length) {
-    var applyProjYear = function (year) {
-      projItems.forEach(function (li) {
-        var show = year === "all" || li.getAttribute("data-year") === year;
-        if (show) li.removeAttribute("hidden");
-        else li.setAttribute("hidden", "");
-      });
-      projFilterBtns.forEach(function (btn) {
-        var on = btn.getAttribute("data-year") === year;
-        btn.classList.toggle("is-active", on);
-        btn.setAttribute("aria-pressed", on ? "true" : "false");
-      });
-    };
-
-    projFilterBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        applyProjYear(btn.getAttribute("data-year"));
+    chips.forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        var value = chip.getAttribute("data-search-chip") || "";
+        setQuery(fold(state.query) === fold(value) ? "" : value);
       });
     });
+
+    indexItems();
+    refresh();
+    searchControllers.push({ reindex: indexItems, refresh: refresh });
   }
+
+  setupPubSearch({
+    name: "publications",
+    listId: "pubItems",
+    filterSelector: ".pub-list .pub-filter-btn",
+    unit: "편",
+    emptyQuery: "‘{q}’와 일치하는 논문이 없습니다.",
+    emptyYear: "이 연도의 논문이 없습니다."
+  });
+
+  setupPubSearch({
+    name: "projects",
+    listId: "projectItems",
+    filterSelector: ".project-filter .project-filter-btn",
+    unit: "건",
+    emptyQuery: "‘{q}’와 일치하는 연구과제가 없습니다.",
+    emptyYear: "이 연도의 연구과제가 없습니다."
+  });
 
   /* ---------- Media type filter ---------- */
 
@@ -406,6 +569,7 @@
       .map(function (photo, index) {
         var caption = photo.caption ? T(photo.caption) : "";
         var alt = caption || T("사진");
+        var eager = index < 4;
         return (
           '<button class="gallery-item" type="button" data-gallery="' +
           index +
@@ -416,7 +580,11 @@
           esc(photo.thumb || photo.src) +
           '" alt="' +
           esc(alt) +
-          '" width="720" height="720" loading="lazy" decoding="async" />' +
+          '" width="720" height="720" loading="' +
+          (eager ? "eager" : "lazy") +
+          '" decoding="async"' +
+          (index === 0 ? ' fetchpriority="high"' : "") +
+          " />" +
           (caption ? '<span class="gallery-cap">' + esc(caption) + "</span>" : "") +
           "</button>"
         );
@@ -854,6 +1022,23 @@
     return JSON.stringify(entry, null, 2);
   }
 
+  function issueUrl(entry) {
+    var who = entry.name || "이름 미기재";
+    var title = "[구성원 소개] " + who + (entry.tag ? " · " + entry.tag : "");
+    var body =
+      "FEI · HEL 홈페이지 구성원 소개글을 제출합니다.\n\n" +
+      "```json\n" +
+      jsonOf(entry) +
+      "\n```\n\n" +
+      "위 내용을 data/members.js 의 제 항목에 반영해 주세요.\n";
+    return (
+      "https://github.com/sunbear5020/hel-fei-site/issues/new?title=" +
+      encodeURIComponent(title) +
+      "&body=" +
+      encodeURIComponent(body)
+    );
+  }
+
   function updateComposer() {
     if (!dialog) return;
     var entry = currentEntry();
@@ -863,6 +1048,8 @@
     if (jsonBox) {
       jsonBox.textContent = jsonOf(entry);
     }
+    var issueLink = doc.getElementById("bioIssue");
+    if (issueLink) issueLink.href = issueUrl(entry);
   }
 
   function resetComposer() {
@@ -1101,6 +1288,10 @@
   doc.addEventListener("fei:i18nchange", function () {
     renderMembers();
     renderGallery();
+    searchControllers.forEach(function (controller) {
+      controller.reindex();
+      controller.refresh();
+    });
     if (dialog && dialog.open) updateComposer();
   });
 })();

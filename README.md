@@ -12,13 +12,14 @@
 ```
 index.html            페이지 마크업
 style.css             디자인 시스템과 반응형 레이아웃
-app.js                내비게이션, 스크롤 리빌, 논문·연구과제 연도 필터, 구성원 카드,
-                      소개글 작성기, 사진첩과 라이트박스 (의존성 없음)
+app.js                내비게이션, 스크롤 리빌, 논문·연구과제 검색(키워드·저자·연도),
+                      구성원 카드, 소개글 작성기, 사진첩과 라이트박스 (의존성 없음)
 data/members.js       구성원 소개 데이터 (아래 '내 소개글 고치기')
 gallery.json          사진첩 목록 (아래 '사진 추가하기')
-assets/               로고, 첫 화면 배너(hero-banner.jpg · 원본 hero-silhouette.jpg), 구성원 사진(members/),
-                      사진첩(gallery/thumb · gallery/full)
-tools/                첫 화면 배너·다국어 자료를 만드는 스크립트, 사진첩 도우미
+assets/               로고, 첫 화면 배너(hero-banner.webp · jpg 원본 · hero-silhouette.jpg), 구성원 사진(members/),
+                      사진첩(gallery/thumb · gallery/full, WebP)
+data/publications-status.json  월간 논문 갱신 결과와 검토 후보
+tools/                첫 화면 배너·다국어·사진첩·논문 갱신 스크립트
 ```
 
 ### 첫 화면 배너 (원본 그림 + 움직임)
@@ -93,7 +94,20 @@ python3 tools/make_hero_banner.py     # 원본 + 여우·순록 → assets/hero-
 
 **코드를 만지지 않고 하려면** 사이트의 구성원 섹션에서 「내 소개글 작성하기」를 누르세요.
 입력한 내용이 카드 미리보기와 `members.js`에 그대로 붙일 수 있는 형식으로 만들어지고,
-JSON을 복사하거나 메일로 보낼 수 있습니다.
+JSON을 복사하거나, 화면의 「GitHub Issue로 제출」 버튼으로 미리 채운 Issue를 열거나,
+메일로 보낼 수 있습니다. Issue는 GitHub 계정으로 로그인해 제출하며, 연구실에서 확인 후
+`data/members.js`에 반영합니다.
+
+## 논문·과제 검색
+
+논문(50편)과 연구과제(21건) 목록 위에 검색창이 있습니다.
+
+- 제목·저자·저널(과제는 과제명·발주처)을 실시간으로 찾고, 연도 버튼과 함께 좁힐 수 있습니다.
+- 결과 수가 `50편 중 3편`처럼 표시되고, 없으면 초기화 버튼이 있는 안내가 나옵니다.
+- `BVOC`↔`NVOC`↔`피톤치드`, `VR`↔`가상현실`, `열환경`↔`thermal`, `가명정보`↔`pseudonymized`,
+  구성원 이름↔영문 저자 표기(`김건우`↔`Kim G.`)처럼 동의어를 함께 찾습니다.
+  동의어 목록은 `app.js`의 `SEARCH_SYNONYMS`에서 고칩니다.
+- 빠른 검색 칩(BVOC·열환경·VR·가명정보 등)을 누르면 바로 검색됩니다.
 
 ## 사진 추가하기 (사진첩)
 
@@ -110,14 +124,14 @@ python3 tools/add-gallery-photo.py ~/Desktop/photo.jpg \
 
 **2) 직접 넣기**
 
-1. 원본을 `assets/gallery/full/<이름>.jpg` (긴 변 1500px 정도), 그리드용 정사각형을
-   `assets/gallery/thumb/<이름>.jpg` (720×720)로 저장합니다.
+1. 원본을 `assets/gallery/full/<이름>.webp` (긴 변 1500px 정도), 그리드용 정사각형을
+   `assets/gallery/thumb/<이름>.webp` (720×720)로 저장합니다.
 2. `gallery.json`의 `photos` 배열 끝에 한 줄을 추가합니다.
 
    ```json
    {
-     "src": "assets/gallery/full/table-mountain.jpg",
-     "thumb": "assets/gallery/thumb/table-mountain.jpg",
+     "src": "assets/gallery/full/table-mountain.webp",
+     "thumb": "assets/gallery/thumb/table-mountain.webp",
      "alt": "테이블마운틴에서 바라본 시내",
      "caption": "테이블마운틴에서",
      "tag": "케이프타운"
@@ -126,6 +140,12 @@ python3 tools/add-gallery-photo.py ~/Desktop/photo.jpg \
 
 `tag`가 같으면 사진첩 위의 필터 버튼 하나로 묶입니다. 새 `tag`를 쓰면 버튼이 자동으로 생깁니다.
 사진은 그리드에서 3열 정사각형으로 보이고, 누르면 크게 보기(라이트박스)가 열립니다.
+그리드 이미지는 `loading="lazy"`로 화면에 가까워질 때만 읽고, 첫 네 장만 먼저 읽습니다.
+JPG 사진을 WebP로 한꺼번에 바꾸려면:
+
+```bash
+python3 tools/convert_gallery_images.py --backup ~/gallery-jpg-backup --remove-jpg
+```
 
 ## 배포 (GitHub Pages)
 
@@ -136,7 +156,9 @@ python3 tools/add-gallery-photo.py ~/Desktop/photo.jpg \
 ## 다국어 (KR · EN · JP · ZH)
 
 헤더 오른쪽의 `KR EN JP ZH` 버튼으로 전환합니다. 선택은 `localStorage`(`fei-hel-lang`)에 남고,
-`?lang=ko|en|ja|zh` 로 바로 열 수도 있습니다. `<html lang>`도 함께 바뀝니다.
+`?lang=ko|en|ja|zh` 로 바로 열 수도 있습니다. 언어를 바꾸면 주소의 `?lang=`도 함께 바뀌어
+그 상태 그대로 공유할 수 있고, `<head>`의 `hreflang` 대체 링크도 언어별 주소를 가리킵니다.
+`<html lang>`도 함께 바뀝니다.
 
 | 파일 | 역할 |
 | --- | --- |
@@ -155,6 +177,24 @@ python3 tools/build_i18n.py --check   # 번역 없는 국문 문자열 확인 �
 `index.html`의 국문을 고치면 같은 문장을 `tools/i18n_*.py`에서도 찾아 고쳐 주세요
 (`--check`가 누락된 문장을 알려 줍니다). 일본어·중국어는 `word-break: normal`로
 글자 단위 줄바꿈을 쓰고, 국문은 기존 `keep-all`을 유지합니다.
+
+## 논문 목록·피인용 수 자동 갱신 (월 1회)
+
+`.github/workflows/update-publications.yml`이 매월 1일 06:00 KST에
+`tools/update_publications.py`를 실행합니다.
+
+- OpenAlex(저자 ORCID `0000-0002-7099-2223`)에서 논문과 피인용 수를 받고, OpenAlex에 없는
+  DOI는 Crossref에서 피인용 수를 보완합니다.
+- 각 항목의 `피인용 N` 배지와 `#pubUpdated` 날짜, 연도 필터 건수를 고쳐 커밋합니다.
+- 새 논문은 **자동으로 넣지 않고** `data/publications-status.json`에 후보로 남깁니다.
+  `--add-new`를 주면 연구실 소속이 확인되고 산림·환경·건강 분야인 영어 논문만 자동 추가합니다
+  (동명이인·다른 분야 유입 방지). 한글 제목 논문은 4개 언어 번역이 필요해 후보로만 둡니다.
+- Actions 탭에서 `Run workflow`로 직접 실행할 수 있습니다.
+
+```bash
+python3 tools/update_publications.py --check   # 파일을 고치지 않고 결과만 보기
+python3 tools/update_publications.py --add-new # 갱신 + 조건 통과 논문 추가
+```
 
 ## 프로젝트
 
