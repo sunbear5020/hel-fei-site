@@ -282,8 +282,9 @@
 
   function setupPubSearch(config) {
     var wrap = doc.querySelector('[data-search="' + config.name + '"]');
-    var list = doc.getElementById(config.listId);
-    if (!wrap || !list) return;
+    var lists = [doc.getElementById(config.listId)];
+    if (config.extraListId) lists.push(doc.getElementById(config.extraListId));
+    if (!wrap || !lists[0]) return;
 
     var input = wrap.querySelector(".pub-search-input");
     var clearBtn = wrap.querySelector("[data-search-clear]");
@@ -295,8 +296,14 @@
     var yearButtons = Array.prototype.slice.call(
       doc.querySelectorAll(config.filterSelector)
     );
-    var items = Array.prototype.slice.call(list.children).filter(function (li) {
-      return li.tagName === "LI";
+    var items = [];
+    lists.forEach(function (list) {
+      if (!list) return;
+      items = items.concat(
+        Array.prototype.slice.call(list.children).filter(function (li) {
+          return li.tagName === "LI";
+        })
+      );
     });
     if (!input || !items.length) return;
 
@@ -352,6 +359,18 @@
         chip.classList.toggle("is-active", !!on);
         chip.setAttribute("aria-pressed", on ? "true" : "false");
       });
+
+      // 과거 과제 묶음은 보이는 항목이 없으면 제목째 감춥니다(연도 필터는 최근 4년만).
+      if (config.hideEmptyPast && config.extraListId) {
+        var pastList = doc.getElementById(config.extraListId);
+        var pastWrap = pastList && pastList.closest(".project-wrap");
+        if (pastWrap) {
+          var anyVisible = Array.prototype.some.call(pastList.children, function (li) {
+            return li.tagName === "LI" && !li.hidden;
+          });
+          pastWrap.hidden = !anyVisible;
+        }
+      }
     }
 
     function setQuery(value) {
@@ -413,6 +432,8 @@
   setupPubSearch({
     name: "projects",
     listId: "projectItems",
+    extraListId: "projectPastItems",
+    hideEmptyPast: true,
     filterSelector: ".project-filter .project-filter-btn",
     unit: "건",
     emptyQuery: "‘{q}’와 일치하는 연구과제가 없습니다.",
