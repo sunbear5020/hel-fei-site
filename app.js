@@ -339,13 +339,13 @@
         }
       });
 
-      if (countEl) countEl.textContent = labelFor(yearTotal, shown);
+      if (countEl) countEl.textContent = T(labelFor(yearTotal, shown));
       if (clearBtn) clearBtn.hidden = !state.query;
       if (emptyEl) emptyEl.hidden = shown !== 0;
       if (emptyMsg && shown === 0) {
-        emptyMsg.textContent = state.query
-          ? config.emptyQuery.replace("{q}", state.query)
-          : config.emptyYear;
+        emptyMsg.textContent = T(
+          state.query ? config.emptyQuery.replace("{q}", state.query) : config.emptyYear
+        );
       }
 
       yearButtons.forEach(function (btn) {
