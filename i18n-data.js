@@ -1072,6 +1072,41 @@ window.FEI_I18N_DATA = {
       "ja": "公開中 · v0.4",
       "zh": "已上线 · v0.4"
     },
+    "Live · v0.5": {
+      "en": "Live · v0.5",
+      "ja": "公開中 · v0.5",
+      "zh": "已上线 · v0.5"
+    },
+    "박동 간격(RRI) 원시 데이터와 엑셀(.xlsx · .xls) 파일을 브라우저에서 직접 읽어 5분 epoch별 RMSSD·SDNN·pNN50을 계산하는, Apple Watch · Galaxy Watch 중심의 심혈관 반응 연구 플랫폼입니다. 커프 혈압과 환경 노출을 시간으로 결합하고, 같은 사람의 반복 측정은 랜덤 절편 혼합효과모형(REML)과 ICC · Nakagawa R²로 보고합니다.": {
+      "en": "A watch-centred cardiovascular response platform: it reads beat-to-beat R-R intervals and Excel (.xlsx · .xls) files directly in the browser and computes RMSSD, SDNN and pNN50 per 5-minute epoch, joins cuff blood pressure and environmental exposure by time, and reports repeated measurements of the same person with a random-intercept mixed model (REML), ICC and Nakagawa R².",
+      "ja": "拍動間隔（RRI）の生データと Excel（.xlsx · .xls）ファイルをブラウザ上で直接読み込み、5分 epoch ごとに RMSSD・SDNN・pNN50 を計算する、Apple Watch・Galaxy Watch 中心の心血管反応研究プラットフォームです。カフ血圧と環境曝露を時間で結合し、同じ人の反復測定はランダム切片混合効果モデル（REML）と ICC・Nakagawa R² で報告します。",
+      "zh": "以 Apple Watch・Galaxy Watch 为核心的心血管反应研究平台：在浏览器中直接读取逐拍 R-R 间期原始数据与 Excel（.xlsx · .xls）文件，按 5 分钟 epoch 计算 RMSSD、SDNN 与 pNN50，并按时间合并袖带血压与环境暴露，对同一个人的重复测量采用随机截距混合效应模型（REML）、ICC 与 Nakagawa R² 报告。"
+    },
+    "혈압(BP) · 심박수(HR) · RRI 기반 HRV": {
+      "en": "Blood pressure (BP) · Heart rate (HR) · HRV from RRI",
+      "ja": "血圧（BP）・心拍数（HR）・RRI 由来の HRV",
+      "zh": "血压（BP）·心率（HR）·基于 RRI 的 HRV"
+    },
+    "입력 형식": {
+      "en": "Input formats",
+      "ja": "入力形式",
+      "zh": "输入格式"
+    },
+    "Excel(.xlsx · .xls) · CSV · JSON · 워치 RRI": {
+      "en": "Excel (.xlsx · .xls) · CSV · JSON · watch RRI",
+      "ja": "Excel（.xlsx · .xls）・CSV・JSON・ウェアラブル RRI",
+      "zh": "Excel（.xlsx · .xls）·CSV·JSON·可穿戴 RRI"
+    },
+    "연동 기기": {
+      "en": "Integrated devices",
+      "ja": "連携デバイス",
+      "zh": "对接设备"
+    },
+    "Apple Watch · Galaxy Watch · Polar H10 · Apple Health": {
+      "en": "Apple Watch · Galaxy Watch · Polar H10 · Apple Health",
+      "ja": "Apple Watch・Galaxy Watch・Polar H10・Apple Health",
+      "zh": "Apple Watch·Galaxy Watch·Polar H10·Apple Health"
+    },
     "Live · v0.2": {
       "en": "Live · v0.2",
       "ja": "公開中 · v0.2",

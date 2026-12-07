@@ -731,22 +731,26 @@
                 <circle cx="36.2" cy="14.9" r="2.5" fill="#bd8b5e" />
               </svg>
             </span>
-            <span class="platform-badge is-live">Live · v0.4</span>
+            <span class="platform-badge is-live">Live · v0.5</span>
           </div>
           <h3 class="platform-name">HEARTMETRIC</h3>
           <p class="platform-sub">Environmental Cardiovascular Response Platform</p>
-          <p class="platform-chips">Blood Pressure · Heart Rate · HRV · Environmental Exposure</p>
+          <p class="platform-chips">R-R Interval · Heart Rate · HRV · Blood Pressure · Environmental Exposure</p>
           <p class="platform-text">
-            혈압(BP)과 심박수(HR), 심박변이도(HRV)로 도시숲과 산림치유환경에서의 생리적 반응을 정량적으로 평가하는 연구 플랫폼입니다. v0.4는 같은 사람의 반복 측정을 독립으로 세지 않도록 랜덤 절편 혼합효과모형(REML)을 적합하고, ICC와 Nakagawa R², 피험자별 민감도 기울기, 피험자 내 Z-score를 함께 보고합니다.
+            박동 간격(RRI) 원시 데이터와 엑셀(.xlsx · .xls) 파일을 브라우저에서 직접 읽어 5분 epoch별 RMSSD·SDNN·pNN50을 계산하는, Apple Watch · Galaxy Watch 중심의 심혈관 반응 연구 플랫폼입니다. 커프 혈압과 환경 노출을 시간으로 결합하고, 같은 사람의 반복 측정은 랜덤 절편 혼합효과모형(REML)과 ICC · Nakagawa R²로 보고합니다.
           </p>
           <dl class="platform-facts">
             <div>
               <dt>측정 지표</dt>
-              <dd>혈압(BP) · 심박수(HR) · 심박변이도(HRV)</dd>
+              <dd>혈압(BP) · 심박수(HR) · RRI 기반 HRV</dd>
             </div>
             <div>
-              <dt>연동 설계</dt>
-              <dd>Oura Ring 5 · Apple Watch · Apple Health</dd>
+              <dt>입력 형식</dt>
+              <dd>Excel(.xlsx · .xls) · CSV · JSON · 워치 RRI</dd>
+            </div>
+            <div>
+              <dt>연동 기기</dt>
+              <dd>Apple Watch · Galaxy Watch · Polar H10 · Apple Health</dd>
             </div>
             <div>
               <dt>적용 환경</dt>
