@@ -1067,6 +1067,11 @@ window.FEI_I18N_DATA = {
       "ja": "公開中 · v0.3",
       "zh": "已上线 · v0.3"
     },
+    "Live · v0.4": {
+      "en": "Live · v0.4",
+      "ja": "公開中 · v0.4",
+      "zh": "已上线 · v0.4"
+    },
     "Live · v0.2": {
       "en": "Live · v0.2",
       "ja": "公開中 · v0.2",
@@ -1081,6 +1086,11 @@ window.FEI_I18N_DATA = {
       "en": "Naver Blog",
       "ja": "ブログ",
       "zh": "博客"
+    },
+    "혈압(BP)과 심박수(HR), 심박변이도(HRV)로 도시숲과 산림치유환경에서의 생리적 반응을 정량적으로 평가하는 연구 플랫폼입니다. v0.4는 같은 사람의 반복 측정을 독립으로 세지 않도록 랜덤 절편 혼합효과모형(REML)을 적합하고, ICC와 Nakagawa R², 피험자별 민감도 기울기, 피험자 내 Z-score를 함께 보고합니다.": {
+      "en": "A research platform that quantifies physiological responses in urban forests and forest-healing environments from blood pressure (BP), heart rate (HR) and heart rate variability (HRV). v0.4 fits a random-intercept mixed model (REML) so that repeated measurements of the same person are not counted as independent, and reports ICC, Nakagawa R², per-subject sensitivity slopes and within-subject z-scores.",
+      "ja": "血圧（BP）・心拍数（HR）・心拍変動（HRV）から、都市の森や森林癒し環境での生理的反応を定量的に評価する研究プラットフォームです。v0.4は同じ人の反復測定を独立と数えないようランダム切片混合効果モデル（REML）を適合し、ICCとNakagawa R²、被験者ごとの感度傾き、被験者内Zスコアを併せて報告します。",
+      "zh": "以血压（BP）、心率（HR）与心率变异性（HRV）定量评估城市森林与森林疗愈环境中生理反应的研究平台。v0.4 拟合随机截距混合效应模型（REML），避免把同一个人的重复测量当作独立观测，并同时报告 ICC、Nakagawa R²、受试者个体敏感度斜率与受试者内 Z 分数。"
     },
     "혈압(BP)과 심박수(HR), 심박변이도(HRV)로 도시숲과 산림치유환경에서의 생리적 반응을 정량적으로 평가하는 연구 플랫폼입니다. v0.3은 아침 커프 혈압을 앵커로 전날 야간 웨어러블·환경 데이터를 결합하고, 비교하는 모든 지표에 BH-FDR·Holm 다중 비교 보정을 적용하며, 일자×스트림 타임라인 갭 맵으로 관측이 없는 날을 그대로 드러냅니다.": {
       "en": "A research platform that quantifies physiological responses in urban forests and forest-healing environments from blood pressure (BP), heart rate (HR) and heart rate variability (HRV). v0.3 anchors on the morning cuff reading and joins the preceding night's wearable and environmental rows (overnight_morning), applies Benjamini–Hochberg FDR and Holm correction to every compared metric, and exposes days without an observation in a date × stream timeline gap map.",
