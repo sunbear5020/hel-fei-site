@@ -1167,10 +1167,10 @@ window.FEI_I18N_DATA = {
       "ja": "都市の森・森林癒し環境",
       "zh": "城市森林·森林疗愈环境"
     },
-    "고대 향의 역사와 후각 과학을 연결해 맞춤 향수 추천과 DIY 조향 가이드를 제공하고, GC-MS 조성표를 공개 분자 라이브러리에 매칭해 머무름 지수(RI)로 동정을 교차 검증하며, 같은 조성을 피부·공간·시향 세 노선으로 일괄 평가하는 플랫폼입니다. v0.4는 미동정 피크에 RI 근접 후보를 참고용으로 제시하고, 대표 천연 아코드 프리셋과 내 아코드 저장을 더했습니다.": {
-      "en": "A platform that connects the history of ancient aromas with olfactory science to offer personalised fragrance recommendations and DIY blending guides, matches a GC-MS composition table against a public molecule library and cross-checks each identification with a literature retention index, and judges one concentrate on skin, ambient and scent-card routes at once. v0.4 adds retention-index candidates for unidentified peaks, three natural accord presets and saved accords in the browser.",
-      "ja": "古代の香りの歴史と嗅覚科学をつなぎ、パーソナルな香水の推薦とDIY調香ガイドを提供し、GC-MSの組成表を公開分子ライブラリに照合して文献の保持指数（RI）で同定を照合、同じ組成を皮膚・空間・匂い紙の三つの条件で一括評価するプラットフォームです。v0.4は未同定ピークにRI近傍の候補を示し、代表的な天然アコードのプリセットとマイアコードの保存を加えました。",
-      "zh": "连接古代香史与嗅觉科学，提供个性化香水推荐与DIY调香指南，将GC-MS组成表与公开分子库比对并用文献保留指数（RI）核对每一处鉴定，同时把同一组成在皮肤、空间与闻香纸三种条件下统一评估的平台。v0.4为未鉴定峰给出RI近邻候选，并新增天然香基预设与浏览器内保存我的香基。"
+    "고대 향의 역사와 후각 과학을 연결해 맞춤 향수 추천과 DIY 조향 가이드를 제공하고, GC-MS 조성표를 공개 분자 라이브러리에 매칭해 머무름 지수(RI)로 동정을 교차 검증하며, 같은 조성을 피부·공간·시향 세 노선으로 일괄 평가하는 플랫폼입니다. v0.5는 아코드를 버전별로 쌓고 이전 버전과의 원료·노트·3노선 안전 여유 차이를 비교하며, KR/EN 전환과 문헌 검증 산림 정유 성분 10종(53개 분자)을 더했습니다.": {
+      "en": "A platform that connects the history of ancient aromas with olfactory science to offer personalised fragrance recommendations and DIY blending guides, matches a GC-MS composition table against a public molecule library and cross-checks each identification with a literature retention index, and judges one concentrate on skin, ambient and scent-card routes at once. v0.5 adds a numbered accord version history with material, note and three-route safety diffs, a KR/EN toggle, and ten literature-verified forest essential-oil constituents (53 molecules).",
+      "ja": "古代の香りの歴史と嗅覚科学をつなぎ、パーソナルな香水の推薦とDIY調香ガイドを提供し、GC-MSの組成表を公開分子ライブラリに照合して文献の保持指数（RI）で同定を照合、同じ組成を皮膚・空間・匂い紙の三つの条件で一括評価するプラットフォームです。v0.5はアコードをバージョンごとに蓄積し、前のバージョンとの原料・ノート・3ルート安全余裕の差を比較できるようにし、KR/EN切替と文献検証済みの森林精油成分10種（53分子）を加えました。",
+      "zh": "连接古代香史与嗅觉科学，提供个性化香水推荐与DIY调香指南，将GC-MS组成表与公开分子库比对并用文献保留指数（RI）核对每一处鉴定，同时把同一组成在皮肤、空间与闻香纸三种条件下统一评估的平台。v0.5新增按版本保存香基的历史记录并可比较原料、香调与三条路线安全余量的差异，加入韩英切换以及10种经文献核实的森林精油成分（共53个分子）。"
     },
     "구성 모듈": {
       "en": "Modules",
