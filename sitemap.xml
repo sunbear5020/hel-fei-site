@@ -3,36 +3,36 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sunbear5020.github.io/hel-fei-site/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sunbear5020.github.io/hel-fei-site/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sunbear5020.github.io/hel-fei-site/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://sunbear5020.github.io/hel-fei-site/?lang=en" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://sunbear5020.github.io/hel-fei-site/?lang=ja" />
-    <xhtml:link rel="alternate" hreflang="zh" href="https://sunbear5020.github.io/hel-fei-site/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://sunbear5020.github.io/hel-fei-site/?lang=zh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sunbear5020.github.io/hel-fei-site/" />
   </url>
   <url>
     <loc>https://sunbear5020.github.io/hel-fei-site/?lang=ko</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://sunbear5020.github.io/hel-fei-site/?lang=en</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunbear5020.github.io/hel-fei-site/?lang=ja</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sunbear5020.github.io/hel-fei-site/?lang=zh</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -1112,10 +1112,10 @@ window.FEI_I18N_DATA = {
       "ja": "血圧（BP）・心拍数（HR）・心拍変動（HRV）から、都市の森や森林癒し環境での生理的反応を定量的に評価する研究プラットフォームです。v0.3は朝のカフ血圧をアンカーに前夜のウェアラブル・環境データを結合し（overnight_morning）、比較するすべての指標にBH-FDR・Holmの多重比較補正を適用し、日付×ストリームのタイムラインギャップマップで観測のない日をそのまま示します。",
       "zh": "以血压（BP）、心率（HR）与心率变异性（HRV）定量评估城市森林与森林疗愈环境中生理反应的研究平台。v0.3 以晨间袖带血压为锚点合并前夜的穿戴与环境数据（overnight_morning），对每个比较指标应用 BH-FDR 与 Holm 多重比较校正，并以日期×数据流的时间轴缺口图直接呈现没有观测的日子。"
     },
-    "경상국립대학교 김건우 교수 | FEI · HEL 인간환경연구실 (산림환경자원학과)": {
-      "en": "Prof. Geonwoo Kim, Gyeongsang National University | FEI · HEL Human & Environmental Lab (Dept. of Forest Environmental Resources)",
-      "ja": "慶尚国立大学 金建佑 教授 | FEI · HEL 人間環境研究室（森林環境資源学科）",
-      "zh": "庆尚国立大学 金建佑 教授 | FEI · HEL 人类环境研究室（森林环境资源学科）"
+    "경상국립대학교(경상대) 김건우 교수 | FEI · HEL 인간환경연구실 (산림환경자원학과)": {
+      "en": "Prof. Geonwoo Kim, Gyeongsang National University (GNU, formerly Gyeongsang National University) | FEI · HEL Human & Environmental Lab (Dept. of Forest Environmental Resources)",
+      "ja": "慶尚国立大学校（旧・慶尚大学校）金建佑 教授 | FEI · HEL 人間環境研究室（森林環境資源学科）",
+      "zh": "庆尚国立大学（原庆尚大学）金建佑 教授 | FEI · HEL 人类环境研究室（森林环境资源学科）"
     },
     "측정 지표": {
       "en": "Measures",
@@ -2887,15 +2887,15 @@ window.FEI_I18N_DATA = {
       "ja": "地図で開く",
       "zh": "在地图中打开"
     },
-    "경상국립대학교 환경산림과학부 산림환경자원학과 김건우 교수의 인간환경연구실(FEI · HEL · Formula for Environmental Intelligence, Human & Environmental Lab). 산림치유, 산림환경·미기상 공간분석, 가명정보 결합 연구와 대국민 산림복지 서비스 「숲결」을 연구합니다.": {
-      "en": "The Human & Environmental Lab of Professor Geonwoo Kim, Department of Forest Environmental Resources, Gyeongsang National University (FEI · HEL · Formula for Environmental Intelligence, Human & Environmental Lab). We study forest healing, forest environment and microclimate spatial analysis, pseudonymized data linkage, and the public forest-welfare service Soopgyeol.",
+    "경상국립대학교(옛 경상대) 환경산림과학부 산림환경자원학과 김건우 교수(Geonwoo Kim)의 인간환경연구실(FEI · HEL · Formula for Environmental Intelligence, Human & Environmental Lab). 산림치유, 산림환경·미기상 공간분석, 가명정보 결합 연구와 대국민 산림복지 서비스 「숲결」을 연구·기획합니다.": {
+      "en": "The Human & Environmental Lab of Professor Geonwoo Kim, Department of Forest Environmental Resources, Gyeongsang National University (formerly Gyeongsang National University; FEI · HEL · Formula for Environmental Intelligence, Human & Environmental Lab). We research and plan forest healing, forest environment and microclimate spatial analysis, pseudonymized data linkage, and the public forest-welfare service Soopgyeol.",
       "ja": "慶尚国立大学校 環境林産科学部 森林環境資源学科 金建佑教授の人間環境研究室（FEI · HEL · Formula for Environmental Intelligence, Human & Environmental Lab）。森林癒し、森林環境・微気象の空間解析、仮名情報の結合研究、国民向け森林福祉サービス「森結（スプキョル）」を研究しています。",
       "zh": "庆尚国立大学环境林产科学部森林环境资源学科金建佑教授的人类环境研究室（FEI · HEL · Formula for Environmental Intelligence, Human & Environmental Lab）。研究森林疗愈、森林环境与微气象空间分析、假名信息结合，以及面向公众的森林福祉服务「森结」。"
     },
-    "경상국립대학교, 김건우, 김건우 교수, 경상국립대 김건우, 산림환경자원학과, 환경산림과학부, 인간환경연구실, FEI · HEL, FEI, HEL, 산림치유, 숲결, 산림복지, 산림환경, 미기상, 산림치유 효과, 가명정보 결합, 경상국립대학교 산림환경자원학과 교수": {
-      "en": "Gyeongsang National University, Geonwoo Kim, Professor Geonwoo Kim, Department of Forest Environmental Resources, College of Agriculture and Life Sciences, Human & Environmental Lab, FEI · HEL, forest healing, Soopgyeol, forest welfare, forest environment, microclimate, pseudonymized data linkage",
-      "ja": "慶尚国立大学校, 金建佑, 金建佑教授, 森林環境資源学科, 環境林産科学部, 人間環境研究室, FEI · HEL, 森林癒し, 森結, 森林福祉, 森林環境, 微気象, 仮名情報の結合",
-      "zh": "庆尚国立大学, 金建佑, 金建佑教授, 森林环境资源学科, 环境林产科学部, 人类环境研究室, FEI · HEL, 森林疗愈, 森结, 森林福祉, 森林环境, 微气象, 假名信息结合"
+    "경상국립대학교, 경상국립대, 경상대, 경상대학교, 김건우, 김건우 교수, 경상국립대 김건우, 경상국립대학교 김건우, 경상대 김건우, Geonwoo Kim, 산림환경자원학과, 환경산림과학부, 산림복지학, 인간환경연구실, FEI · HEL, FEI, HEL, 산림치유, 숲결, 산림복지, 산림환경, 미기상, 산림치유 효과, 가명정보 결합, 경상국립대학교 산림환경자원학과 교수": {
+      "en": "Gyeongsang National University, GNU, Geonwoo Kim, Professor Geonwoo Kim, Department of Forest Environmental Resources, College of Agriculture and Life Sciences, Forest Welfare Studies, Human & Environmental Lab, FEI · HEL, forest healing, Soopgyeol, forest welfare, forest environment, microclimate, pseudonymized data linkage",
+      "ja": "慶尚国立大学校, 慶尚大学校, 金建佑, 金建佑教授, 森林環境資源学科, 環境林産科学部, 森林福祉学, 人間環境研究室, FEI · HEL, 森林癒し, 森結, 森林福祉, 森林環境, 微気象, 仮名情報の結合",
+      "zh": "庆尚国立大学, 庆尚大学, 金建佑, 金建佑教授, 森林环境资源学科, 环境林产科学部, 森林福祉学, 人类环境研究室, FEI · HEL, 森林疗愈, 森结, 森林福祉, 森林环境, 微气象, 假名信息结合"
     },
     "김건우 (Geonwoo Kim), FEI · HEL, Gyeongsang National University": {
       "en": "Geonwoo Kim, FEI · HEL, Gyeongsang National University",
@@ -2907,10 +2907,10 @@ window.FEI_I18N_DATA = {
       "ja": "FEI · HEL 人間環境研究室 · 慶尚国立大学校",
       "zh": "FEI · HEL 人类环境研究室 · 庆尚国立大学"
     },
-    "경상국립대학교 김건우 교수 · FEI · HEL 인간환경연구실": {
-      "en": "Professor Geonwoo Kim, Gyeongsang National University · FEI · HEL Human & Environmental Lab",
-      "ja": "慶尚国立大学校 金建佑教授 · FEI · HEL 人間環境研究室",
-      "zh": "庆尚国立大学金建佑教授 · FEI · HEL 人类环境研究室"
+    "경상국립대학교(경상대) 김건우 교수 · FEI · HEL 인간환경연구실": {
+      "en": "Professor Geonwoo Kim, Gyeongsang National University (GNU) · FEI · HEL Human & Environmental Lab",
+      "ja": "慶尚国立大学校（旧・慶尚大学校）金建佑教授 · FEI · HEL 人間環境研究室",
+      "zh": "庆尚国立大学（原庆尚大学）金建佑教授 · FEI · HEL 人类环境研究室"
     },
     "등대에서 곰과 여우, 순록까지 이어지는 FEI · HEL 연구실 실루엣 배너": {
       "en": "The FEI · HEL silhouette banner: from the lighthouse to the bear, the fox and the reindeer",

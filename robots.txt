@@ -2,5 +2,10 @@ User-agent: *
 Allow: /
 Disallow: /tools/
 
-# NAVER (Yeti), Google, Bing, Daum all follow the rules above.
+# NAVER Yeti (네이버 검색로봇) — explicitly allowed
+User-agent: Yeti
+Allow: /
+Disallow: /tools/
+
+# Googlebot, Bing, Daum all follow the rules above.
 Sitemap: https://sunbear5020.github.io/hel-fei-site/sitemap.xml
