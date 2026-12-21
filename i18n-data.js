@@ -2652,6 +2652,206 @@ window.FEI_I18N_DATA = {
       "ja": "花飾りに囲まれた式場の壇上で教え子の結婚式の成婚文を朗読する金建佑教授",
       "zh": "在花饰环绕的礼堂礼台上为弟子婚礼宣读证婚词的金建佑教授"
     },
+    "V&A 워터프런트와 테이블마운틴": {
+      "en": "V&A Waterfront and Table Mountain",
+      "ja": "V&Aウォーターフロントとテーブルマウンテン",
+      "zh": "V&A码头与桌山"
+    },
+    "케이프포인트의 청록빛 만": {
+      "en": "Turquoise bay at Cape Point",
+      "ja": "ケープポイントのターコイズ色の湾",
+      "zh": "开普角的碧蓝海湾"
+    },
+    "케이프포인트 돌 전망대에서": {
+      "en": "At the stone overlook at Cape Point",
+      "ja": "ケープポイントの石の展望台にて",
+      "zh": "开普角石砌观景台"
+    },
+    "케이프포인트 거리 표지판": {
+      "en": "Cape Point signpost",
+      "ja": "ケープポイントの距離標識",
+      "zh": "开普角距离路标"
+    },
+    "볼더스비치로 향하는 길": {
+      "en": "Path to Boulders Beach",
+      "ja": "ボルダーズビーチへ向かう道",
+      "zh": "通往博尔德斯海滩的小路"
+    },
+    "볼더스비치의 화강암 바위와 얕은 만": {
+      "en": "Granite boulders and shallow bay at Boulders Beach",
+      "ja": "ボルダーズビーチの花崗岩と浅い湾",
+      "zh": "博尔德斯海滩的花岗岩与浅湾"
+    },
+    "볼더스 방문자센터 앞": {
+      "en": "In front of the Boulders Visitor Centre",
+      "ja": "ボルダーズ・ビジターセンターの前で",
+      "zh": "博尔德斯游客中心前"
+    },
+    "펭귄 그림과 함께": {
+      "en": "With the penguin graphic",
+      "ja": "ペンギンの絵と一緒に",
+      "zh": "与企鹅图案合影"
+    },
+    "볼더스 방문자센터에서": {
+      "en": "At the Boulders Visitor Centre",
+      "ja": "ボルダーズ・ビジターセンターにて",
+      "zh": "在博尔德斯游客中心"
+    },
+    "모래 언덕에 모인 아프리카펭귄": {
+      "en": "African penguins on the sand",
+      "ja": "砂丘に集まるアフリカペンギン",
+      "zh": "沙丘上的非洲企鹅"
+    },
+    "볼더스비치 데크에서": {
+      "en": "On the boardwalk at Boulders Beach",
+      "ja": "ボルダーズビーチの木道にて",
+      "zh": "博尔德斯海滩木栈道上"
+    },
+    "레스티오 풀의 꽃이삭": {
+      "en": "Restio flower spikes",
+      "ja": "レスティオの花穂",
+      "zh": "绒草花穗"
+    },
+    "테이블마운틴에서 내려다본 해안 도시": {
+      "en": "Coastal city seen from Table Mountain",
+      "ja": "テーブルマウンテンから見下ろす海岸の街",
+      "zh": "从桌山俯瞰海岸城市"
+    },
+    "테이블마운틴에서 본 케이프타운 시내와 테이블만": {
+      "en": "Cape Town City Bowl and Table Bay from Table Mountain",
+      "ja": "テーブルマウンテンから望むケープタウン市街とテーブル湾",
+      "zh": "从桌山眺望开普敦市区与桌湾"
+    },
+    "분홍빛 핀보스 에리카": {
+      "en": "Pink fynbos erica",
+      "ja": "ピンクのフィンボス・エリカ",
+      "zh": "粉色的凡波斯欧石楠"
+    },
+    "테이블마운틴 나무 전망 데크": {
+      "en": "Table Mountain viewing deck",
+      "ja": "テーブルマウンテンの木の展望デッキ",
+      "zh": "桌山木质观景平台"
+    },
+    "프란슈후크 와인 트램 안에서": {
+      "en": "Inside the Franschhoek Wine Tram",
+      "ja": "フランシュフック・ワイントラムの車内",
+      "zh": "弗朗斯胡克葡萄酒电车车厢内"
+    },
+    "와이너리 테라스에서": {
+      "en": "On the winery terrace",
+      "ja": "ワイナリーのテラスにて",
+      "zh": "酒庄露台上"
+    },
+    "와이너리 마당의 큰 참나무": {
+      "en": "The great oak in the winery courtyard",
+      "ja": "ワイナリーの中庭の大きなオークの木",
+      "zh": "酒庄庭院里的大橡树"
+    },
+    "와이너리에서 와인 한 잔": {
+      "en": "A glass of wine at the winery",
+      "ja": "ワイナリーでワインを一杯",
+      "zh": "在酒庄举杯"
+    },
+    "정박한 배와 상점이 늘어선 V&A 워터프런트 항구 너머로 우뚝 솟은 테이블마운틴": {
+      "en": "Table Mountain rising behind the boats and shops of the V&A Waterfront harbour",
+      "ja": "係留された船と店が並ぶV&Aウォーターフロントの港の向こうにそびえるテーブルマウンテン",
+      "zh": "停泊的船只与店铺林立的V&A码头港口后方耸立的桌山"
+    },
+    "케이프포인트 절벽 아래 펼쳐진 청록빛 만과 흰 모래 해변, 구불구불한 산책로": {
+      "en": "A turquoise bay, white-sand beach and winding trail seen below the cliffs of Cape Point",
+      "ja": "ケープポイントの崖の下に広がるターコイズ色の湾と白い砂浜、曲がりくねった遊歩道",
+      "zh": "开普角悬崖下方的碧蓝海湾、白色沙滩与蜿蜒步道"
+    },
+    "돌 난간 너머로 바다를 바라보며 서 있는 두 사람": {
+      "en": "Two people standing by a low stone wall looking out over the sea",
+      "ja": "低い石の壁越しに海を眺めて立つ二人",
+      "zh": "站在低矮石墙边眺望大海的两个人"
+    },
+    "세계 여러 도시까지의 거리를 적은 케이프포인트 표지판과 바다를 가리키는 사람": {
+      "en": "The Cape Point signpost showing distances to cities around the world, with a visitor pointing toward the sea",
+      "ja": "世界各地の都市までの距離が記されたケープポイントの標識と、海を指さす人",
+      "zh": "写有世界各地城市距离的开普角路标与指向大海的游客"
+    },
+    "담장과 나무 울타리 사이 산책로를 걷는 사람들, 뒤로 산이 보인다": {
+      "en": "People walking along a path between a wall and a wooden fence, with a mountain behind",
+      "ja": "塀と木の柵の間の道を歩く人々、背後に山が見える",
+      "zh": "走在围墙与木栅栏之间小路上的人们，身后可见山峦"
+    },
+    "매끈한 화강암 바위가 둘러싼 볼더스비치의 잔잔하고 얕은 만": {
+      "en": "The calm, shallow bay of Boulders Beach ringed by smooth granite boulders",
+      "ja": "なめらかな花崗岩の岩に囲まれたボルダーズビーチの穏やかで浅い湾",
+      "zh": "被光滑花岗岩巨石环绕的博尔德斯海滩平静浅湾"
+    },
+    "펭귄 그림이 그려진 볼더스 방문자센터 표지판 옆에 선 사람": {
+      "en": "A person standing beside the Boulders Visitor Centre sign with its penguin graphic",
+      "ja": "ペンギンの絵が描かれたボルダーズ・ビジターセンターの標識のそばに立つ人",
+      "zh": "站在绘有企鹅图案的博尔德斯游客中心标牌旁的人"
+    },
+    "볼더스 방문자센터 표지판의 펭귄 부리 쪽으로 손을 뻗은 사람": {
+      "en": "A person reaching toward the beak of the penguin on the Boulders Visitor Centre sign",
+      "ja": "ボルダーズ・ビジターセンターの標識のペンギンのくちばしに手を伸ばす人",
+      "zh": "将手伸向博尔德斯游客中心标牌上企鹅嘴部的人"
+    },
+    "볼더스 방문자센터 표지판 앞에서 엄지손가락을 들어 보이는 사람": {
+      "en": "A person giving a thumbs-up in front of the Boulders Visitor Centre sign",
+      "ja": "ボルダーズ・ビジターセンターの標識の前で親指を立てて見せる人",
+      "zh": "在博尔德斯游客中心标牌前竖起大拇指的人"
+    },
+    "하얀 모래 언덕과 관목 사이에 모여 있는 아프리카펭귄 무리": {
+      "en": "A colony of African penguins gathered among white sand dunes and shrubs",
+      "ja": "白い砂丘と低木の間に集まるアフリカペンギンの群れ",
+      "zh": "聚集在白色沙丘与灌木之间的非洲企鹅群"
+    },
+    "나무 데크 난간에 서서 휴대전화로 사진을 찍는 사람들": {
+      "en": "People standing at the wooden boardwalk railing taking photos with their phones",
+      "ja": "木道の手すりに立って携帯電話で写真を撮る人々",
+      "zh": "站在木栈道栏杆边用手机拍照的游客"
+    },
+    "가느다란 줄기 끝에 주황빛 꽃이삭이 달린 핀보스 레스티오": {
+      "en": "Fynbos restio with orange flower spikes at the tips of slender stems",
+      "ja": "細い茎の先にオレンジ色の花穂をつけたフィンボスのレスティオ",
+      "zh": "细长茎端结着橙色花穗的凡波斯绒草"
+    },
+    "테이블마운틴 사면 너머로 도시와 햇빛이 반짝이는 바다가 펼쳐진 풍경": {
+      "en": "The city and the sunlit sea stretching out beyond the slopes of Table Mountain",
+      "ja": "テーブルマウンテンの斜面の向こうに街と光り輝く海が広がる風景",
+      "zh": "桌山坡地之外城市与波光粼粼的大海铺展的景色"
+    },
+    "돌 난간에 기대어 케이프타운 시내와 테이블만을 내려다보는 두 사람": {
+      "en": "Two people at a stone wall looking down over the Cape Town City Bowl and Table Bay",
+      "ja": "石の壁にもたれてケープタウン市街とテーブル湾を見下ろす二人",
+      "zh": "倚着石墙俯瞰开普敦市区与桌湾的两个人"
+    },
+    "가느다란 잎 사이로 분홍빛 작은 꽃이 무리지어 핀 핀보스 에리카": {
+      "en": "Fynbos erica covered in clusters of tiny pink flowers among slender leaves",
+      "ja": "細い葉の間にピンク色の小さな花を群生させたフィンボス・エリカ",
+      "zh": "细长叶片间簇拥着粉色小花的凡波斯欧石楠"
+    },
+    "나무 전망 데크에 서서 멀리 바다를 바라보는 사람": {
+      "en": "A person standing on the wooden viewing deck looking out toward the distant sea",
+      "ja": "木の展望デッキに立って遠くの海を眺める人",
+      "zh": "站在木质观景平台上眺望远处大海的人"
+    },
+    "나무 벤치와 붉은 창틀의 트램 객차 안에 앉아 있는 일행들": {
+      "en": "Passengers seated on wooden benches inside a tram carriage with red window frames",
+      "ja": "木のベンチと赤い窓枠のトラム車両に座る乗客たち",
+      "zh": "坐在配有木长椅与红色窗框的电车车厢里的乘客们"
+    },
+    "흰 파라솔이 걸린 와이너리 야외 테라스에 앉아 미소 짓는 사람": {
+      "en": "A person smiling at an outdoor winery table beneath white parasols",
+      "ja": "白いパラソルの下、ワイナリーの屋外テーブルで微笑む人",
+      "zh": "坐在白色遮阳伞下酒庄户外餐桌旁微笑的人"
+    },
+    "케이프 더치 양식 건물 마당에 우뚝 선 커다란 참나무 노거수": {
+      "en": "A large veteran oak tree standing in the courtyard of a Cape Dutch building",
+      "ja": "ケープ・ダッチ様式の建物の中庭に立つ大きな樫の老木",
+      "zh": "矗立在开普荷兰式建筑庭院中的古老橡树"
+    },
+    "와이너리 야외 테라스에서 와인잔을 들어 보이는 사람": {
+      "en": "A person raising a glass of wine on the outdoor terrace of a winery",
+      "ja": "ワイナリーの屋外テラスでワイングラスを掲げて見せる人",
+      "zh": "在酒庄户外露台上举起酒杯的人"
+    },
     "김건우 교수": {
       "en": "Professor Geonwoo Kim",
       "ja": "金建佑教授",
