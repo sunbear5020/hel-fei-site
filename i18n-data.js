@@ -557,20 +557,20 @@ window.FEI_I18N_DATA = {
       "ja": "主な研究課題",
       "zh": "主要研究课题"
     },
-    "산림청과 한국산림복지진흥원, 국립산림과학원, 한국연구재단, 그리고 기업·병원·대학과 함께 수행한 연구과제 21건입니다. 최근 4년 과제는 연도를 눌러 골라 보시고, 2023년 이전의 주요 완료 과제는 아래에 함께 모았습니다.": {
-      "en": "Twenty-one projects carried out with the Korea Forest Service, the Korea Forest Welfare Institute, the National Institute of Forest Science, the National Research Foundation of Korea, and partners in industry, hospitals and universities. Use the year buttons for the last four years; selected completed projects from before 2023 are gathered below.",
-      "ja": "山林庁、韓国森林福祉振興院、国立山林科学院、韓国研究財団、そして企業・病院・大学とともに進めた研究課題21件です。直近4年の課題は年を押して絞り込めます。2023年以前の主な完了課題は下にまとめています。",
-      "zh": "与山林厅、韩国森林福祉振兴院、国立山林科学院、韩国研究财团以及企业、医院、大学共同完成的21项研究课题。近四年的课题可按年份筛选，2023年以前的主要已完成课题汇总于下方。"
+    "산림청과 한국산림복지진흥원, 국립산림과학원, 한국연구재단, 그리고 기업·병원·대학과 함께 수행한 연구과제 19건입니다. 최근 3년 과제는 연도를 눌러 골라 보시고, 2023년 이전의 주요 완료 과제는 아래에 함께 모았습니다.": {
+      "en": "Nineteen projects carried out with the Korea Forest Service, the Korea Forest Welfare Institute, the National Institute of Forest Science, the National Research Foundation of Korea, and partners in industry, hospitals and universities. Use the year buttons for the last three years; selected completed projects from before 2023 are gathered below.",
+      "ja": "山林庁、韓国森林福祉振興院、国立山林科学院、韓国研究財団、そして企業・病院・大学とともに進めた研究課題19件です。直近3年の課題は年を押して絞り込めます。2023年以前の主な完了課題は下にまとめています。",
+      "zh": "与山林厅、韩国森林福祉振兴院、国立山林科学院、韩国研究财团以及企业、医院、大学共同完成的19项研究课题。近三年的课题可按年份筛选，2023年以前的主要已完成课题汇总于下方。"
     },
-    "2024–2027": {
-      "en": "2024–2027",
-      "ja": "2024–2027",
-      "zh": "2024–2027"
+    "2024–2026": {
+      "en": "2024–2026",
+      "ja": "2024–2026",
+      "zh": "2024–2026"
     },
-    "15건": {
-      "en": "15 projects",
-      "ja": "15件",
-      "zh": "15项"
+    "13건": {
+      "en": "13 projects",
+      "ja": "13件",
+      "zh": "13项"
     },
     "연도별로 연구과제 보기": {
       "en": "Filter projects by year",
@@ -581,11 +581,6 @@ window.FEI_I18N_DATA = {
       "en": "All",
       "ja": "すべて",
       "zh": "全部"
-    },
-    "2027": {
-      "en": "2027",
-      "ja": "2027",
-      "zh": "2027"
     },
     "2026": {
       "en": "2026",
@@ -601,26 +596,6 @@ window.FEI_I18N_DATA = {
       "en": "2024",
       "ja": "2024",
       "zh": "2024"
-    },
-    "우주기술실용화촉진사업": {
-      "en": "Space Technology Commercialization Promotion Programme",
-      "ja": "宇宙技術実用化促進事業",
-      "zh": "太空技术实用化促进项目"
-    },
-    "우주항공청 · 2027": {
-      "en": "Korea AeroSpace Administration · 2027",
-      "ja": "宇宙航空庁・2027",
-      "zh": "宇宙航空厅·2027"
-    },
-    "심의 중": {
-      "en": "Under review",
-      "ja": "審査中",
-      "zh": "评审中"
-    },
-    "진주시 탄소중립지원센터 정책연구과제": {
-      "en": "Jinju Carbon Neutrality Support Center policy research project",
-      "ja": "晋州市カーボンニュートラル支援センター政策研究課題",
-      "zh": "晋州市碳中和支援中心政策研究课题"
     },
     "국립 고흥 다도해 산림치유원 기본구상 용역": {
       "en": "Master plan for the National Goheung Dadohae Forest Healing Center",
@@ -2991,11 +2966,6 @@ window.FEI_I18N_DATA = {
       "en": "Virtual reality",
       "ja": "仮想現実",
       "zh": "虚拟现实"
-    },
-    "탄소중립": {
-      "en": "Carbon neutrality",
-      "ja": "カーボンニュートラル",
-      "zh": "碳中和"
     },
     "산림복지": {
       "en": "Forest welfare",

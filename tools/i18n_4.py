@@ -516,7 +516,6 @@ EXTRA += [
     ("가명정보", "Pseudonymized data", "仮名情報", "去标识化信息"),
     ("도시숲", "Urban forest", "都市の森", "城市森林"),
     ("가상현실", "Virtual reality", "仮想現実", "虚拟现实"),
-    ("탄소중립", "Carbon neutrality", "カーボンニュートラル", "碳中和"),
     ("산림복지", "Forest welfare", "森林福祉", "森林福祉"),
     ("산림청", "Korea Forest Service", "山林庁", "山林厅"),
     ("GitHub Issue로 제출", "Submit as a GitHub Issue", "GitHub Issueで提出", "通过 GitHub Issue 提交"),

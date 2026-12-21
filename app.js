@@ -220,7 +220,6 @@
     ["산림치유", "숲치유", "forest therapy", "forest healing", "forest healing program"],
     ["산림복지", "forest welfare", "forest recreation"],
     ["도시숲", "urban forest", "urban forests"],
-    ["탄소중립", "carbon neutral", "carbon neutrality", "net zero"],
     ["기후", "climate", "climate change"],
     ["대기질", "air quality", "pm2.5", "pm10", "미세먼지"],
     ["경관", "landscape", "scenery"],
