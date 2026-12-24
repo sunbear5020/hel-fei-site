@@ -22,7 +22,6 @@ ENTRIES = [
     ("진행 중", "In progress", "進行中", "进行中"),
     ("한·아세안 국가정원 재기획 기본구상 및 타당성조사", "Re-planning and feasibility study for the Korea–ASEAN National Garden",
      "韓・ASEAN国立庭園の再企画基本構想および妥当性調査", "韩·东盟国家庭园再规划总体构想与可行性研究"),
-    ("산림청 · 2026–2027", "Korea Forest Service · 2026–2027", "山林庁・2026–2027", "山林厅·2026–2027"),
     ("제3차 산림복지진흥계획 수립 용역", "Formulation of the 3rd Forest Welfare Promotion Plan",
      "第3次森林福祉振興計画の策定業務", "第三次森林福祉振兴计划制定研究"),
     ("산림청 · 한국산림복지진흥원 · 2026", "Korea Forest Service · Korea Forest Welfare Institute · 2026",

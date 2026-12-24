@@ -617,11 +617,6 @@ window.FEI_I18N_DATA = {
       "ja": "韓・ASEAN国立庭園の再企画基本構想および妥当性調査",
       "zh": "韩·东盟国家庭园再规划总体构想与可行性研究"
     },
-    "산림청 · 2026–2027": {
-      "en": "Korea Forest Service · 2026–2027",
-      "ja": "山林庁・2026–2027",
-      "zh": "山林厅·2026–2027"
-    },
     "제3차 산림복지진흥계획 수립 용역": {
       "en": "Formulation of the 3rd Forest Welfare Promotion Plan",
       "ja": "第3次森林福祉振興計画の策定業務",
