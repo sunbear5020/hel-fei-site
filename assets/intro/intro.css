@@ -133,6 +133,7 @@ html.intro-lock body {
   transform: scale(1.02);
   will-change: transform;
   backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 @keyframes introKen {
   from { transform: scale(1.02); }
@@ -332,7 +333,12 @@ html.intro-lock body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .intro-pic { animation: none !important; transform: scale(1.02) !important; }
+  /* '동작 줄이기': no Ken Burns zoom, no slide/scale — the photo changes in
+     JS as an opacity-only cross-fade instead of freezing the grid. */
+  .intro-pic { animation: none !important; transform: none !important; }
+  .intro.is-leaving .intro-grid,
+  .intro.is-leaving .intro-head,
+  .intro.is-leaving .intro-foot { transform: none; }
   .fx-sound.is-on .fx-eq i { animation: none; height: 8px; }
 }
 

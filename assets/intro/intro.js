@@ -107,6 +107,11 @@
     for (var i = 0; i < PHOTOS.length; i++) {
       var im = new Image();
       im.src = PHOTOS[i];
+      // Warm the decode cache where the engine supports it (iOS 11.3+);
+      // failures are harmless — the background-image loads on demand anyway.
+      if (im.decode) {
+        try { im.decode().catch(function () {}); } catch (e) {}
+      }
     }
   }
 
@@ -177,20 +182,36 @@
       setPhoto(nxt, src);
       nxt.style.zIndex = "6";
       nxt.style.opacity = "0";
-      nxt.style.transform = "translate3d(0," + t.dir * 26 + "%,0) scale(1.07)";
-      void nxt.offsetWidth;
 
-      nxt.style.transition = "transform 1.3s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 0.9s ease";
-      nxt.style.transitionDelay = t.delay + "ms";
-      nxt.style.opacity = "1";
-      nxt.style.transform = "translate3d(0,0,0) scale(1)";
-      void pic.offsetWidth;
-      pic.style.animation = "introKen 7.4s linear forwards";
+      if (reduceMotion) {
+        // '동작 줄이기': no slide, no zoom — only a soft cross-fade so the
+        // photos still change instead of leaving the grid frozen on photo 1.
+        nxt.style.transform = "none";
+        void nxt.offsetWidth;
+        nxt.style.transition = "opacity 1.2s ease";
+        nxt.style.transitionDelay = Math.round(t.delay * 0.6) + "ms";
+        nxt.style.opacity = "1";
 
-      cur.style.transition = "transform 1.5s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 1.1s ease";
-      cur.style.transitionDelay = t.delay * 0.5 + "ms";
-      cur.style.transform = "translate3d(0," + -t.dir * 8 + "%,0) scale(1.03)";
-      cur.style.opacity = "0";
+        cur.style.transform = "none";
+        cur.style.transition = "opacity 1.1s ease";
+        cur.style.transitionDelay = "450ms";
+        cur.style.opacity = "0";
+      } else {
+        nxt.style.transform = "translate3d(0," + t.dir * 26 + "%,0) scale(1.07)";
+        void nxt.offsetWidth;
+
+        nxt.style.transition = "transform 1.3s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 0.9s ease";
+        nxt.style.transitionDelay = t.delay + "ms";
+        nxt.style.opacity = "1";
+        nxt.style.transform = "translate3d(0,0,0) scale(1)";
+        void pic.offsetWidth;
+        pic.style.animation = "introKen 7.4s linear forwards";
+
+        cur.style.transition = "transform 1.5s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 1.1s ease";
+        cur.style.transitionDelay = t.delay * 0.5 + "ms";
+        cur.style.transform = "translate3d(0," + -t.dir * 8 + "%,0) scale(1.03)";
+        cur.style.opacity = "0";
+      }
 
       if (t.delay > maxDelay) maxDelay = t.delay;
       t.front = 1 - t.front;
@@ -206,19 +227,37 @@
         back.style.transform = "none";
         t.layers[t.front].style.transitionDelay = "0ms";
       });
-    }, 2000 + maxDelay);
+    }, reduceMotion ? 1900 + maxDelay : 2000 + maxDelay);
   }
 
   /* ---------- timer ---------- */
+  // A self-rescheduling timeout chain instead of setInterval: it keeps going
+  // after iOS throttles or suspends timers in a backgrounded in-app browser,
+  // and it is NOT gated on reduced motion — the photos still change (by a
+  // soft cross-fade) when the visitor has '동작 줄이기' switched on.
 
   function startTimer() {
     stopTimer();
-    if (reduceMotion) return;
-    timer = window.setInterval(advance, SLIDE_MS);
+    if (leaving || !isOpen()) return;
+    scheduleNext(SLIDE_MS);
+  }
+  function scheduleNext(ms) {
+    stopTimer();
+    timer = window.setTimeout(tick, ms);
+  }
+  function tick() {
+    timer = null;
+    if (!isOpen() || leaving) return;
+    try {
+      if (!doc.hidden) advance();
+    } catch (e) {
+      // One bad frame must never stop the rotation.
+    }
+    if (isOpen() && !leaving) scheduleNext(SLIDE_MS);
   }
   function stopTimer() {
     if (timer) {
-      window.clearInterval(timer);
+      window.clearTimeout(timer);
       timer = null;
     }
   }
@@ -496,8 +535,17 @@
 
   doc.addEventListener("visibilitychange", function () {
     if (!isOpen() || leaving) return;
-    if (doc.hidden) stopTimer();
-    else startTimer();
+    // Coming back to the page (or an in-app browser resuming from hidden):
+    // give the visitor a fresh SLIDE_MS on the current photo, and make sure
+    // the chain restarts even if the engine dropped the pending timeout.
+    if (!doc.hidden) startTimer();
+  });
+
+  window.addEventListener("pageshow", function () {
+    if (isOpen() && !leaving && !timer) startTimer();
+  });
+  window.addEventListener("focus", function () {
+    if (isOpen() && !leaving && !timer) startTimer();
   });
 
   var armed = root.classList.contains("intro-armed");
