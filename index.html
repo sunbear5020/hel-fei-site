@@ -123,7 +123,7 @@
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64" />
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <link rel="stylesheet" href="style.css?v=20261205a" />
-<link rel="stylesheet" href="assets/intro/intro.css?v=20261224a" />
+<link rel="stylesheet" href="assets/intro/intro.css?v=20261224b" />
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
@@ -133,9 +133,9 @@
 <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="FEI · HEL 인트로">
   <div class="intro-inner">
     <div class="intro-head">
+      <p class="intro-org">경상국립대학교 인간환경연구실</p>
       <p class="intro-mark">FEI · HEL</p>
       <p class="intro-sub">Formula for Environmental Intelligence</p>
-      <p class="intro-org">경상국립대학교 인간환경연구실</p>
     </div>
     <div class="intro-grid" id="introGrid" aria-hidden="true"></div>
     <div class="intro-foot">
@@ -2161,16 +2161,21 @@
 <script src="data/members-i18n.js?v=20261116b"></script>
 <script src="app.js?v=20261205a"></script>
 
-<!-- Ambient intro sound + floating dock (sound on/off, replay intro) -->
-<audio id="introAudio" src="assets/intro/bgm.mp3" loop preload="none"></audio>
+<!-- Ambient intro sound + floating dock (sound on/off, track switch, replay intro) -->
+<audio id="introAudio" preload="none"></audio>
 <div class="site-fx" id="siteFx" aria-label="인트로·배경음악">
   <button class="fx-btn fx-btn--intro" id="introReplay" type="button" aria-label="인트로 다시 보기">INTRO</button>
   <button class="fx-btn fx-sound" id="soundToggle" type="button" aria-pressed="false" aria-label="배경음악 켜기 또는 끄기">
     <span class="fx-eq" aria-hidden="true"><i></i><i></i><i></i></span>
     <span class="fx-label">SOUND OFF</span>
   </button>
+  <button class="fx-btn fx-track" id="trackSwitch" type="button" aria-label="트랙 전환">
+    <span class="fx-note" aria-hidden="true">♪</span>
+    <span class="fx-track-num" id="trackNum">01</span>
+    <span class="fx-track-name" id="trackName">Still Light</span>
+  </button>
 </div>
 
-<script src="assets/intro/intro.js?v=20261224a"></script>
+<script src="assets/intro/intro.js?v=20261224b"></script>
 </body>
 </html>

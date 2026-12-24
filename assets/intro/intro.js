@@ -1,6 +1,11 @@
 /* =========================================================
    FEI · HEL — cinematic 3×3 grid intro overlay + ambient BGM
    - Overlay only: never touches the page content or SEO markup.
+   - Sound is on by default: the opening play() runs at once, and if
+     the browser blocks it, the first gesture starts the music.
+   - Two ambient tracks (Still Light / Fresh Breeze): a random one
+     opens the visit, `ended` rotates to the other, and the dock's
+     track button switches at any time.
    - sessionStorage "fei-intro-seen" keeps a visit from being
      blocked twice; the dock's INTRO button replays it on demand.
    ========================================================= */
@@ -19,7 +24,17 @@
   var dock = doc.getElementById("siteFx");
   var btnToggle = doc.getElementById("soundToggle");
   var btnReplay = doc.getElementById("introReplay");
+  var btnTrack = doc.getElementById("trackSwitch");
+  var trackNumEl = doc.getElementById("trackNum");
+  var trackNameEl = doc.getElementById("trackName");
   var audio = doc.getElementById("introAudio");
+
+  var TRACKS = [
+    { num: "01", title: "Still Light", src: "assets/intro/bgm.mp3" },
+    { num: "02", title: "Fresh Breeze", src: "assets/intro/bgm-fresh.mp3" }
+  ];
+  // Random opening track; `ended` and the dock track button always rotate to the other one.
+  var trackIndex = Math.random() < 0.5 ? 0 : 1;
 
   var PHOTOS = [
     "assets/intro/photos/01-trang-an.webp",
@@ -42,7 +57,10 @@
   var timer = null;
   var leaving = false;
   var soundOn = false;
+  var userMuted = false;
+  var unlockBound = false;
   var fadeRaf = null;
+  var UNLOCK_EVENTS = ["pointerdown", "touchstart", "keydown"];
 
   /* ---------- storage helpers ---------- */
 
@@ -225,7 +243,7 @@
     if (isOpen()) return;
     leaving = false;
     overlay.classList.remove("is-leaving");
-    overlay.classList.add("is-open");
+    overlay.classList.add("is-open", "is-autofocus");
     root.classList.add("intro-lock");
     setInert(true);
     if (dock) {
@@ -236,6 +254,11 @@
       window.requestAnimationFrame(reveal);
     });
     startTimer();
+    // Sound is on by default: try to autoplay right away. If the browser
+    // blocks it (no user activation yet), the first gesture starts it.
+    userMuted = false;
+    unbindUnlock();
+    startSound(2400, true);
     updateToggle();
     window.setTimeout(function () {
       if (btnSound) {
@@ -249,11 +272,19 @@
     leaving = true;
     stopTimer();
     markSeen();
-    if (withSound) startSound();
+    unbindUnlock();
+    if (withSound) {
+      userMuted = false;
+      startSound(900, false);
+    } else {
+      // Quiet Enter (or Escape): the visitor chose silence; never auto-start again.
+      userMuted = true;
+      if (soundOn || (audio && !audio.paused)) stopSound();
+    }
     overlay.classList.add("is-leaving");
 
     window.setTimeout(function () {
-      overlay.classList.remove("is-open", "is-leaving");
+      overlay.classList.remove("is-open", "is-leaving", "is-autofocus");
       root.classList.remove("intro-lock", "intro-armed");
       setInert(false);
       leaving = false;
@@ -289,20 +320,43 @@
     fadeRaf = window.requestAnimationFrame(step);
   }
 
-  function startSound() {
+  function onPlayBlocked(retryOnBlock) {
+    soundOn = false;
+    updateToggle();
+    if (retryOnBlock && !userMuted && isOpen() && !leaving) bindUnlock();
+  }
+
+  function startSound(fadeMs, retryOnBlock) {
     if (!audio) return;
-    soundOn = true;
-    if (audio.paused) {
-      audio.volume = 0;
-      var p = audio.play();
-      if (p && typeof p.catch === "function") {
-        p.catch(function () {
-          soundOn = false;
-          updateToggle();
-        });
-      }
+    var ms = fadeMs || 2400;
+    if (!audio.paused) {
+      soundOn = true;
+      fadeTo(VOLUME, Math.min(ms, 600));
+      updateToggle();
+      return;
     }
-    fadeTo(VOLUME, 2400);
+    soundOn = true;
+    audio.volume = 0;
+    var p = null;
+    try { p = audio.play(); } catch (e) { p = null; }
+    if (p && typeof p.then === "function") {
+      p.then(function () {
+        if (!soundOn || userMuted) {
+          try { audio.pause(); audio.volume = 0; } catch (e) {}
+          updateToggle();
+          return;
+        }
+        fadeTo(VOLUME, ms);
+        updateToggle();
+      }).catch(function () {
+        onPlayBlocked(retryOnBlock);
+      });
+    } else if (p === undefined) {
+      // Older engines play synchronously and return undefined.
+      fadeTo(VOLUME, ms);
+    } else {
+      onPlayBlocked(retryOnBlock);
+    }
     updateToggle();
   }
 
@@ -318,8 +372,55 @@
   }
 
   function toggleSound() {
-    if (soundOn) stopSound();
-    else startSound();
+    if (soundOn) {
+      userMuted = true;
+      unbindUnlock();
+      stopSound();
+    } else {
+      userMuted = false;
+      startSound(900, false);
+    }
+  }
+
+  /* ---------- autoplay unlock (first gesture after a blocked play()) ---------- */
+
+  function bindUnlock() {
+    if (unlockBound) return;
+    unlockBound = true;
+    UNLOCK_EVENTS.forEach(function (evt) {
+      doc.addEventListener(evt, onFirstGesture, { once: true, capture: true });
+    });
+  }
+
+  function unbindUnlock() {
+    if (!unlockBound) return;
+    unlockBound = false;
+    UNLOCK_EVENTS.forEach(function (evt) {
+      doc.removeEventListener(evt, onFirstGesture, true);
+    });
+  }
+
+  function onFirstGesture(e) {
+    if (!e) { unbindUnlock(); return; }
+    // Escape and the quiet Enter button mean "enter silently": let them win
+    // without starting a sound that would only fade out right away.
+    if (e.type === "keydown") {
+      if (e.key === "Escape" || e.key === "Esc") { unbindUnlock(); return; }
+      if (btnEnter && doc.activeElement === btnEnter && (e.key === "Enter" || e.key === " " || e.key === "Spacebar")) {
+        unbindUnlock();
+        return;
+      }
+    } else if (btnEnter && btnEnter.contains && e.target && btnEnter.contains(e.target)) {
+      unbindUnlock();
+      return;
+    }
+    unbindUnlock();
+    if (userMuted || !isOpen() || leaving) return;
+    startSound(1600, false);
+  }
+
+  function releaseAutofocus() {
+    if (overlay.classList.contains("is-autofocus")) overlay.classList.remove("is-autofocus");
   }
 
   function updateToggle() {
@@ -331,14 +432,44 @@
     if (label) label.textContent = playing ? "SOUND ON" : "SOUND OFF";
   }
 
+  /* ---------- two-track rotation ---------- */
+
+  function updateTrackUI() {
+    var t = TRACKS[trackIndex];
+    if (trackNumEl) trackNumEl.textContent = t.num;
+    if (trackNameEl) trackNameEl.textContent = t.title;
+    if (btnTrack) btnTrack.setAttribute("aria-label", "트랙 전환 (현재 " + t.num + " · " + t.title + ")");
+    if (dock) dock.setAttribute("data-track", t.num);
+  }
+
+  function applyTrack(i) {
+    trackIndex = ((i % TRACKS.length) + TRACKS.length) % TRACKS.length;
+    if (audio) {
+      audio.pause();
+      audio.src = TRACKS[trackIndex].src;
+      audio.load();
+    }
+    updateTrackUI();
+  }
+
+  function switchTrack() {
+    // Dock button: switch at once to the other track and play it.
+    userMuted = false;
+    unbindUnlock();
+    applyTrack(trackIndex + 1);
+    startSound(900, false);
+  }
+
   /* ---------- wire up ---------- */
 
   buildGrid();
   preload();
+  if (audio) applyTrack(trackIndex);
 
   if (btnSound) btnSound.addEventListener("click", function () { enter(true); });
   if (btnEnter) btnEnter.addEventListener("click", function () { enter(false); });
   if (btnToggle) btnToggle.addEventListener("click", toggleSound);
+  if (btnTrack) btnTrack.addEventListener("click", switchTrack);
   if (btnReplay) btnReplay.addEventListener("click", openIntro);
 
   doc.addEventListener("keydown", function (e) {
@@ -347,9 +478,20 @@
     }
   });
 
+  // The script-placed focus on open should not paint a focus ring;
+  // it returns the moment the visitor touches the keyboard.
+  doc.addEventListener("keydown", releaseAutofocus, true);
+  doc.addEventListener("pointerdown", releaseAutofocus, true);
+  doc.addEventListener("touchstart", releaseAutofocus, true);
+
   if (audio) {
     audio.addEventListener("play", updateToggle);
     audio.addEventListener("pause", updateToggle);
+    audio.addEventListener("ended", function () {
+      // Rotate to the other track and keep the music flowing.
+      applyTrack(trackIndex + 1);
+      if (soundOn && !userMuted) startSound(1200, false);
+    });
   }
 
   doc.addEventListener("visibilitychange", function () {

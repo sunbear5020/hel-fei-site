@@ -6,20 +6,24 @@
 /* ---------- Intro overlay ---------- */
 
 .intro {
+  --intro-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   position: fixed;
   inset: 0;
   z-index: 9999;
   display: none;
   align-items: center;
   justify-content: center;
-  padding: clamp(16px, 4vh, 44px) clamp(16px, 4vw, 44px);
+  padding: clamp(16px, 3vh, 36px) clamp(16px, 4vw, 44px);
   background:
-    radial-gradient(60% 55% at 50% 46%, rgba(250, 246, 236, 0.055), transparent 70%),
-    #070707;
-  color: #f5f2ea;
+    radial-gradient(60% 55% at 50% 44%, rgba(245, 245, 247, 0.05), transparent 70%),
+    #000;
+  color: #f5f5f7;
+  font-family: var(--intro-sans);
   opacity: 1;
   transition: opacity 1.1s var(--ease);
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 html.intro-armed .intro,
 .intro.is-open { display: flex; }
@@ -36,12 +40,16 @@ html.intro-lock body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(14px, 3vh, 34px);
+  gap: clamp(12px, 2.6vh, 30px);
   max-width: 100%;
   max-height: 100%;
 }
 
+/* Apple product-page hierarchy: eyebrow → display title → subtitle */
 .intro-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
   transition: opacity 0.6s var(--ease) 0.9s, transform 0.6s var(--ease) 0.9s;
 }
@@ -51,42 +59,33 @@ html.intro-lock body {
   transform: translateY(6px);
   transition: opacity 0.5s ease, transform 0.5s ease;
 }
+.intro-org {
+  margin: 0 0 clamp(10px, 1.1vh, 14px);
+  font-family: var(--intro-sans);
+  font-size: clamp(12px, 0.9vw, 13px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: #86868b;
+}
 .intro-mark {
   margin: 0;
-  font-family: var(--serif);
-  font-size: clamp(21px, 2.1vw, 30px);
-  font-weight: 400;
-  letter-spacing: 0.34em;
-  margin-right: -0.34em;
-  line-height: 1.2;
-  color: #f8f5ed;
+  font-family: var(--intro-sans);
+  font-size: clamp(36px, 4.2vw, 56px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.06;
+  color: #f5f5f7;
 }
 .intro-sub {
-  margin: 9px 0 0;
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 300;
-  font-size: clamp(12px, 1.05vw, 15px);
-  letter-spacing: 0.04em;
-  color: rgba(245, 242, 234, 0.64);
-}
-.intro-org {
-  margin: 14px 0 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--sans);
-  font-size: 10.5px;
-  font-weight: 500;
-  letter-spacing: 0.26em;
-  color: rgba(245, 242, 234, 0.46);
-}
-.intro-org::before,
-.intro-org::after {
-  content: "";
-  width: 26px;
-  height: 1px;
-  background: rgba(245, 242, 234, 0.24);
+  margin: clamp(8px, 1vh, 12px) 0 0;
+  font-family: var(--intro-sans);
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(15px, 1.3vw, 19px);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  color: #a1a1a6;
 }
 
 /* ---------- 3×3 grid ---------- */
@@ -147,60 +146,67 @@ html.intro-lock body {
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 12px 16px;
+  gap: 8px 10px;
   transition: opacity 0.6s var(--ease) 1s, transform 0.6s var(--ease) 1s;
 }
 .intro-btn {
   appearance: none;
+  -webkit-appearance: none;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: 8px;
   min-height: 44px;
-  padding: 11px 24px;
-  border-radius: 999px;
-  border: 1px solid rgba(245, 242, 234, 0.34);
+  padding: 0 22px;
+  border: 0;
+  border-radius: 980px;
   background: transparent;
-  color: #f5f2ea;
-  font-family: var(--sans);
-  font-size: 12px;
+  color: #a1a1a6;
+  font-family: var(--intro-sans);
+  font-size: 14px;
   font-weight: 500;
-  letter-spacing: 0.14em;
-  transition: background 0.35s var(--ease), color 0.35s var(--ease),
-    border-color 0.35s var(--ease), transform 0.35s var(--ease);
+  letter-spacing: -0.01em;
+  line-height: 1;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.3s var(--ease), color 0.3s var(--ease),
+    transform 0.3s var(--ease), filter 0.3s var(--ease);
 }
 .intro-btn--sound {
-  background: #f5f2ea;
-  border-color: #f5f2ea;
-  color: #141413;
-  padding: 11px 26px;
+  min-height: 46px;
+  padding: 0 24px;
+  background: #f5f5f7;
+  color: #1d1d1f;
 }
-.intro-btn--sound:hover,
-.intro-btn--sound:focus-visible { background: #fffdf7; transform: translateY(-1px); }
+.intro-btn--sound:hover {
+  background: #ffffff;
+  transform: scale(1.02);
+}
+.intro-btn--sound:active { transform: scale(0.985); }
 .intro-btn--quiet {
-  border-color: transparent;
-  color: rgba(245, 242, 234, 0.68);
-  letter-spacing: 0.22em;
-  padding: 11px 18px;
+  padding: 0 18px;
+  background: transparent;
+  color: #a1a1a6;
+  font-weight: 400;
 }
-.intro-btn--quiet:hover,
-.intro-btn--quiet:focus-visible {
-  color: #f5f2ea;
-  border-color: rgba(245, 242, 234, 0.3);
-}
+.intro-btn--quiet:hover { color: #f5f5f7; }
 .intro-btn:focus-visible {
-  outline: 1px solid rgba(245, 242, 234, 0.55);
-  outline-offset: 4px;
+  outline: 2px solid rgba(245, 245, 247, 0.6);
+  outline-offset: 3px;
+}
+/* Script focus on open keeps the dialog focus without painting the ring; */
+/* the ring returns as soon as the visitor uses the keyboard (Tab).          */
+.intro.is-autofocus .intro-btn:focus-visible {
+  outline: none;
 }
 .intro-note {
   margin: 0;
   width: 100%;
   text-align: center;
-  font-family: var(--sans);
-  font-size: 10px;
-  letter-spacing: 0.18em;
-  color: rgba(245, 242, 234, 0.36);
+  font-family: var(--intro-sans);
+  font-size: 11px;
+  letter-spacing: -0.01em;
+  color: #86868b;
 }
 
 /* ---------- After-enter dock (sound toggle + intro replay) ---------- */
@@ -289,16 +295,32 @@ html.intro-lock body {
   0%, 100% { height: 3px; }
   50% { height: 11px; }
 }
+.fx-track {
+  gap: 6px;
+  padding: 9px 13px 9px 11px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.fx-note { font-size: 11px; letter-spacing: 0; opacity: 0.55; }
+.fx-track-num { font-weight: 700; }
+.fx-track-name {
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.62;
+}
 
 /* ---------- Responsive ---------- */
 
 @media (max-width: 720px) {
   .intro-grid { --grid-size: min(88vw, 52vh, 420px); gap: 1.5px; }
   .intro-inner { gap: clamp(12px, 2.4vh, 22px); }
-  .intro-org { letter-spacing: 0.18em; font-size: 9.5px; }
-  .intro-org::before, .intro-org::after { width: 16px; }
-  .intro-btn { min-height: 44px; padding: 11px 20px; font-size: 11.5px; }
-  .intro-btn--sound { padding: 11px 22px; }
+  .intro-btn { min-height: 44px; padding: 0 20px; font-size: 14px; }
+  .intro-btn--sound { min-height: 44px; padding: 0 22px; }
+  .intro-btn--quiet { padding: 0 14px; }
   .fx-btn { padding: 9px 13px; }
 }
 @media (max-width: 380px) {
