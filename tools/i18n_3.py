@@ -228,6 +228,7 @@ ENTRIES = [
     ("링크", "Links", "リンク", "链接"),
     ("한 줄에 하나 · 이름|주소", "one per line · name|url", "1行に1件・名前|URL", "每行一条·名称|网址"),
     ("박사과정", "PhD", "博士課程", "博士"),
+    ("박사과정(파트)", "PhD (Part-time)", "博士課程（パートタイム）", "博士（非全日制）"),
     ("석사과정", "Master's", "修士課程", "硕士"),
     ("예: 송도윤", "e.g. Song Doyun", "例：宋到潤", "例：Song Doyun"),
     ("예: Song Doyun", "e.g. Song Doyun", "例：Song Doyun", "例：Song Doyun"),

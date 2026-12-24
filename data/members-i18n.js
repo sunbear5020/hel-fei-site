@@ -35,21 +35,21 @@ window.LAB_MEMBERS_I18N = {
 
   "doyun-song": {
     "en": {
-      "tag": "PhD",
+      "tag": "PhD (Part-time)",
       "headline": "Reading forests and people together through spatial modelling and word clouds",
       "bio": "I reconstruct the structure of forest spaces and the placement of facilities with GIS and three-dimensional spatial modelling, and analyse how those spaces are experienced through spatial data.\n\nAt the same time I organize human-written text — online reviews, survey responses and research literature — with word clouds and keyword frequencies, reading the perceptions and needs of users that spatial data alone does not reveal. Putting spatial information and text data side by side, I look for where planning and improvement of forest healing spaces should begin.",
       "interests": ["Spatial modelling", "Word-cloud text analysis", "Forest spatial planning"],
       "keywords": ["GIS", "3D modelling", "Word cloud", "Text mining"]
     },
     "ja": {
-      "tag": "博士課程",
+      "tag": "博士課程（パートタイム）",
       "headline": "空間モデリングとワードクラウドで森と人をともに読み解きます",
       "bio": "GISと三次元空間モデリングで森林空間の構造と施設配置を再現し、その空間が人にどのように経験されるかを空間データとして分析します。\n\n同時に、インターネットのレビューやアンケート回答、研究文献のように人が書いたテキストをワードクラウドとキーワード頻度で整理し、空間データだけでは見えない利用者の認識とニーズを読み取ります。集めた空間情報とテキストデータを並べて、森林癒し空間の計画と改善点を探す研究をしています。",
       "interests": ["空間モデリング", "ワードクラウドによるテキスト分析", "森林空間計画"],
       "keywords": ["GIS", "3Dモデリング", "ワードクラウド", "テキストマイニング"]
     },
     "zh": {
-      "tag": "博士",
+      "tag": "博士（非全日制）",
       "headline": "以空间建模与词云同时解读森林与人",
       "bio": "我用GIS与三维空间建模再现森林空间的结构与设施布局，并以空间数据分析这些空间如何被人体验。\n\n同时，把网络评论、问卷回答与研究文献等由人书写的文本以词云和关键词频次整理，读出仅凭空间数据无法呈现的使用者认知与需求。将空间信息与文本数据并列，寻找森林疗愈空间规划与改进的着力点。",
       "interests": ["空间建模", "词云文本分析", "森林空间规划"],
@@ -83,21 +83,21 @@ window.LAB_MEMBERS_I18N = {
 
   "jonghye-park": {
     "en": {
-      "tag": "PhD",
+      "tag": "PhD (Part-time)",
       "headline": "Planning and running healing-forest programmes, and checking their effects",
       "bio": "I study how forest healing services are actually delivered to people and how they work. I plan and personally run programmes in healing forests, examining what kind of recovery participants experience and how the service reaches them in the field.\n\nBy organizing programme records, participant responses and service-use data, I analyse how programme composition and operating style make a difference to outcomes, and turn the results into better design and operating guidance for forest healing services.",
       "interests": ["Forest healing services", "Healing-forest programme planning & operation", "Forest welfare service evaluation"],
       "keywords": ["Healing forest", "Programme operation", "Forest healing service"]
     },
     "ja": {
-      "tag": "博士課程",
+      "tag": "博士課程（パートタイム）",
       "headline": "癒しの森のプログラムを企画・運営し、その効果を確かめます",
       "bio": "森林癒しサービスが実際に人にどのように届き、どう働くのかを研究しています。癒しの森で運営されるプログラムを企画し自ら運営しながら、参加者がどのような回復を経験するのか、サービスが現場でどう届くのかをあわせて見ています。\n\nプログラムの運営記録や参加者の反応、サービス利用の資料を整理し、プログラムの構成と運営方法が効果にどのような違いを生むかを分析し、その結果をよりよい森林癒しサービスの設計と運営指針へ移す研究をしています。",
       "interests": ["森林癒しサービス", "癒しの森プログラムの企画・運営", "森林福祉サービスの評価"],
       "keywords": ["癒しの森", "プログラム運営", "森林癒しサービス"]
     },
     "zh": {
-      "tag": "博士",
+      "tag": "博士（非全日制）",
       "headline": "策划与运营疗愈林项目，并检验其效果",
       "bio": "我研究森林疗愈服务实际如何抵达人们、又如何发挥作用。我策划并亲自运营疗愈林中的项目，同时考察参与者获得怎样的恢复体验，以及服务在现场如何被传递。\n\n通过整理项目运营记录、参与者反馈和服务使用资料，分析项目构成与运营方式对效果造成的差异，并把结果转化为更好的森林疗愈服务设计与运营指引。",
       "interests": ["森林疗愈服务", "疗愈林项目策划与运营", "森林福祉服务评价"],
