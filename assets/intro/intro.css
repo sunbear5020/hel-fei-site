@@ -333,12 +333,8 @@ html.intro-lock body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* '동작 줄이기': no Ken Burns zoom, no slide/scale — the photo changes in
-     JS as an opacity-only cross-fade instead of freezing the grid. */
-  .intro-pic { animation: none !important; transform: none !important; }
-  .intro.is-leaving .intro-grid,
-  .intro.is-leaving .intro-head,
-  .intro.is-leaving .intro-foot { transform: none; }
+  /* 인트로(.intro)는 '동작 줄이기' 설정에서도 데스크톱 웹과 같은 타일 슬라이드·줌·켄번즈
+     모션을 그대로 실행한다(규칙 없음). 아래는 인트로 이후 사운드 독의 이퀄라이저만 정지. */
   .fx-sound.is-on .fx-eq i { animation: none; height: 8px; }
 }
 

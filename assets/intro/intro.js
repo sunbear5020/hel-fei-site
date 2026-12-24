@@ -48,9 +48,10 @@
   ];
 
   var SEEN_KEY = "fei-intro-seen";
-  var SLIDE_MS = 3000;
+  var SLIDE_MS = 2000;
   var VOLUME = 0.82;
-  var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  // 2초 주기: 모든 타임아웃(정리·딜레이 초기화)이 다음 전환(2000ms)보다 먼저 끝나도록 맞춤.
+  // '동작 줄이기' 설정과 무관하게 데스크톱 웹과 같은 타일 슬라이드·켄번즈 모션을 실행한다.
 
   var tiles = [];
   var slideIndex = 0;
@@ -132,35 +133,29 @@
       front.style.transition = "none";
       front.style.transitionDelay = "0ms";
       front.style.zIndex = "5";
-      if (reduceMotion) {
-        front.style.opacity = "1";
-        front.style.transform = "none";
-      } else {
-        front.style.opacity = "0";
-        front.style.transform = "translate3d(0," + t.dir * 16 + "%,0) scale(1.06)";
-      }
+      front.style.opacity = "0";
+      front.style.transform = "translate3d(0," + t.dir * 16 + "%,0) scale(1.06)";
     });
   }
 
   function reveal() {
-    if (reduceMotion) return;
     void grid.offsetWidth;
     tiles.forEach(function (t) {
       var front = t.layers[t.front];
-      front.style.transition = "transform 1.35s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 1s ease";
+      front.style.transition = "transform 0.95s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 0.7s ease";
       front.style.transitionDelay = t.delay + "ms";
       front.style.opacity = "1";
       front.style.transform = "translate3d(0,0,0) scale(1)";
       var pic = front.firstChild;
       pic.style.animation = "none";
       void pic.offsetWidth;
-      pic.style.animation = "introKen 8s linear forwards";
+      pic.style.animation = "introKen 5.2s linear forwards";
     });
     window.setTimeout(function () {
       tiles.forEach(function (t) {
         t.layers[t.front].style.transitionDelay = "0ms";
       });
-    }, 2300);
+    }, 1300);
   }
 
   /* ---------- slide to the next landscape (per-tile stagger) ---------- */
@@ -183,40 +178,28 @@
       nxt.style.zIndex = "6";
       nxt.style.opacity = "0";
 
-      if (reduceMotion) {
-        // '동작 줄이기': no slide, no zoom — only a soft cross-fade so the
-        // photos still change instead of leaving the grid frozen on photo 1.
-        nxt.style.transform = "none";
-        void nxt.offsetWidth;
-        nxt.style.transition = "opacity 1.2s ease";
-        nxt.style.transitionDelay = Math.round(t.delay * 0.6) + "ms";
-        nxt.style.opacity = "1";
+      // Same per-tile slide + zoom as the desktop web, at any motion setting.
+      nxt.style.transform = "translate3d(0," + t.dir * 26 + "%,0) scale(1.07)";
+      void nxt.offsetWidth;
 
-        cur.style.transform = "none";
-        cur.style.transition = "opacity 1.1s ease";
-        cur.style.transitionDelay = "450ms";
-        cur.style.opacity = "0";
-      } else {
-        nxt.style.transform = "translate3d(0," + t.dir * 26 + "%,0) scale(1.07)";
-        void nxt.offsetWidth;
+      nxt.style.transition = "transform 0.9s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 0.65s ease";
+      nxt.style.transitionDelay = t.delay + "ms";
+      nxt.style.opacity = "1";
+      nxt.style.transform = "translate3d(0,0,0) scale(1)";
+      void pic.offsetWidth;
+      pic.style.animation = "introKen 5s linear forwards";
 
-        nxt.style.transition = "transform 1.3s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 0.9s ease";
-        nxt.style.transitionDelay = t.delay + "ms";
-        nxt.style.opacity = "1";
-        nxt.style.transform = "translate3d(0,0,0) scale(1)";
-        void pic.offsetWidth;
-        pic.style.animation = "introKen 7.4s linear forwards";
-
-        cur.style.transition = "transform 1.5s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 1.1s ease";
-        cur.style.transitionDelay = t.delay * 0.5 + "ms";
-        cur.style.transform = "translate3d(0," + -t.dir * 8 + "%,0) scale(1.03)";
-        cur.style.opacity = "0";
-      }
+      cur.style.transition = "transform 1s cubic-bezier(0.16, 0.84, 0.24, 1), opacity 0.75s ease";
+      cur.style.transitionDelay = t.delay * 0.5 + "ms";
+      cur.style.transform = "translate3d(0," + -t.dir * 8 + "%,0) scale(1.03)";
+      cur.style.opacity = "0";
 
       if (t.delay > maxDelay) maxDelay = t.delay;
       t.front = 1 - t.front;
     });
 
+    // 정리 시각(1150 + 최대 236 = 1386ms)은 가장 긴 전환(1136ms) 뒤이자
+    // 다음 전환(2000ms) 앞이라, 2초 주기에서 겹치지 않는다.
     window.setTimeout(function () {
       tiles.forEach(function (t) {
         var back = t.layers[1 - t.front];
@@ -227,14 +210,13 @@
         back.style.transform = "none";
         t.layers[t.front].style.transitionDelay = "0ms";
       });
-    }, reduceMotion ? 1900 + maxDelay : 2000 + maxDelay);
+    }, 1150 + maxDelay);
   }
 
   /* ---------- timer ---------- */
   // A self-rescheduling timeout chain instead of setInterval: it keeps going
-  // after iOS throttles or suspends timers in a backgrounded in-app browser,
-  // and it is NOT gated on reduced motion — the photos still change (by a
-  // soft cross-fade) when the visitor has '동작 줄이기' switched on.
+  // after iOS throttles or suspends timers in a backgrounded in-app browser.
+  // Every SLIDE_MS (2s) the grid advances with the full web motion.
 
   function startTimer() {
     stopTimer();
@@ -336,7 +318,7 @@
         main.setAttribute("tabindex", "-1");
         try { main.focus({ preventScroll: true }); } catch (e) {}
       }
-    }, reduceMotion ? 80 : 1220);
+    }, 1220);
   }
 
   /* ---------- ambient sound ---------- */

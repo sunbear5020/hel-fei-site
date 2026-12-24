@@ -2600,7 +2600,10 @@ html[lang="en"] .axis-name { width: 104px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after {
+  /* 인트로 오버레이(.intro)는 '동작 줄이기'에서도 웹과 같은 모션을 그대로 사용하므로 제외 */
+  body *:not(.intro):not(.intro *),
+  body *:not(.intro):not(.intro *)::before,
+  body *:not(.intro):not(.intro *)::after {
     animation-duration: 0.001ms !important;
     transition-duration: 0.001ms !important;
   }
