@@ -249,7 +249,7 @@
     timer = null;
     if (!isOpen() || leaving) return;
     try {
-      if (!doc.hidden) advance();
+      advance();
     } catch (e) {
       // One bad frame must never stop the rotation.
     }
