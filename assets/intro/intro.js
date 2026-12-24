@@ -3,7 +3,7 @@
    - Overlay only: never touches the page content or SEO markup.
    - Sound is on by default: the opening play() runs at once, and if
      the browser blocks it, the first gesture starts the music.
-   - Two ambient tracks (Still Light / Fresh Breeze): a random one
+   - Two ambient tracks (Still Light / Quiet Lake): a random one
      opens the visit, `ended` rotates to the other, and the dock's
      track button switches at any time.
    - sessionStorage "fei-intro-seen" keeps a visit from being
@@ -31,7 +31,7 @@
 
   var TRACKS = [
     { num: "01", title: "Still Light", src: "assets/intro/bgm.mp3" },
-    { num: "02", title: "Fresh Breeze", src: "assets/intro/bgm-fresh.mp3" }
+    { num: "02", title: "Quiet Lake", src: "assets/intro/bgm-fresh.mp3?v=20261224c" }
   ];
   // Random opening track; `ended` and the dock track button always rotate to the other one.
   var trackIndex = Math.random() < 0.5 ? 0 : 1;
