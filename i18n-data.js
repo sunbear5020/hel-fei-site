@@ -1162,15 +1162,15 @@ window.FEI_I18N_DATA = {
       "ja": "パーソナル香水の推薦・DIY調香ガイド・GC-MS組成分析・分子探索",
       "zh": "个性化香水推荐·DIY调香指南·GC-MS组成分析·分子探索"
     },
-    "Tobii에서 내보낸 원자료를 정제해 응시(Fixation) · 도약(Saccade) · 관심영역(AOI)을 정량분석하고, 히트맵과 스캔패스로 시각화하며, AI로 자연·인공 환경요소를 분할하는 연구용 독립 분석 소프트웨어입니다. v0.3은 Ambient/Focal K-계수와 시간창 분석으로 시청 중 주의 모드의 변화를 보여 주고, BCEA·NNI·스캔패스 유사도로 시선의 분산과 피험자 간 일치도를 함께 보고합니다. v0.4는 히트맵·스캔패스·시간창 추이를 논문용 SVG·600 dpi PNG 그림으로 내보내고, 조건 비교마다 평균차·효과크기의 95% 신뢰구간과 Holm 다중비교 보정 p를 함께 붙입니다. From Gaze Data to Visual Intelligence.": {
-      "en": "A standalone research tool that cleans raw data exported from Tobii, quantifies fixations, saccades and areas of interest, visualises them as heatmaps and scanpaths, and uses AI to segment natural and built environmental elements. v0.3 tracks how attention shifts while viewing through the Ambient/Focal coefficient K and time-bin analysis, and reports gaze dispersion together with inter-subject agreement through BCEA, NNI and scanpath similarity. v0.4 exports the heatmap, scanpath and time-bin trends as publication-ready SVG and 600 dpi PNG figures, and attaches a 95% confidence interval for every mean difference and effect size together with a Holm-adjusted p across the comparison family. From Gaze Data to Visual Intelligence.",
-      "ja": "Tobiiから書き出した原資料を整え、注視（Fixation）・サッケード（Saccade）・関心領域（AOI）を定量分析し、ヒートマップとスキャンパスで可視化、さらにAIで自然物・人工物の環境要素を分割する研究用の独立分析ソフトウェアです。v0.3はAmbient/FocalのK係数と時間窓分析で視聴中の注意モードの変化を示し、BCEA・NNI・スキャンパス類似度で視線の分散と被験者間の一致度を併せて報告します。v0.4はヒートマップ・スキャンパス・時間窓の推移を論文用のSVG・600 dpi PNG図として書き出し、条件比較ごとに平均差・効果量の95%信頼区間とHolm多重比較補正pを添えます。From Gaze Data to Visual Intelligence.",
-      "zh": "对Tobii导出的原始资料进行清洗，定量分析注视（Fixation）·眼跳（Saccade）·兴趣区（AOI），以热力图与扫描路径可视化，并用AI分割自然与人工环境要素的研究用独立分析软件。v0.3以Ambient/Focal K系数与时间窗分析呈现观看过程中注意模式的转变，并以BCEA·NNI·扫描路径相似度同时报告视线分散与受试者间一致度。v0.4将热力图、扫描路径与时间窗趋势导出为论文用 SVG·600 dpi PNG 图，并为每个条件比较附上平均差与效应量的 95% 置信区间以及 Holm 多重比较校正后的 p。From Gaze Data to Visual Intelligence."
+    "Tobii에서 내보낸 원자료를 정제해 응시(Fixation) · 도약(Saccade) · 관심영역(AOI)을 정량분석하고, 히트맵과 스캔패스로 시각화하며, 장면의 환경요소를 색채·위치 규칙으로 분할해 시선과 매칭하는 연구용 독립 분석 소프트웨어입니다. v0.3은 Ambient/Focal K-계수와 시간창 분석으로 시청 중 주의 모드의 변화를 보여 주고, BCEA·NNI·스캔패스 유사도로 시선의 분산과 피험자 간 일치도를 함께 보고합니다. v0.4는 히트맵·스캔패스· 시간창 추이를 논문용 SVG·600 dpi PNG 그림으로 내보내고, 조건 비교마다 평균차· 효과크기의 95% 신뢰구간과 Holm 다중비교 보정 p를 함께 붙입니다. v0.5는 장면 요소 (식생·하늘·수면·인공 구조·토양·미분류) 분할과 시선–요소 매칭(area·dwell· attention_index), 외부 마스크(SAM·SegFormer) 연동, PDF·다국어 그림, 웹 KR/EN 전환을 더했습니다. From Gaze Data to Visual Intelligence.": {
+      "en": "A standalone research tool that cleans raw data exported from Tobii, quantifies fixations, saccades and areas of interest, visualises them as heatmaps and scanpaths, and segments environmental elements of the stimulus by colour/position rules to match them with gaze. v0.3 tracks how attention shifts while viewing through the Ambient/Focal coefficient K and time-bin analysis, and reports gaze dispersion together with inter-subject agreement through BCEA, NNI and scanpath similarity. v0.4 exports the heatmap, scanpath and time-bin trends as publication-ready SVG and 600 dpi PNG figures, and attaches a 95% confidence interval for every mean difference and effect size together with a Holm-adjusted p across the comparison family. v0.5 adds scene-element segmentation (vegetation · sky · water · built · earth · unclassified) and gaze–element matching (area, dwell, attention_index), external masks (SAM · SegFormer), PDF and bilingual figures, and a KR/EN toggle in the web workbench. From Gaze Data to Visual Intelligence.",
+      "ja": "Tobiiから書き出した原資料を整え、注視（Fixation）・サッケード（Saccade）・関心領域（AOI）を定量分析し、ヒートマップとスキャンパスで可視化、さらに場面の環境要素を色・位置の規則で分割して視線とマッチングする研究用の独立分析ソフトウェアです。v0.3はAmbient/FocalのK係数と時間窓分析で視聴中の注意モードの変化を示し、BCEA・NNI・スキャンパス類似度で視線の分散と被験者間の一致度を併せて報告します。v0.4はヒートマップ・スキャンパス・時間窓の推移を論文用のSVG・600 dpi PNG図として書き出し、条件比較ごとに平均差・効果量の95%信頼区間とHolm多重比較補正pを添えます。v0.5は場面要素（植生・空・水面・人工構造・土壌・未分類）の分割と視線–要素マッチング（area・dwell・attention_index）、外部マスク（SAM・SegFormer）連携、PDF・多言語の図、ウェブのKR/EN切替を加えました。From Gaze Data to Visual Intelligence.",
+      "zh": "对Tobii导出的原始资料进行清洗，定量分析注视（Fixation）·眼跳（Saccade）·兴趣区（AOI），以热力图与扫描路径可视化，并用颜色·位置规则分割场景中的环境要素、与视线匹配的研究用独立分析软件。v0.3以Ambient/Focal K系数与时间窗分析呈现观看过程中注意模式的转变，并以BCEA·NNI·扫描路径相似度同时报告视线分散与受试者间一致度。v0.4将热力图、扫描路径与时间窗趋势导出为论文用 SVG·600 dpi PNG 图，并为每个条件比较附上平均差与效应量的 95% 置信区间以及 Holm 多重比较校正后的 p。v0.5新增场景要素（植被·天空·水面·人工结构·土壤·未分类）分割与视线–要素匹配（area·dwell·attention_index）、外部掩膜（SAM·SegFormer）接入、PDF·多语种图，以及网页 KR/EN 切换。From Gaze Data to Visual Intelligence."
     },
-    "응시·도약·AOI 분석 · Ambient/Focal K · BCEA·NNI·스캔패스 유사도 · 출판용 SVG/PNG · 95% CI·Holm p_adj": {
-      "en": "Fixation · saccade · AOI · Ambient/Focal K · BCEA·NNI·scanpath similarity · publication SVG/PNG · 95% CI and Holm p_adj",
-      "ja": "注視・サッケード・AOI 分析 · Ambient/Focal K · BCEA・NNI・スキャンパス類似度 · 論文用 SVG/PNG · 95% CI・Holm p_adj",
-      "zh": "注视·眼跳·AOI 分析 · Ambient/Focal K · BCEA·NNI·扫描路径相似度 · 论文用 SVG/PNG · 95% CI・Holm p_adj"
+    "응시·도약·AOI 분석 · Ambient/Focal K · BCEA·NNI·스캔패스 유사도 · 출판용 SVG/PNG/PDF · 95% CI·Holm p_adj · 장면 요소·시선 매칭·attention_index · KR/EN": {
+      "en": "Fixation · saccade · AOI · Ambient/Focal K · BCEA·NNI·scanpath similarity · publication SVG/PNG/PDF · 95% CI and Holm p_adj · scene-element gaze matching · KR/EN",
+      "ja": "注視・サッケード・AOI 分析 · Ambient/Focal K · BCEA・NNI・スキャンパス類似度 · 論文用 SVG/PNG/PDF · 95% CI・Holm p_adj · 場面要素・視線マッチング · KR/EN",
+      "zh": "注视·眼跳·AOI 分析 · Ambient/Focal K · BCEA·NNI·扫描路径相似度 · 论文用 SVG/PNG/PDF · 95% CI・Holm p_adj · 场景要素·视线匹配 · KR/EN"
     },
     "입력 자료": {
       "en": "Input data",
@@ -3181,6 +3181,36 @@ window.FEI_I18N_DATA = {
       "en": "Submit as a GitHub Issue",
       "ja": "GitHub Issueで提出",
       "zh": "通过 GitHub Issue 提交"
+    },
+    "경상국립대학교 인간환경연구실": {
+      "en": "Human & Environmental Lab, Gyeongsang National University",
+      "ja": "慶尚国立大学校 人間環境研究室",
+      "zh": "庆尚国立大学校 人类环境研究室"
+    },
+    "FEI · HEL 인트로": {
+      "en": "FEI · HEL intro",
+      "ja": "FEI · HEL イントロ",
+      "zh": "FEI · HEL 片头"
+    },
+    "인트로·배경음악": {
+      "en": "Intro · background music",
+      "ja": "イントロ・BGM",
+      "zh": "片头·背景音乐"
+    },
+    "인트로 다시 보기": {
+      "en": "Replay intro",
+      "ja": "イントロをもう一度見る",
+      "zh": "重播片头"
+    },
+    "배경음악 켜기 또는 끄기": {
+      "en": "Toggle background music",
+      "ja": "BGM のオン・オフ",
+      "zh": "开启或关闭背景音乐"
+    },
+    "트랙 전환": {
+      "en": "Switch track",
+      "ja": "トラック切替",
+      "zh": "切换曲目"
     }
   },
   "html": {

@@ -687,4 +687,12 @@ EXTRA += [
     ("산림복지", "Forest welfare", "森林福祉", "森林福祉"),
     ("산림청", "Korea Forest Service", "山林庁", "山林厅"),
     ("GitHub Issue로 제출", "Submit as a GitHub Issue", "GitHub Issueで提出", "通过 GitHub Issue 提交"),
+
+    # ---- intro / footer additions (i18n check) ----
+    ("경상국립대학교 인간환경연구실", "Human & Environmental Lab, Gyeongsang National University", "慶尚国立大学校 人間環境研究室", "庆尚国立大学校 人类环境研究室"),
+    ("FEI · HEL 인트로", "FEI · HEL intro", "FEI · HEL イントロ", "FEI · HEL 片头"),
+    ("인트로·배경음악", "Intro · background music", "イントロ・BGM", "片头·背景音乐"),
+    ("인트로 다시 보기", "Replay intro", "イントロをもう一度見る", "重播片头"),
+    ("배경음악 켜기 또는 끄기", "Toggle background music", "BGM のオン・オフ", "开启或关闭背景音乐"),
+    ("트랙 전환", "Switch track", "トラック切替", "切换曲目"),
 ]
