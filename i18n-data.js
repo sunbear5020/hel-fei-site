@@ -3236,6 +3236,181 @@ window.FEI_I18N_DATA = {
       "en": "Mixed models (intercept · slope) · crossover (period · carry-over · treatment) · KR/EN",
       "ja": "混合効果モデル（切片・傾き）・クロスオーバー（時期・持ち越し・処理効果）・KR/EN",
       "zh": "混合效应模型（截距·斜率）·交叉设计（时期·延续·处理效应）·KR/EN"
+    },
+    "검색": {
+      "en": "Search",
+      "ja": "検索",
+      "zh": "搜索"
+    },
+    "검색어를 입력하면 논문, 연구과제, 플랫폼, 사진에서 바로 찾습니다.": {
+      "en": "Type a keyword to search papers, projects, platforms and photos.",
+      "ja": "キーワードを入力すると、論文・研究課題・プラットフォーム・写真からすぐに探します。",
+      "zh": "输入关键词，即可在论文、研究课题、平台和照片中查找。"
+    },
+    "논문·과제·플랫폼·사진 검색": {
+      "en": "Search papers, projects, platforms, photos",
+      "ja": "論文・課題・プラットフォーム・写真を検索",
+      "zh": "搜索论文、课题、平台、照片"
+    },
+    "산림치유와 향, 심박 반응, 시선추적, 도시숲까지 — 연구실이 2024년부터 2026년까지 쌓아 온 연구와 현장을 열두 장면으로 골랐습니다. 화면 위의 ‘We study’에서 주제와 독자를 고르면 이 카드들이 실시간으로 걸러집니다.": {
+      "en": "From forest healing and scent to cardiac response, eye-tracking and urban forests — twelve scenes from the research and fieldwork the lab has built between 2024 and 2026. Pick a subject and an audience in ‘We study’ above and these cards filter in real time.",
+      "ja": "森林セラピーと香り、心拍反応、視線追跡、都市の森まで——研究室が2024年から2026年に積み重ねてきた研究と現場を十二の場面にまとめました。画面上部の「We study」でテーマと対象を選ぶと、このカードがリアルタイムに絞り込まれます。",
+      "zh": "从森林疗愈、香气到心率反应、视线追踪与城市森林——精选了研究室 2024 年至 2026 年积累的十二个研究与现场画面。在上方“We study”中选择主题与受众，这些卡片会实时筛选。"
+    },
+    "숲결 — 오늘의 숲을 고르는 안내": {
+      "en": "Soopgyeol — finding today’s forest",
+      "ja": "スプギョル — 今日の森を選ぶ案内",
+      "zh": "森林结（Soopgyeol）— 选出今天的森林"
+    },
+    "기상 환경과 임상도, 치유 목적을 묶어 전국 치유의 숲 12곳 중 지금 조건에 맞는 곳을 제안하는 대국민 프로토타입.": {
+      "en": "A public prototype that combines weather, forest stand maps and healing goals to suggest the best match among 12 healing forests nationwide.",
+      "ja": "気象環境と林相図、癒しの目的を組み合わせ、全国12か所の癒しの森から今の条件に合う場所を提案する国民向けプロトタイプ。",
+      "zh": "结合气象环境、林相图与疗愈目的，从全国 12 处疗愈之森中推荐当下最合适去处的面向公众原型。"
+    },
+    "HEARTMETRIC — 심박 간격으로 읽는 환경 반응": {
+      "en": "HEARTMETRIC — environmental response in beat-to-beat intervals",
+      "ja": "HEARTMETRIC — 心拍間隔から読む環境反応",
+      "zh": "HEARTMETRIC — 从心搏间期读取环境反应"
+    },
+    "손목 웨어러블의 R-R 간격으로 HRV를 계산하고 혈압·환경 노출을 한 표로 결합하는 연구용 워크벤치.": {
+      "en": "A research workbench that computes HRV from wrist-worn R-R intervals and joins blood pressure and environmental exposure in one table.",
+      "ja": "リストウェアラブルのR-R間隔からHRVを計算し、血圧と環境曝露を一つの表にまとめる研究用ワークベンチ。",
+      "zh": "用手腕可穿戴设备的 R-R 间期计算 HRV，并把血压与环境暴露合并到一张表中的研究用工作台。"
+    },
+    "OLFACTRA — 향의 분자를 읽다": {
+      "en": "OLFACTRA — reading the molecules of scent",
+      "ja": "OLFACTRA — 香りの分子を読む",
+      "zh": "OLFACTRA — 解读香气的分子"
+    },
+    "GC-MS 조성표와 공개 분자 라이브러리로 향을 동정하고 피부·공간·시향 세 노선으로 평가하는 플랫폼.": {
+      "en": "A platform that identifies scents with GC-MS composition tables and open molecule libraries, then assesses them across skin, space and scent-testing routes.",
+      "ja": "GC-MS組成表と公開分子ライブラリーで香りを同定し、皮膚・空間・試香の三つのルートで評価するプラットフォーム。",
+      "zh": "利用 GC-MS 组成表与公开分子库鉴定香气，并从皮肤、空间与试香三条路线进行评估的平台。"
+    },
+    "GAZERA — 시선에서 시각 지능으로": {
+      "en": "GAZERA — from gaze to visual intelligence",
+      "ja": "GAZERA — 視線から視覚知能へ",
+      "zh": "GAZERA — 从视线到视觉智能"
+    },
+    "Tobii 원자료의 응시·도약·관심영역을 정량 분석하고 장면 요소와 매칭하는 독립형 시선추적 분석 도구.": {
+      "en": "A standalone eye-tracking analysis tool that quantifies fixations, saccades and AOIs from raw Tobii data and matches them to scene elements.",
+      "ja": "Tobiiの生データから注視・サッカード・関心領域を定量分析し、場面要素と照合する独立型の視線追跡分析ツール。",
+      "zh": "对 Tobii 原始数据中的凝视、眼跳与兴趣区进行定量分析，并与场景要素相匹配的独立视线追踪分析工具。"
+    },
+    "산림치유 프로그램 현장": {
+      "en": "Forest healing in the field",
+      "ja": "森林セラピープログラムの現場",
+      "zh": "森林疗愈项目现场"
+    },
+    "숲속 데크와 사찰 명상 공간에서 진행한 산림치유 프로그램의 현장 기록.": {
+      "en": "Field notes from forest healing programs held on forest decks and in temple meditation halls.",
+      "ja": "森のデッキや寺院の瞑想空間で実施した森林セラピープログラムの現場記録。",
+      "zh": "在森林栈道与寺院冥想空间开展的森林疗愈项目现场记录。"
+    },
+    "임상도·미기상 공간분석": {
+      "en": "Stand maps and microclimate analysis",
+      "ja": "林相図・微気象の空間分析",
+      "zh": "林相图·微气象空间分析"
+    },
+    "GPS 이동 경로에 수종·미기상·대기질을 공간적으로 결합해 어떤 숲을 어떤 조건에서 걸었는지 남긴다.": {
+      "en": "GPS tracks are spatially joined with tree species, microclimate and air quality to record which forest was walked, and under what conditions.",
+      "ja": "GPSの移動経路に樹種・微気象・大気質を空間的に結合し、どの森をどの条件で歩いたのかを残す。",
+      "zh": "把树种、微气象与空气质量在空间上结合到 GPS 移动路径，记录走过哪片森林、在什么条件下走过。"
+    },
+    "가명정보 결합 코호트, 32,737명": {
+      "en": "A linked pseudonymized cohort of 32,737",
+      "ja": "仮名情報連結コホート 32,737名",
+      "zh": "假名信息链接队列 32,737 人"
+    },
+    "등산 앱 GPS 기록과 건강보험 의료정보를 가명 결합해 숲 이용과 정신건강의 연결을 추적한다.": {
+      "en": "Hiking-app GPS records and health insurance data are linked under pseudonyms to follow how forest use relates to mental health.",
+      "ja": "登山アプリのGPS記録と健康保険の医療情報を仮名連結し、森の利用とメンタルヘルスのつながりを追跡する。",
+      "zh": "将登山 App 的 GPS 记录与健康保险医疗信息假名链接，追踪森林利用与心理健康之间的关联。"
+    },
+    "도시숲 열환경": {
+      "en": "Thermal environment of urban forests",
+      "ja": "都市の森の熱環境",
+      "zh": "城市森林热环境"
+    },
+    "수종과 배치가 체감 열환경을 어떻게 바꾸는지 i-Tree·CFD 시뮬레이션으로 검증한다.": {
+      "en": "i-Tree and CFD simulations test how tree species and planting layouts change perceived thermal comfort.",
+      "ja": "樹種と配置が体感熱環境をどう変えるかを、i-Tree・CFDシミュレーションで検証する。",
+      "zh": "通过 i-Tree 与 CFD 模拟，验证树种与布局如何改变体感热环境。"
+    },
+    "산림복지 정책과 제도": {
+      "en": "Forest welfare policy and institutions",
+      "ja": "森林福祉の政策と制度",
+      "zh": "森林福利政策与制度"
+    },
+    "제3차 산림복지진흥계획 수립과 치유의 숲 조성 타당성, 산림치유법 제정까지 연구를 제도로 잇는다.": {
+      "en": "From the Third Forest Welfare Promotion Plan and healing-forest feasibility studies to the Forest Therapy Act, research is carried into institutions.",
+      "ja": "第3次森林福祉振興計画の策定、癒しの森整備の妥当性評価、森林セラピー法の制定まで、研究を制度へつなぐ。",
+      "zh": "从制定第三次森林福利振兴计划、疗愈之森建设可行性，到森林疗愈法立法，把研究延伸到制度。"
+    },
+    "경관 시각 인지": {
+      "en": "Visual perception of landscape",
+      "ja": "景観の視覚認知",
+      "zh": "景观视觉认知"
+    },
+    "숲과 경관을 바라볼 때의 시각적 인지와 회복감을 시선 데이터와 설문으로 측정한다.": {
+      "en": "Visual attention and restorative response to forests and landscapes are measured with gaze data and surveys.",
+      "ja": "森や景観を見るときの視覚的認知と回復感を、視線データとアンケートで測定する。",
+      "zh": "通过视线数据与问卷，测量观看森林与景观时的视觉认知与恢复感。"
+    },
+    "피톤치드 · NVOC 예측": {
+      "en": "Phytoncide and NVOC prediction",
+      "ja": "フィトンチッド・NVOC予測",
+      "zh": "植物杀菌素·NVOC 预测"
+    },
+    "산림 대기 중 VOC·NVOC 농도가 기상과 임분 조건에 따라 어떻게 달라지는지 측정하고 예측한다.": {
+      "en": "We measure and model how VOC and NVOC concentrations in forest air vary with weather and stand conditions.",
+      "ja": "森林大気中のVOC・NVOC濃度が気象や林分条件によってどう変わるかを測定し予測する。",
+      "zh": "测量并预测森林大气中 VOC·NVOC 浓度如何随气象与林分条件变化。"
+    },
+    "산림치유 효과 메타분석": {
+      "en": "Meta-analysis of forest healing effects",
+      "ja": "森林セラピー効果のメタ分析",
+      "zh": "森林疗愈效果元分析"
+    },
+    "국내외 연구를 체계적 문헌고찰과 메타분석으로 묶어 스트레스·정동·심혈관 효과를 정리한다.": {
+      "en": "Systematic reviews and meta-analyses pool Korean and international studies on stress, affect and cardiovascular outcomes.",
+      "ja": "国内外の研究をシステマティックレビューとメタ分析でまとめ、ストレス・感情・心血管への効果を整理する。",
+      "zh": "通过系统文献综述与元分析整合国内外研究，梳理对压力、情绪与心血管的效果。"
+    },
+    "이 조건에 맞는 작업이 없습니다. 위의 ‘We study’에서 다른 조건을 골라 보세요.": {
+      "en": "No work matches this filter. Choose another subject or audience in ‘We study’ above.",
+      "ja": "この条件に合う仕事はありません。上部の「We study」で別の条件を選んでください。",
+      "zh": "没有符合该条件的项目。请在上方‘We study’中选择其他主题或受众。"
+    },
+    "기상과 임상도, 치유 목적을 함께 묶어 오늘 가장 잘 맞는 숲과 프로그램을 안내하는 대국민 서비스.": {
+      "en": "A public service that combines weather, stand maps and healing goals to recommend today’s best forest and program.",
+      "ja": "気象と林相図、癒しの目的を併せて、今日いちばん合う森とプログラムを案内する国民向けサービス。",
+      "zh": "结合气象、林相图与疗愈目的，为公众推荐今天最合适的森林与项目的服务。"
+    },
+    "손목 웨어러블의 R-R 간격과 혈압·환경 노출을 한 표로 결합해 심혈관 반응을 분석하는 연구용 워크벤치.": {
+      "en": "A research workbench that analyses cardiovascular response by joining wrist-worn R-R intervals, blood pressure and environmental exposure in one table.",
+      "ja": "リストウェアラブルのR-R間隔と血圧・環境曝露を一つの表にまとめ、心血管反応を分析する研究用ワークベンチ。",
+      "zh": "把腕戴设备的 R-R 间期、血压与环境暴露合并到一张表，分析心血管反应的研究用工作台。"
+    },
+    "GC-MS 조성표와 공개 분자 라이브러리로 향을 동정하고 맞춤 조향을 안내하는 향기 인텔리전스 플랫폼.": {
+      "en": "A scent intelligence platform that identifies fragrances with GC-MS composition tables and open molecule libraries and guides custom blending.",
+      "ja": "GC-MS組成表と公開分子ライブラリーで香りを同定し、オーダーメイドの調香を案内する香りインテリジェンス・プラットフォーム。",
+      "zh": "利用 GC-MS 组成表与公开分子库鉴定香气、并提供定制调香指引的香气智能平台。"
+    },
+    "Tobii 원자료의 응시·도약·관심영역을 정량 분석하고 장면 요소와 시선을 매칭하는 독립형 분석 도구.": {
+      "en": "A standalone tool that quantifies fixations, saccades and AOIs from raw Tobii data and matches gaze to scene elements.",
+      "ja": "Tobiiの生データの注視・サッカード・関心領域を定量分析し、場面要素と視線を照合する独立型分析ツール。",
+      "zh": "对 Tobii 原始数据的凝视、眼跳与兴趣区进行定量分析，并将视线与场景要素相匹配的独立分析工具。"
+    },
+    "이 조건에 맞는 플랫폼이 없습니다.": {
+      "en": "No platform matches this filter.",
+      "ja": "この条件に合うプラットフォームはありません。",
+      "zh": "没有符合该条件的平台。"
+    },
+    "논문 50편, 연구과제 19건, 특허 4건, 수상 5건을 한자리에 모았습니다. 검색어와 연도로 골라 볼 수 있습니다.": {
+      "en": "Fifty papers, nineteen research projects, four patents and five awards, all in one place. Filter them by keyword or year.",
+      "ja": "論文50本、研究課題19件、特許4件、受賞5件を一か所にまとめました。キーワードや年で絞り込めます。",
+      "zh": "汇集论文 50 篇、研究课题 19 项、专利 4 件、奖项 5 项。可按关键词或年份筛选。"
     }
   },
   "html": {
