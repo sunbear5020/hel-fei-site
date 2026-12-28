@@ -3211,6 +3211,31 @@ window.FEI_I18N_DATA = {
       "en": "Switch track",
       "ja": "トラック切替",
       "zh": "切换曲目"
+    },
+    "Live · v0.7": {
+      "en": "Live · v0.7",
+      "ja": "公開中 · v0.7",
+      "zh": "已上线 · v0.7"
+    },
+    "R-R Interval · Heart Rate · HRV · Blood Pressure · Environmental Exposure · Crossover": {
+      "en": "R-R Interval · Heart Rate · HRV · Blood Pressure · Environmental Exposure · Crossover",
+      "ja": "R-R Interval · Heart Rate · HRV · Blood Pressure · Environmental Exposure · Crossover",
+      "zh": "R-R Interval · Heart Rate · HRV · Blood Pressure · Environmental Exposure · Crossover"
+    },
+    "박동 간격(RRI) 원시 데이터와 엑셀(.xlsx · .xls) 파일을 브라우저에서 직접 읽어 5분 epoch별 RMSSD·SDNN·pNN50을 계산하고, 커프 혈압·환경 노출을 한 표로 결합하는 Apple Watch · Galaxy Watch 중심의 심혈관 반응 연구 플랫폼입니다. v0.7은 AB/BA 2기 교차설계에서 시기(period)·이월효과(carry-over)·처리효과를 분리해 진단하고(Grizzle 1965), 기간과 직전 조건 항을 더한 혼합모형 민감도 분석(REML)과 소표본 검정력 경계를 함께 보고합니다. 워크벤치 전면 KR/EN 전환을 지원합니다.": {
+      "en": "A watch-centred cardiovascular response platform that reads beat-to-beat R-R intervals and Excel (.xlsx · .xls) files directly in the browser, computes RMSSD, SDNN and pNN50 per 5-minute epoch, and joins cuff blood pressure and environmental exposure onto one table. v0.7 diagnoses a two-period AB/BA crossover design by separating period, carry-over and treatment effects (Grizzle 1965), and reports a mixed-model sensitivity analysis (REML) that adds period and previous-condition terms together with the low-power boundary for small samples. The whole workbench switches between KR and EN.",
+      "ja": "拍動間隔（RRI）の生データと Excel（.xlsx · .xls）ファイルをブラウザ上で直接読み込み、5分 epoch ごとに RMSSD・SDNN・pNN50 を計算し、袖帯血圧と環境暴露を一つの表に結合する、Apple Watch・Galaxy Watch 中心の心血管反応研究プラットフォームです。v0.7 は AB/BA 2期クロスオーバー計画で時期（period）・持ち越し効果（carry-over）・処理効果を分離して診断し（Grizzle 1965）、期間と直前条件の項を加えた混合効果モデル感度分析（REML）と小標本の検定力の限界を併せて報告します。ワークベンチ全体を KR/EN で切り替えられます。",
+      "zh": "以 Apple Watch・Galaxy Watch 为核心的心血管反应研究平台：在浏览器中直接读取逐拍 R-R 间期原始数据与 Excel（.xlsx · .xls）文件，按 5 分钟 epoch 计算 RMSSD、SDNN 与 pNN50，并把袖带血压与环境暴露合并到一张表中。v0.7 在 AB/BA 两期交叉设计中分离时期（period）、延续效应（carry-over）与处理效应进行诊断（Grizzle 1965），并给出加入时期与前一条件项的混合效应模型敏感性分析（REML）以及小样本检验力界限。工作台全面支持 KR/EN 切换。"
+    },
+    "통계 분석": {
+      "en": "Statistical analysis",
+      "ja": "統計分析",
+      "zh": "统计分析"
+    },
+    "혼합효과모형(절편·기울기) · 교차설계(시기·이월효과·처리효과) · KR/EN": {
+      "en": "Mixed models (intercept · slope) · crossover (period · carry-over · treatment) · KR/EN",
+      "ja": "混合効果モデル（切片・傾き）・クロスオーバー（時期・持ち越し・処理効果）・KR/EN",
+      "zh": "混合效应模型（截距·斜率）·交叉设计（时期·延续·处理效应）·KR/EN"
     }
   },
   "html": {
