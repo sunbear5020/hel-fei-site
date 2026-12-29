@@ -3,7 +3,7 @@
    - Overlay only: never touches the page content or SEO markup.
    - Sound is on by default: the opening play() runs at once, and if
      the browser blocks it, the first gesture starts the music.
-   - Four real jazz recordings by Kevin MacLeod (CC BY 3.0,
+   - Seven real recordings by Kevin MacLeod (CC BY 3.0,
      incompetech.com, hosted on Wikimedia Commons): a random one
      opens the visit, `ended` rotates to the next, and the dock's
      track button switches at any time.
@@ -36,9 +36,14 @@
     { num: "01", title: "Apero Hour", src: "https://upload.wikimedia.org/wikipedia/commons/9/94/Apero_Hour_%28ISRC_USUAN1700070%29.mp3" },
     { num: "02", title: "George Street Shuffle", src: "https://upload.wikimedia.org/wikipedia/commons/d/df/George_Street_Shuffle_%28ISRC_USUAN1300035%29.mp3" },
     { num: "03", title: "Bossa Antigua", src: "https://upload.wikimedia.org/wikipedia/commons/6/60/Bossa_Antigua_%28ISRC_USUAN1700069%29.mp3" },
-    { num: "04", title: "Acid Jazz", src: "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Kevin_MacLeod_-_AcidJazz.ogg/Kevin_MacLeod_-_AcidJazz.ogg.mp3" }
+    { num: "04", title: "Acid Jazz", src: "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Kevin_MacLeod_-_AcidJazz.ogg/Kevin_MacLeod_-_AcidJazz.ogg.mp3" },
+    // Jazz hip-hop beats (boom-bap groove, 80 bpm).
+    { num: "05", title: "Too Cool", src: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Too_Cool_%28ISRC_USUAN1600068%29.mp3" },
+    { num: "06", title: "Chillin Hard", src: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Chillin_Hard_%28ISRC_USUAN1600028%29.mp3" },
+    // Fast big-band bebop (210 bpm, trumpet/trombone/piano/drums).
+    { num: "07", title: "Rollin at 5", src: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rollin_at_5_%28ISRC_USUAN1400029%29.mp3" }
   ];
-  // Random opening track; `ended` and the dock track button rotate through all four.
+  // Random opening track; `ended` and the dock track button rotate through all seven.
   var trackIndex = Math.floor(Math.random() * TRACKS.length);
 
   var PHOTOS = [
