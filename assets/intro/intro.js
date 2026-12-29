@@ -3,9 +3,11 @@
    - Overlay only: never touches the page content or SEO markup.
    - Sound is on by default: the opening play() runs at once, and if
      the browser blocks it, the first gesture starts the music.
-   - Two ambient tracks (Still Light / Quiet Lake): a random one
-     opens the visit, `ended` rotates to the other, and the dock's
-     track button switches at any time.
+   - Three original smooth-jazz tracks synthesized live with the
+     WebAudio API (Rhodes-style chords, syncopated bass, light
+     drums, soft melody — no audio files): a random one opens the
+     visit, each track rotates to the next after a few loops, and
+     the dock's track button switches at any time.
    - sessionStorage "fei-intro-seen" keeps a visit from being
      blocked twice; the dock's INTRO button replays it on demand.
    ========================================================= */
@@ -27,14 +29,28 @@
   var btnTrack = doc.getElementById("trackSwitch");
   var trackNumEl = doc.getElementById("trackNum");
   var trackNameEl = doc.getElementById("trackName");
-  var audio = doc.getElementById("introAudio");
 
+  // Original smooth-jazz pieces in the bright ~95 BPM soul-jazz vein:
+  // Rhodes-style 9th chords, syncopated bass, light drums, soft melody.
+  // chords: [bassRootMidi, [voicing midi...]] per bar; melody: [step16, midi, lenSteps]
   var TRACKS = [
-    { num: "01", title: "Still Light", src: "assets/intro/bgm.mp3" },
-    { num: "02", title: "Quiet Lake", src: "assets/intro/bgm-fresh.mp3?v=20261224c" }
+    { num: "01", title: "Morning Light Groove", bpm: 98, bars: [
+      [41,[53,57,60,64,67]], [38,[50,53,57,60,64]], [43,[55,58,62,65,69]], [36,[48,52,55,58,62]],
+      [45,[57,60,64,67,71]], [38,[50,54,57,60,64]], [43,[55,58,62,65,69]], [36,[48,52,55,58,62]]],
+      melody: [[0,72,3],[4,69,2],[7,67,1],[8,65,4],[14,67,2],[16,69,3],[20,65,2],[24,62,3],[28,64,2],[31,65,1],
+               [32,67,3],[36,69,2],[40,72,4],[46,74,2],[48,72,3],[52,69,2],[56,67,3],[60,65,4]] },
+    { num: "02", title: "Slow Soul Breeze", bpm: 86, bars: [
+      [39,[51,55,58,62,65]], [36,[48,51,55,58,62]], [41,[53,56,60,63,67]], [34,[46,50,53,56,60]],
+      [43,[55,58,62,65,69]], [36,[48,52,55,58,62]], [41,[53,56,60,63,67]], [34,[46,50,53,56,60]]],
+      melody: [[0,70,4],[6,67,2],[8,65,4],[14,63,2],[16,65,3],[20,62,2],[24,60,4],[30,62,2],
+               [32,63,4],[38,65,2],[40,67,4],[46,70,2],[48,67,3],[52,65,2],[56,63,6]] },
+    { num: "03", title: "Funky Forest Walk", bpm: 104, bars: [
+      [43,[55,59,62,66,69]], [40,[52,55,59,62,66]], [45,[57,60,64,67,71]], [38,[50,54,57,60,64]],
+      [47,[59,62,66,69,73]], [40,[52,56,59,62,66]], [45,[57,60,64,67,71]], [38,[50,54,57,60,64]]],
+      melody: [[0,74,2],[3,71,1],[4,69,2],[7,71,1],[8,72,3],[12,69,2],[14,67,2],[16,69,2],[19,66,1],[20,64,2],[24,62,3],[28,64,2],[30,66,2],
+               [32,67,2],[35,69,1],[36,71,2],[40,74,3],[44,72,2],[46,71,2],[48,69,3],[52,67,2],[56,64,4],[62,66,2]] }
   ];
-  // Random opening track; `ended` and the dock track button always rotate to the other one.
-  var trackIndex = Math.random() < 0.5 ? 0 : 1;
+  var trackIndex = Math.floor(Math.random() * TRACKS.length);
 
   var PHOTOS = [
     "assets/intro/photos/01-trang-an.webp",
@@ -300,7 +316,7 @@
     } else {
       // Quiet Enter (or Escape): the visitor chose silence; never auto-start again.
       userMuted = true;
-      if (soundOn || (audio && !audio.paused)) stopSound();
+      if (soundOn) stopSound();
     }
     overlay.classList.add("is-leaving");
 
@@ -323,75 +339,162 @@
 
   /* ---------- ambient sound ---------- */
 
-  function fadeTo(target, ms, done) {
-    if (!audio) return;
-    if (fadeRaf) window.cancelAnimationFrame(fadeRaf);
-    var start = audio.volume;
-    var t0 = window.performance && performance.now ? performance.now() : Date.now();
-    function step(now) {
-      var p = Math.min(1, (now - t0) / ms);
-      audio.volume = Math.max(0, Math.min(1, start + (target - start) * p));
-      if (p < 1) {
-        fadeRaf = window.requestAnimationFrame(step);
-      } else {
-        fadeRaf = null;
-        if (done) done();
+  /* WebAudio smooth-jazz synth engine (no audio files needed). */
+  var actx = null, master = null, musicGain = null, noiseBuf = null;
+  var schedTimer = null, nextStepTime = 0, step = 0, loopsDone = 0;
+  var LOOPS_PER_TRACK = 4;
+
+  function ensureCtx() {
+    if (actx) return true;
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return false;
+    actx = new AC();
+    var comp = actx.createDynamicsCompressor();
+    comp.threshold.value = -18; comp.ratio.value = 4;
+    comp.connect(actx.destination);
+    master = actx.createGain(); master.gain.value = 0;
+    // gentle generated-impulse reverb send
+    var verb = actx.createConvolver();
+    var len = Math.floor(actx.sampleRate * 1.6);
+    var imp = actx.createBuffer(2, len, actx.sampleRate);
+    for (var ch = 0; ch < 2; ch++) {
+      var d = imp.getChannelData(ch);
+      for (var i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2.6);
+    }
+    verb.buffer = imp;
+    var verbGain = actx.createGain(); verbGain.gain.value = 0.22;
+    musicGain = actx.createGain(); musicGain.gain.value = 0.9;
+    musicGain.connect(master);
+    musicGain.connect(verb); verb.connect(verbGain); verbGain.connect(master);
+    master.connect(comp);
+    noiseBuf = actx.createBuffer(1, actx.sampleRate, actx.sampleRate);
+    var nd = noiseBuf.getChannelData(0);
+    for (var j = 0; j < nd.length; j++) nd[j] = Math.random() * 2 - 1;
+    return true;
+  }
+  function mf(m) { return 440 * Math.pow(2, (m - 69) / 12); }
+  function tone(freq, t, dur, type, vol, dest, glideTo) {
+    var o = actx.createOscillator(), g = actx.createGain();
+    o.type = type; o.frequency.setValueAtTime(freq, t);
+    if (glideTo) o.frequency.exponentialRampToValueAtTime(glideTo, t + dur);
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(vol, t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(dest || musicGain);
+    o.start(t); o.stop(t + dur + 0.05);
+  }
+  function rhodes(midi, t, dur, vol) {
+    tone(mf(midi), t, dur, "sine", vol);
+    tone(mf(midi) * 2, t, dur * 0.45, "sine", vol * 0.28);
+    tone(mf(midi) * 3.01, t, dur * 0.18, "triangle", vol * 0.07);
+  }
+  function noiseHit(t, dur, vol, filterType, freq) {
+    var src = actx.createBufferSource(); src.buffer = noiseBuf;
+    src.loop = true;
+    var f = actx.createBiquadFilter(); f.type = filterType; f.frequency.value = freq;
+    var g = actx.createGain();
+    g.gain.setValueAtTime(vol, t);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    src.connect(f); f.connect(g); g.connect(musicGain);
+    src.start(t, Math.random()); src.stop(t + dur + 0.02);
+  }
+  function scheduleStep(st, t) {
+    var track = TRACKS[trackIndex];
+    var spb = 60 / track.bpm, s16 = spb / 4;
+    var bar = Math.floor(st / 16) % track.bars.length;
+    var beat16 = st % 16;
+    var chord = track.bars[bar], root = chord[0], voicing = chord[1];
+    // Rhodes comping: syncopated stabs on 1, the "and" of 2, and 4 (bar 2 of pair adds push)
+    if (beat16 === 0 || beat16 === 6 || beat16 === 12 || (bar % 2 === 1 && beat16 === 14)) {
+      var dur = beat16 === 0 ? spb * 1.6 : spb * 0.9;
+      for (var i = 0; i < voicing.length; i++) rhodes(voicing[i], t + i * 0.008, dur, 0.055);
+    }
+    // Syncopated soul bass: root, octave pops, fifth approach
+    var bassHits = {0:0, 3:12, 6:0, 8:7, 11:12, 14:10};
+    if (bassHits.hasOwnProperty(beat16)) {
+      var bm = root + 12 + bassHits[beat16];
+      tone(mf(bm), t, s16 * 2.6, "triangle", 0.20);
+      tone(mf(bm) / 2, t, s16 * 2.6, "sine", 0.12);
+    }
+    // Light drums: kick 1 & 3(+push), snare 2 & 4, 8th-note hats with accents
+    if (beat16 === 0 || beat16 === 8 || beat16 === 10) tone(120, t, 0.16, "sine", 0.5, musicGain, 46);
+    if (beat16 === 4 || beat16 === 12) { noiseHit(t, 0.14, 0.16, "bandpass", 1800); tone(190, t, 0.07, "triangle", 0.06); }
+    if (beat16 % 2 === 0) noiseHit(t, beat16 % 4 === 2 ? 0.09 : 0.045, beat16 % 4 === 0 ? 0.045 : 0.075, "highpass", 7500);
+    if (beat16 === 14) noiseHit(t, 0.16, 0.05, "highpass", 6500);
+    // Melody (original phrases defined per track, 64 steps = 4 bars, repeats)
+    var mstep = st % 64;
+    for (var k = 0; k < track.melody.length; k++) {
+      var n = track.melody[k];
+      if (n[0] === mstep) {
+        var mdur = n[2] * s16 * 1.15;
+        tone(mf(n[1]), t, mdur, "triangle", 0.11);
+        tone(mf(n[1]) * 2, t, mdur * 0.6, "sine", 0.03);
       }
     }
-    fadeRaf = window.requestAnimationFrame(step);
   }
-
+  function scheduler() {
+    var track = TRACKS[trackIndex];
+    var s16 = 60 / track.bpm / 4;
+    while (nextStepTime < actx.currentTime + 0.14) {
+      scheduleStep(step, nextStepTime);
+      step++; nextStepTime += s16;
+      if (step >= track.bars.length * 16) {
+        step = 0; loopsDone++;
+        if (loopsDone >= LOOPS_PER_TRACK) {
+          loopsDone = 0;
+          trackIndex = (trackIndex + 1) % TRACKS.length;
+          updateTrackUI();
+        }
+      }
+    }
+  }
+  function fadeMaster(target, ms) {
+    if (!actx || !master) return;
+    var now = actx.currentTime;
+    master.gain.cancelScheduledValues(now);
+    master.gain.setValueAtTime(master.gain.value, now);
+    master.gain.linearRampToValueAtTime(target, now + ms / 1000);
+  }
   function onPlayBlocked(retryOnBlock) {
     soundOn = false;
     updateToggle();
     if (retryOnBlock && !userMuted && isOpen() && !leaving) bindUnlock();
   }
-
   function startSound(fadeMs, retryOnBlock) {
-    if (!audio) return;
+    if (!ensureCtx()) { onPlayBlocked(false); return; }
     var ms = fadeMs || 2400;
-    if (!audio.paused) {
+    if (schedTimer) {
       soundOn = true;
-      fadeTo(VOLUME, Math.min(ms, 600));
+      if (actx.state === "suspended") actx.resume();
+      fadeMaster(VOLUME * 0.55, Math.min(ms, 600));
       updateToggle();
       return;
     }
     soundOn = true;
-    audio.volume = 0;
-    var p = null;
-    try { p = audio.play(); } catch (e) { p = null; }
-    if (p && typeof p.then === "function") {
-      p.then(function () {
-        if (!soundOn || userMuted) {
-          try { audio.pause(); audio.volume = 0; } catch (e) {}
-          updateToggle();
-          return;
-        }
-        fadeTo(VOLUME, ms);
-        updateToggle();
-      }).catch(function () {
-        onPlayBlocked(retryOnBlock);
-      });
-    } else if (p === undefined) {
-      // Older engines play synchronously and return undefined.
-      fadeTo(VOLUME, ms);
-    } else {
-      onPlayBlocked(retryOnBlock);
-    }
+    var begin = function () {
+      if (!soundOn || userMuted) { updateToggle(); return; }
+      step = 0; loopsDone = 0;
+      nextStepTime = actx.currentTime + 0.06;
+      schedTimer = window.setInterval(scheduler, 27);
+      scheduler();
+      fadeMaster(VOLUME * 0.55, ms);
+      updateToggle();
+    };
+    if (actx.state === "running") begin();
+    else actx.resume().then(function () {
+      if (actx.state === "running") begin(); else onPlayBlocked(retryOnBlock);
+    }).catch(function () { onPlayBlocked(retryOnBlock); });
     updateToggle();
   }
-
   function stopSound() {
     soundOn = false;
-    if (audio && !audio.paused) {
-      fadeTo(0, 480, function () {
-        audio.pause();
-        updateToggle();
-      });
+    if (actx && schedTimer) {
+      fadeMaster(0, 480);
+      var timer = schedTimer; schedTimer = null;
+      window.setTimeout(function () { window.clearInterval(timer); }, 520);
     }
     updateToggle();
   }
-
   function toggleSound() {
     if (soundOn) {
       userMuted = true;
@@ -446,7 +549,7 @@
 
   function updateToggle() {
     if (!btnToggle) return;
-    var playing = !!(soundOn && audio && !audio.paused);
+    var playing = !!soundOn;
     btnToggle.classList.toggle("is-on", playing);
     btnToggle.setAttribute("aria-pressed", playing ? "true" : "false");
     var label = btnToggle.querySelector(".fx-label");
@@ -465,11 +568,8 @@
 
   function applyTrack(i) {
     trackIndex = ((i % TRACKS.length) + TRACKS.length) % TRACKS.length;
-    if (audio) {
-      audio.pause();
-      audio.src = TRACKS[trackIndex].src;
-      audio.load();
-    }
+    step = 0; loopsDone = 0;
+    if (actx) nextStepTime = Math.max(nextStepTime, actx.currentTime + 0.05);
     updateTrackUI();
   }
 
@@ -485,7 +585,7 @@
 
   buildGrid();
   preload();
-  if (audio) applyTrack(trackIndex);
+  applyTrack(trackIndex);
 
   if (btnSound) btnSound.addEventListener("click", function () { enter(true); });
   if (btnEnter) btnEnter.addEventListener("click", function () { enter(false); });
@@ -505,15 +605,6 @@
   doc.addEventListener("pointerdown", releaseAutofocus, true);
   doc.addEventListener("touchstart", releaseAutofocus, true);
 
-  if (audio) {
-    audio.addEventListener("play", updateToggle);
-    audio.addEventListener("pause", updateToggle);
-    audio.addEventListener("ended", function () {
-      // Rotate to the other track and keep the music flowing.
-      applyTrack(trackIndex + 1);
-      if (soundOn && !userMuted) startSound(1200, false);
-    });
-  }
 
   doc.addEventListener("visibilitychange", function () {
     if (!isOpen() || leaving) return;

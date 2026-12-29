@@ -2190,8 +2190,7 @@
 <script src="data/members-i18n.js?v=20261224a"></script>
 <script src="app.js?v=20261229a"></script>
 
-<!-- Ambient intro sound + floating dock (sound on/off, track switch, replay intro) -->
-<audio id="introAudio" preload="none"></audio>
+<!-- Smooth-jazz intro sound (WebAudio synth) + floating dock -->
 <div class="site-fx" id="siteFx" aria-label="인트로·배경음악">
   <button class="fx-btn fx-btn--intro" id="introReplay" type="button" aria-label="인트로 다시 보기">INTRO</button>
   <button class="fx-btn fx-sound" id="soundToggle" type="button" aria-pressed="false" aria-label="배경음악 켜기 또는 끄기">
@@ -2201,10 +2200,10 @@
   <button class="fx-btn fx-track" id="trackSwitch" type="button" aria-label="트랙 전환">
     <span class="fx-note" aria-hidden="true">♪</span>
     <span class="fx-track-num" id="trackNum">01</span>
-    <span class="fx-track-name" id="trackName">Still Light</span>
+    <span class="fx-track-name" id="trackName">Morning Light Groove</span>
   </button>
 </div>
 
-<script src="assets/intro/intro.js?v=20261225a"></script>
+<script src="assets/intro/intro.js?v=20261229jazz"></script>
 </body>
 </html>
