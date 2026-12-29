@@ -39,11 +39,10 @@
     { num: "04", title: "Acid Jazz", src: "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Kevin_MacLeod_-_AcidJazz.ogg/Kevin_MacLeod_-_AcidJazz.ogg.mp3" },
     // Jazz hip-hop beats (boom-bap groove, 80 bpm).
     { num: "05", title: "Too Cool", src: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Too_Cool_%28ISRC_USUAN1600068%29.mp3" },
-    { num: "06", title: "Chillin Hard", src: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Chillin_Hard_%28ISRC_USUAN1600028%29.mp3" },
     // Fast big-band bebop (210 bpm, trumpet/trombone/piano/drums).
-    { num: "07", title: "Rollin at 5", src: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rollin_at_5_%28ISRC_USUAN1400029%29.mp3" }
+    { num: "06", title: "Rollin at 5", src: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rollin_at_5_%28ISRC_USUAN1400029%29.mp3" }
   ];
-  // Random opening track; `ended` and the dock track button rotate through all seven.
+  // Random opening track; `ended` and the dock track button rotate through all six.
   var trackIndex = Math.floor(Math.random() * TRACKS.length);
 
   var PHOTOS = [
