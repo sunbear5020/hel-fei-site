@@ -2801,3 +2801,34 @@ html[lang="en"] .axis-name { width: 104px; }
   }
   .media-title { font-size: 15px; }
 }
+
+/* ---------------- Pentagram-style hero slider + black/white bands (2026-12-29) ---------------- */
+body { background: #fff; }
+.hero { background: #fff; }
+.hero-slider { position: relative; margin: clamp(38px,5.4vw,76px) calc(-1 * var(--pad)) 0; overflow: hidden; background: #111; aspect-ratio: 21/9; min-height: 340px; }
+.hero-slides, .hero-slide { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-slide { object-fit: cover; opacity: 0; transition: opacity .7s ease; }
+.hero-slide.is-active { opacity: 1; }
+.hero-slider-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.45), transparent 45%); pointer-events: none; }
+.hero-slider-pill { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); margin: 0; padding: 14px 26px; border-radius: 10px; background: rgba(255,255,255,.82); backdrop-filter: blur(8px); color: #111; font-size: clamp(17px,2.4vw,28px); font-weight: 500; letter-spacing: -.02em; white-space: nowrap; max-width: 92%; overflow: hidden; text-overflow: ellipsis; }
+.hero-slider-word { font-weight: 700; border-bottom: 2px solid #111; }
+.hero-slider-caption { position: absolute; left: var(--pad); bottom: 26px; color: #fff; display: flex; flex-direction: column; gap: 2px; font-size: clamp(14px,1.6vw,19px); text-shadow: 0 1px 8px rgba(0,0,0,.5); max-width: 70%; }
+.hero-dots { position: absolute; right: var(--pad); bottom: 30px; display: flex; gap: 10px; }
+.hero-dot { width: 13px; height: 13px; border-radius: 50%; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; }
+.hero-dot.is-active { background: #fff; }
+@media (max-width: 640px) { .hero-slider { aspect-ratio: 4/3; } .hero-slider-pill { white-space: normal; text-align: center; } }
+
+/* white / black section contrast */
+.section { background: #fff; }
+.section--sand { background: #111; color: #f5f4ef; border-block: 0; }
+.section--sand .display, .section--sand h2, .section--sand h3 { color: #fff; }
+.section--sand .section-desc, .section--sand p, .section--sand li { color: rgba(245,244,239,.78); }
+.section--sand .axis-card, .section--sand .axis-card p, .section--sand .axis-card li { color: var(--text-soft); }
+.section--sand .axis-card h3 { color: var(--ink); }
+.section--sand a { color: inherit; }
+.stat-band { background: #111; border: 0; }
+.stat-band .stat-num { color: #fff; }
+.stat-band .stat-body strong { color: rgba(245,244,239,.9); }
+.stat-band .stat-body em { color: rgba(245,244,239,.55); }
+.stat-band .stat + .stat { border-left-color: rgba(245,244,239,.16); }
+.site-footer { background: #000; }

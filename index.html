@@ -263,50 +263,69 @@
       </div>
     </div>
 
-    <figure class="hero-banner">
-      <!-- hero-art:start -->
-      <div class="hero-stage">
-        <div class="hero-plate" data-depth="0.4">
-          <picture class="hero-picture">
-            <source srcset="assets/hero-banner.webp" type="image/webp" />
-            <img class="hero-photo" src="assets/hero-banner.jpg" width="3200" height="1185" alt="등대와 배낭을 멘 하이커, 날아오르는 새, 사진을 찍는 사람과 자전거를 타는 사람, 나무를 심는 아이, 물가를 걷는 작은 곰과 여우, 순록을 하나의 숲 지형 실루엣으로 겹쳐 놓은 아트워크" decoding="async" fetchpriority="high" />
-          </picture>
-        </div>
-        <div class="hero-fx" aria-hidden="true">
-          <span class="hero-glow" data-depth="0.9"></span>
-          <span class="hero-beam" data-depth="1.2"><i></i></span>
-          <span class="hero-mist hero-mist--a" data-depth="2.2"></span>
-          <span class="hero-mist hero-mist--b" data-depth="1.7"></span>
-          <span class="hero-mist hero-mist--c" data-depth="2.8"></span>
-          <span class="hero-water" data-depth="1.5"></span>
-          <span class="hero-dust" data-depth="3.2">
-            <i style="left:11.2%;top:8.6%;width:max(1.9px,.19%);animation-duration:27s;animation-delay:-4s"></i>
-            <i style="left:14.6%;top:31.5%;width:max(2.6px,.19%);animation-duration:33s;animation-delay:-18s"></i>
-            <i style="left:18.9%;top:46.2%;width:max(1.8px,.19%);animation-duration:24s;animation-delay:-9s"></i>
-            <i style="left:22.4%;top:12.4%;width:max(2.2px,.19%);animation-duration:30s;animation-delay:-22s"></i>
-            <i style="left:27.8%;top:24.8%;width:max(1.7px,.19%);animation-duration:21s;animation-delay:-3s"></i>
-            <i style="left:31.5%;top:55.0%;width:max(2.4px,.19%);animation-duration:36s;animation-delay:-14s"></i>
-            <i style="left:36.2%;top:15.2%;width:max(1.9px,.19%);animation-duration:26s;animation-delay:-7s"></i>
-            <i style="left:40.5%;top:38.6%;width:max(2.8px,.19%);animation-duration:31s;animation-delay:-25s"></i>
-            <i style="left:44.1%;top:8.2%;width:max(1.6px,.19%);animation-duration:23s;animation-delay:-11s"></i>
-            <i style="left:48.6%;top:29.4%;width:max(2.2px,.19%);animation-duration:34s;animation-delay:-19s"></i>
-            <i style="left:53.2%;top:52.0%;width:max(1.8px,.19%);animation-duration:28s;animation-delay:-5s"></i>
-            <i style="left:57.5%;top:18.6%;width:max(2.5px,.19%);animation-duration:32s;animation-delay:-23s"></i>
-            <i style="left:63.8%;top:40.2%;width:max(1.7px,.19%);animation-duration:22s;animation-delay:-8s"></i>
-            <i style="left:68.9%;top:10.8%;width:max(2.1px,.19%);animation-duration:29s;animation-delay:-16s"></i>
-            <i style="left:74.5%;top:33.5%;width:max(2.9px,.19%);animation-duration:35s;animation-delay:-2s"></i>
-            <i style="left:81.2%;top:21.4%;width:max(1.9px,.19%);animation-duration:25s;animation-delay:-13s"></i>
-            <i style="left:86.6%;top:45.8%;width:max(2.3px,.19%);animation-duration:30s;animation-delay:-20s"></i>
-            <i style="left:92.4%;top:16.0%;width:max(1.8px,.19%);animation-duration:27s;animation-delay:-6s"></i>
-          </span>
-          <span class="hero-sheen" data-depth="0.7"></span>
-        </div>
+    <figure class="hero-banner hero-slider" id="heroSlider">
+      <div class="hero-slides">
+        <img class="hero-slide is-active" src="assets/gallery/full/lab-forest-deck.webp" alt="" decoding="async" fetchpriority="high" />
+        <img class="hero-slide" src="assets/gallery/full/autumn-metasequoia-sky.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/trail.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/suncheonbay-reed-autumn-mountain.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/boardwalk.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/cape-coastline.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/autumn-foliage-road.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/garden.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/table-mountain-atlantic-view.webp" alt="" decoding="async" loading="lazy" />
+        <img class="hero-slide" src="assets/gallery/full/lab-forest-survey-1.webp" alt="" decoding="async" loading="lazy" />
       </div>
-      <!-- hero-art:end -->
-      <figcaption class="hero-caption">
-        <span class="hero-caption-label">Hero artwork</span>
-        <span class="hero-caption-text">등대에서 곰까지, 여우와 순록이 함께 걷는 숲과 물과 사람의 장면.</span>
+      <div class="hero-slider-shade" aria-hidden="true"></div>
+      <p class="hero-slider-pill">우리는 <span class="hero-slider-word" id="heroSliderWord">산림치유와 건강영향</span>을 연구합니다</p>
+      <figcaption class="hero-slider-caption">
+        <strong>FEI · HEL 인간환경연구실</strong>
+        <span id="heroSliderDesc">숲이 사람에게 닿는 방식을 측정합니다.</span>
       </figcaption>
+      <div class="hero-dots" role="tablist" aria-label="히어로 슬라이드 선택">
+          <button type="button" class="hero-dot is-active" data-slide="0" aria-label="1번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="1" aria-label="2번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="2" aria-label="3번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="3" aria-label="4번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="4" aria-label="5번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="5" aria-label="6번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="6" aria-label="7번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="7" aria-label="8번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="8" aria-label="9번 슬라이드"></button>
+          <button type="button" class="hero-dot" data-slide="9" aria-label="10번 슬라이드"></button>
+      </div>
+      <script>
+      (function(){
+        var slides=[    {word:"산림치유와 건강영향", desc:"숲이 사람에게 닿는 방식을 측정합니다."},
+    {word:"숲의 미기상과 열환경", desc:"계절·기온·습도·바람을 변수로 다룹니다."},
+    {word:"사람의 이동 경로", desc:"실제 숲 이용을 데이터로 재구성합니다."},
+    {word:"환경과 건강의 연결", desc:"가명정보 결합으로 건강 결과와 잇습니다."},
+    {word:"산림복지 서비스", desc:"근거를 설계의 영역으로 옮깁니다."},
+    {word:"자연의 공식", desc:"그 공식을 사람의 건강으로 번역합니다."},
+    {word:"계절이 주는 자극", desc:"같은 숲도 계절마다 다르게 닿습니다."},
+    {word:"치유환경의 설계", desc:"머무는 공간이 회복을 돕도록 설계합니다."},
+    {word:"환경지능과 정책", desc:"데이터 기반 의사결정을 돕습니다."},
+    {word:"현장의 근거", desc:"측정하고, 모델링하고, 검증합니다."}];
+        var imgs=document.querySelectorAll('#heroSlider .hero-slide');
+        var dots=document.querySelectorAll('#heroSlider .hero-dot');
+        var word=document.getElementById('heroSliderWord');
+        var desc=document.getElementById('heroSliderDesc');
+        var i=0,timer=null;
+        function show(n){
+          i=(n+slides.length)%slides.length;
+          imgs.forEach(function(el,k){el.classList.toggle('is-active',k===i);});
+          dots.forEach(function(el,k){el.classList.toggle('is-active',k===i);});
+          word.textContent=slides[i].word;
+          desc.textContent=slides[i].desc;
+        }
+        function play(){
+          if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+          timer=setInterval(function(){show(i+1);},2000);
+        }
+        dots.forEach(function(el){el.addEventListener('click',function(){clearInterval(timer);show(+el.dataset.slide);play();});});
+        play();
+      })();
+      </script>
     </figure>
   </section>
   <section class="stat-band" aria-label="연구실 개요">
