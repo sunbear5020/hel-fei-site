@@ -2835,3 +2835,122 @@ body { background: #fff; }
 .gallery { background: #111; color: #f5f4ef; }
 .gallery .display, .gallery h2, .gallery h3 { color: #fff; }
 .gallery p, .gallery li { color: rgba(245,244,239,.78); }
+
+/* ---------------- Contrast fix: light cards inside black bands (2026-12-29) ---------------- */
+/* The black-band rules above (.section--sand p/li/h3) also hit light cards
+   nested inside those bands. Restore the original dark text on light cards. */
+.section--sand .statement,
+.section--sand .member,
+.section--sand .bio-cta,
+.section--sand .tile,
+.section--sand .axis-card { color: var(--text); }
+.section--sand .statement h3,
+.section--sand .bio-cta h3,
+.section--sand .tile h3,
+.section--sand .axis-card h3 { color: var(--ink); }
+.section--sand .statement-title span { color: var(--muted); }
+.section--sand .statement p,
+.section--sand .member p,
+.section--sand .bio-cta p,
+.section--sand .tile p,
+.section--sand .axis-card p { color: var(--text-soft); }
+.section--sand .statement .statement-lead { color: var(--ink); }
+.section--sand .statement .statement-kicker,
+.section--sand .bio-cta .eyebrow,
+.section--sand .tile .tile-kicker,
+.section--sand .axis-card .axis-kicker { color: var(--clay-deep); }
+.section--sand .statement li,
+.section--sand .member li,
+.section--sand .axis-card li { color: var(--muted); }
+.section--sand .member .member-line { color: var(--text-soft); }
+.section--sand .member .member-line.is-empty { color: var(--muted); }
+.section--sand .member .member-en { color: var(--muted-light); }
+.section--sand .member .member-mail a { color: var(--muted); }
+.section--sand .member .member-mail a:hover { color: var(--clay-deep); }
+.section--sand .member .member-links a { color: var(--ink); }
+.section--sand .member .member-links a:hover { color: var(--clay-deep); }
+.section--sand .member .member-body .member-en-bio { color: var(--muted); }
+.section--sand .member .member-label { color: var(--muted-light) !important; }
+.section--sand .member .member-empty-note { color: var(--muted) !important; }
+.section--sand .tile .text-link { color: var(--ink); }
+.section--sand .tile .text-link:hover { color: var(--clay-deep); }
+/* PhD blue cards keep their dark-on-blue text */
+.section--sand .member--phd p,
+.section--sand .member--phd .member-line,
+.section--sand .member--phd .member-body p { color: #12324c; }
+.section--sand .member--phd .member-en { color: rgba(15, 23, 42, 0.66); }
+.section--sand .member--phd .member-mail a { color: rgba(15, 23, 42, 0.76); }
+.section--sand .member--phd li { color: rgba(15, 23, 42, 0.72); }
+.section--sand .member--phd .member-body .chips li { color: #0f172a; }
+.section--sand .member--phd .member-label { color: rgba(15, 23, 42, 0.62) !important; }
+.section--sand .member--phd .member-empty-note { color: #12324c !important; }
+/* Pending member cards sit directly on the black band */
+.section--sand .member.is-pending:not(.member--phd) { background: rgba(250, 249, 245, 0.04); border-color: rgba(250, 249, 245, 0.16); color: #f5f4ef; }
+.section--sand .member.is-pending:not(.member--phd):hover { background: rgba(250, 249, 245, 0.08); }
+.section--sand .member.is-pending:not(.member--phd) h4 { color: #fff; }
+.section--sand .member.is-pending:not(.member--phd) p,
+.section--sand .member.is-pending:not(.member--phd) .member-line { color: rgba(245, 244, 239, 0.78); }
+.section--sand .member.is-pending:not(.member--phd) .member-en { color: rgba(245, 244, 239, 0.55); }
+.section--sand .member.is-pending:not(.member--phd) .member-mail a { color: rgba(245, 244, 239, 0.65); }
+.section--sand .member.is-pending:not(.member--phd) li { color: rgba(245, 244, 239, 0.6); border-color: rgba(250, 249, 245, 0.25); }
+.section--sand .member.is-pending:not(.member--phd) .member-tag { color: rgba(245, 244, 239, 0.7); border-color: rgba(250, 249, 245, 0.25); }
+.section--sand .member.is-pending:not(.member--phd) .member-toggle,
+.section--sand .member.is-pending:not(.member--phd) .member-write { color: rgba(245, 244, 239, 0.8); }
+
+/* Dark text that sat directly on the black bands */
+.section--sand .eyebrow, .gallery .eyebrow { color: var(--clay); }
+.section--sand .subhead { color: #fff; border-bottom-color: rgba(250, 249, 245, 0.35); }
+.section--sand .pub-total { color: rgba(245, 244, 239, 0.55); }
+.section--sand .text-link { color: #f5f4ef; border-bottom-color: rgba(250, 249, 245, 0.35); }
+.section--sand .text-link:hover { color: var(--clay); border-bottom-color: var(--clay); }
+.section--sand .pi { border-bottom-color: rgba(250, 249, 245, 0.16); }
+.section--sand .pi-body h3 small { color: rgba(245, 244, 239, 0.55); }
+.section--sand .pi-role { color: var(--clay); }
+.section--sand .pi-facts { border-top-color: rgba(250, 249, 245, 0.14); }
+.section--sand .pi-facts li { border-bottom-color: rgba(250, 249, 245, 0.14); }
+.section--sand .pi-facts span { color: rgba(245, 244, 239, 0.55); }
+.section--sand .pi-links { color: rgba(245, 244, 239, 0.55); }
+.section--sand .pi-links a { border-bottom-color: rgba(250, 249, 245, 0.3); }
+.section--sand .member-noscript { color: rgba(245, 244, 239, 0.6); }
+.section--sand .news-list li { border-top-color: rgba(250, 249, 245, 0.25); }
+.section--sand .news-list li + li { border-left-color: rgba(250, 249, 245, 0.14); }
+.section--sand .news-date { color: var(--clay); }
+.section--sand .pub-list { border-top-color: rgba(250, 249, 245, 0.14); }
+.section--sand .pub-items li { border-bottom-color: rgba(250, 249, 245, 0.14); }
+.section--sand .pub-year,
+.section--sand .award-year,
+.section--sand .patent-date { color: rgba(245, 244, 239, 0.55); }
+.section--sand .pub-meta em { color: rgba(245, 244, 239, 0.9); }
+.section--sand .pub-cites,
+.section--sand .pub-updated,
+.section--sand .patent-no-label { color: rgba(245, 244, 239, 0.5); }
+.section--sand .pub-doi { color: rgba(245, 244, 239, 0.65); border-bottom-color: rgba(250, 249, 245, 0.3); }
+.section--sand .pub-doi:hover { color: var(--clay); border-bottom-color: var(--clay); }
+.section--sand .pub-cite { color: rgba(245, 244, 239, 0.65); border-color: rgba(250, 249, 245, 0.3); }
+.section--sand .pub-cite:hover { color: #fff; border-color: #fff; }
+.section--sand .pub-cite.is-copied { background: #f5f4ef; border-color: #f5f4ef; color: #111; }
+.section--sand .pub-note a { color: #f5f4ef; border-bottom-color: rgba(250, 249, 245, 0.3); }
+.section--sand .pub-empty { color: rgba(245, 244, 239, 0.65); border-color: rgba(250, 249, 245, 0.3); }
+.section--sand .pub-search-chips-label { color: rgba(245, 244, 239, 0.5); }
+.section--sand .award-list li,
+.section--sand .patent-list li { border-bottom-color: rgba(250, 249, 245, 0.14); }
+.section--sand .award-list li:first-child,
+.section--sand .patent-list li:first-child { border-top-color: rgba(250, 249, 245, 0.14); }
+.section--sand .award-title em { color: var(--clay); }
+/* Filter buttons on black bands */
+.section--sand .pub-filter-btn,
+.gallery .gallery-filter-btn { color: rgba(245, 244, 239, 0.8); border-color: rgba(250, 249, 245, 0.3); }
+.section--sand .pub-filter-btn span,
+.gallery .gallery-filter-btn span { color: rgba(245, 244, 239, 0.5); }
+.section--sand .pub-filter-btn:hover,
+.gallery .gallery-filter-btn:hover { color: #fff; border-color: #fff; }
+.section--sand .pub-filter-btn.is-active,
+.gallery .gallery-filter-btn.is-active { background: #f5f4ef; border-color: #f5f4ef; color: #111; }
+.section--sand .pub-filter-btn.is-active span,
+.gallery .gallery-filter-btn.is-active span { color: rgba(20, 20, 19, 0.55); }
+
+/* Pentagram-like warm off-white light bands (not pure white) */
+body { background: #f3f0e9; }
+.hero { background: #f3f0e9; }
+.section:not(.section--sand):not(.gallery) { background: #f3f0e9; }
+.banner-band, .partners { background: #f3f0e9; }
