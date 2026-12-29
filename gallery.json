@@ -820,6 +820,118 @@
       "alt": "와이너리 야외 테라스에서 와인잔을 들어 보이는 사람",
       "caption": "와이너리에서 와인 한 잔",
       "tag": "케이프타운"
+    },
+    {
+      "src": "assets/gallery/full/night-crossing.webp",
+      "thumb": "assets/gallery/thumb/night-crossing.webp",
+      "alt": "높은 창가에서 내려다본 가로등과 차량이 오가는 밤의 교차로",
+      "caption": "창 아래로 내려다본 밤의 사거리",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/limestone-cliff-beach.webp",
+      "thumb": "assets/gallery/thumb/limestone-cliff-beach.webp",
+      "alt": "풍화된 석회암 절벽 아래 하얀 모래 해변과 잔잔한 바다가 이어진 해안",
+      "caption": "석회암 절벽과 하얀 모래 해변",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/koi-pond.webp",
+      "thumb": "assets/gallery/thumb/koi-pond.webp",
+      "alt": "연못 물속을 무리지어 헤엄치는 잉어들",
+      "caption": "잉어가 노니는 연못",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/wat-arun-night.webp",
+      "thumb": "assets/gallery/thumb/wat-arun-night.webp",
+      "alt": "강 건너 밤하늘 아래 금빛으로 빛나는 왓 아룬과 물 위에 비친 불빛",
+      "caption": "밤의 왓 아룬",
+      "tag": "방콕"
+    },
+    {
+      "src": "assets/gallery/full/snow-range-orchard.webp",
+      "thumb": "assets/gallery/thumb/snow-range-orchard.webp",
+      "alt": "구름 낀 하늘 아래 눈 덮인 산줄기와 잎을 떨군 과수원, 그 앞에 선 철탑",
+      "caption": "눈 덮인 산줄기와 과수원",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/cypress-road.webp",
+      "thumb": "assets/gallery/thumb/cypress-road.webp",
+      "alt": "굽은 가지가 아치처럼 덮은 초록 언덕의 아스팔트 길",
+      "caption": "큰 나무가 아치를 이룬 길",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/ridge-weather-mast.webp",
+      "thumb": "assets/gallery/thumb/ridge-weather-mast.webp",
+      "alt": "파란 하늘 아래 풍향계와 센서, 태양광 패널을 단 기상관측 철탑",
+      "caption": "산 능선의 기상관측 철탑",
+      "tag": "연구실 · 현장"
+    },
+    {
+      "src": "assets/gallery/full/forest-monitoring-cameras.webp",
+      "thumb": "assets/gallery/thumb/forest-monitoring-cameras.webp",
+      "alt": "숲바닥에 삼각대를 세워 여러 대의 상자형 카메라를 설치한 모습",
+      "caption": "숲속의 관측 카메라",
+      "tag": "연구실 · 현장"
+    },
+    {
+      "src": "assets/gallery/full/coastal-cliff-path.webp",
+      "thumb": "assets/gallery/thumb/coastal-cliff-path.webp",
+      "alt": "소나무가 얹힌 절벽 옆으로 해안 산책로가 이어지는 풍경",
+      "caption": "바닷가 절벽과 산책로",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/glasshouse-pond.webp",
+      "thumb": "assets/gallery/thumb/glasshouse-pond.webp",
+      "alt": "연못과 풀숲 너머로 둥근 돔 지붕의 유리 온실이 보인다",
+      "caption": "연못 너머의 유리 온실",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/meadow-hills-bench.webp",
+      "thumb": "assets/gallery/thumb/meadow-hills-bench.webp",
+      "alt": "구름 아래 완만한 초록 언덕과 벤치에 나란히 앉은 두 사람",
+      "caption": "초원 언덕의 벤치",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/mounted-guards.webp",
+      "thumb": "assets/gallery/thumb/mounted-guards.webp",
+      "alt": "가로수 그늘 아래 검은 말과 함께 있는 제복 차림의 기병 두 사람",
+      "caption": "가로수 아래 말 탄 기병",
+      "tag": "영국"
+    },
+    {
+      "src": "assets/gallery/full/hill-viewpoint-skyline.webp",
+      "thumb": "assets/gallery/thumb/hill-viewpoint-skyline.webp",
+      "alt": "동상 아래 전망대에 모여 도심 스카이라인을 바라보는 붉은 외투의 학생들",
+      "caption": "언덕 전망대에서 바라본 도심",
+      "tag": "영국"
+    },
+    {
+      "src": "assets/gallery/full/queen-memorial-window.webp",
+      "thumb": "assets/gallery/thumb/queen-memorial-window.webp",
+      "alt": "보석과 등잔이 가득한 상점 진열창에 걸린 엘리자베스 2세 여왕 추모 포스터",
+      "caption": "여왕 추모 포스터가 걸린 진열창",
+      "tag": "영국"
+    },
+    {
+      "src": "assets/gallery/full/british-museum-court.webp",
+      "thumb": "assets/gallery/thumb/british-museum-court.webp",
+      "alt": "유리 지붕 아래 놓인 석상 사자와 둥근 독서실 건물",
+      "caption": "대영박물관 그레이트 코트",
+      "tag": "영국"
+    },
+    {
+      "src": "assets/gallery/full/rosetta-stone.webp",
+      "thumb": "assets/gallery/thumb/rosetta-stone.webp",
+      "alt": "유리 진열장 안에 놓인, 세 가지 문자로 새겨진 로제타 스톤",
+      "caption": "로제타 스톤",
+      "tag": "영국"
     }
   ]
 }

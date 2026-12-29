@@ -2857,6 +2857,166 @@ window.FEI_I18N_DATA = {
       "ja": "ワイナリーの屋外テラスでワイングラスを掲げて見せる人",
       "zh": "在酒庄户外露台上举起酒杯的人"
     },
+    "창 아래로 내려다본 밤의 사거리": {
+      "en": "Night crossing seen from above",
+      "ja": "窓から見下ろす夜の交差点",
+      "zh": "从窗口俯瞰的夜晚路口"
+    },
+    "석회암 절벽과 하얀 모래 해변": {
+      "en": "Limestone cliffs and white-sand beach",
+      "ja": "石灰岩の崖と白い砂浜",
+      "zh": "石灰岩峭壁与白沙滩"
+    },
+    "잉어가 노니는 연못": {
+      "en": "A pond of koi",
+      "ja": "鯉の泳ぐ池",
+      "zh": "锦鲤游弋的池塘"
+    },
+    "밤의 왓 아룬": {
+      "en": "Wat Arun at night",
+      "ja": "夜のワット・アルン",
+      "zh": "夜晚的郑王庙"
+    },
+    "눈 덮인 산줄기와 과수원": {
+      "en": "Snow-capped range and orchard",
+      "ja": "雪をかぶった山並みと果樹園",
+      "zh": "积雪山脉与果园"
+    },
+    "큰 나무가 아치를 이룬 길": {
+      "en": "A road arched over by a great tree",
+      "ja": "大木がアーチを描く道",
+      "zh": "大树拱成拱门的道路"
+    },
+    "산 능선의 기상관측 철탑": {
+      "en": "Weather mast on a mountain ridge",
+      "ja": "山の尾根に立つ気象観測塔",
+      "zh": "山脊上的气象观测铁塔"
+    },
+    "숲속의 관측 카메라": {
+      "en": "Monitoring cameras in the forest",
+      "ja": "森の中の観測カメラ",
+      "zh": "森林里的观测相机"
+    },
+    "바닷가 절벽과 산책로": {
+      "en": "Coastal cliff and walking path",
+      "ja": "海辺の崖と遊歩道",
+      "zh": "海边峭壁与步道"
+    },
+    "연못 너머의 유리 온실": {
+      "en": "A glasshouse beyond the pond",
+      "ja": "池の向こうのガラス温室",
+      "zh": "池塘对面的玻璃温室"
+    },
+    "초원 언덕의 벤치": {
+      "en": "A bench on the meadow hillside",
+      "ja": "草原の丘のベンチ",
+      "zh": "草甸山坡上的长椅"
+    },
+    "가로수 아래 말 탄 기병": {
+      "en": "Mounted guards beneath the trees",
+      "ja": "並木の下の騎兵",
+      "zh": "林荫下的骑兵"
+    },
+    "언덕 전망대에서 바라본 도심": {
+      "en": "City skyline seen from the hilltop viewpoint",
+      "ja": "丘の展望台から望む街並み",
+      "zh": "从山坡观景台望去的城市天际线"
+    },
+    "여왕 추모 포스터가 걸린 진열창": {
+      "en": "A shop window with a queen memorial poster",
+      "ja": "女王追悼ポスターの貼られたショーウィンドー",
+      "zh": "挂着女王悼念海报的橱窗"
+    },
+    "대영박물관 그레이트 코트": {
+      "en": "The British Museum Great Court",
+      "ja": "大英博物館グレート・コート",
+      "zh": "大英博物馆大中庭"
+    },
+    "로제타 스톤": {
+      "en": "The Rosetta Stone",
+      "ja": "ロゼッタ・ストーン",
+      "zh": "罗塞塔石碑"
+    },
+    "높은 창가에서 내려다본 가로등과 차량이 오가는 밤의 교차로": {
+      "en": "A night intersection with streetlights and passing cars seen from a high window",
+      "ja": "高い窓から見下ろした街灯と車が行き交う夜の交差点",
+      "zh": "从高处窗口俯瞰的路灯与车辆穿行的夜晚十字路口"
+    },
+    "풍화된 석회암 절벽 아래 하얀 모래 해변과 잔잔한 바다가 이어진 해안": {
+      "en": "A coast where a white-sand beach and calm sea run beneath weathered limestone cliffs",
+      "ja": "風化した石灰岩の崖の下に白い砂浜と穏やかな海が続く海岸",
+      "zh": "风化石灰岩峭壁下延伸的白沙滩与平静海面"
+    },
+    "연못 물속을 무리지어 헤엄치는 잉어들": {
+      "en": "Koi swimming in groups in a pond",
+      "ja": "池の中で群れになって泳ぐ鯉",
+      "zh": "在池水中成群游动的锦鲤"
+    },
+    "강 건너 밤하늘 아래 금빛으로 빛나는 왓 아룬과 물 위에 비친 불빛": {
+      "en": "Wat Arun glowing gold beneath the night sky across the river, its lights reflected on the water",
+      "ja": "川の向こうの夜空に金色に輝くワット・アルンと水面に映る光",
+      "zh": "河对岸夜空下金光闪耀的郑王庙与水面上的灯光倒影"
+    },
+    "구름 낀 하늘 아래 눈 덮인 산줄기와 잎을 떨군 과수원, 그 앞에 선 철탑": {
+      "en": "Snow-covered mountains and a bare orchard beneath a cloudy sky, with a steel tower in front",
+      "ja": "雲の下に連なる雪化粧の山並みと葉を落とした果樹園、手前に立つ鉄塔",
+      "zh": "云天下连绵的雪山与落叶的果园，前方立着一座铁塔"
+    },
+    "굽은 가지가 아치처럼 덮은 초록 언덕의 아스팔트 길": {
+      "en": "An asphalt road on green hills covered by the arching branches of a large tree",
+      "ja": "曲がった枝がアーチのように覆う緑の丘の舗装路",
+      "zh": "弯曲的枝干如拱门般遮蔽的绿色山丘柏油路"
+    },
+    "파란 하늘 아래 풍향계와 센서, 태양광 패널을 단 기상관측 철탑": {
+      "en": "A weather mast with a wind vane, sensors and solar panel beneath a blue sky",
+      "ja": "青空の下、風向計とセンサー、太陽光パネルを備えた気象観測塔",
+      "zh": "蓝天下装有风向标、传感器与太阳能板的气象观测铁塔"
+    },
+    "숲바닥에 삼각대를 세워 여러 대의 상자형 카메라를 설치한 모습": {
+      "en": "Several box-style cameras mounted on tripods across the forest floor",
+      "ja": "林床に三脚を立てて複数の箱型カメラを設置した様子",
+      "zh": "在林间地面架起三脚架、布置多台箱式相机的样子"
+    },
+    "소나무가 얹힌 절벽 옆으로 해안 산책로가 이어지는 풍경": {
+      "en": "A coastal walking path running past a cliff topped with pine trees",
+      "ja": "松の生えた崖の横を海沿いの遊歩道が続く風景",
+      "zh": "长着松树的峭壁旁延伸着海边步道的风景"
+    },
+    "연못과 풀숲 너머로 둥근 돔 지붕의 유리 온실이 보인다": {
+      "en": "A domed glasshouse seen across a pond and tall grass",
+      "ja": "池と草むらの向こうに丸いドーム屋根のガラス温室が見える",
+      "zh": "越过池塘与草丛可见圆顶的玻璃温室"
+    },
+    "구름 아래 완만한 초록 언덕과 벤치에 나란히 앉은 두 사람": {
+      "en": "Gentle green hills beneath the clouds and two people sitting side by side on a bench",
+      "ja": "雲の下に広がるなだらかな緑の丘とベンチに並んで座る二人",
+      "zh": "云下平缓的绿色山丘与并排坐在长椅上的两个人"
+    },
+    "가로수 그늘 아래 검은 말과 함께 있는 제복 차림의 기병 두 사람": {
+      "en": "Two uniformed guards with black horses in the shade of the street trees",
+      "ja": "並木の陰で黒い馬とともにいる制服姿の騎兵二人",
+      "zh": "林荫下与黑马相伴的两名制服骑兵"
+    },
+    "동상 아래 전망대에 모여 도심 스카이라인을 바라보는 붉은 외투의 학생들": {
+      "en": "Schoolchildren in red coats gathered at the viewpoint below a statue, looking toward the city skyline",
+      "ja": "銅像の下の展望台に集まり、街のスカイラインを眺める赤い上着の生徒たち",
+      "zh": "聚集在雕像下的观景台、眺望城市天际线的红衣学生"
+    },
+    "보석과 등잔이 가득한 상점 진열창에 걸린 엘리자베스 2세 여왕 추모 포스터": {
+      "en": "A poster commemorating Queen Elizabeth II hung in a shop window filled with jewellery and lamps",
+      "ja": "宝石やランプが並ぶ店のショーウィンドーに貼られたエリザベス2世女王の追悼ポスター",
+      "zh": "满是珠宝与灯具的商店橱窗里挂着的伊丽莎白二世女王悼念海报"
+    },
+    "유리 지붕 아래 놓인 석상 사자와 둥근 독서실 건물": {
+      "en": "A stone lion statue and the round reading room building beneath a glass roof",
+      "ja": "ガラス屋根の下に置かれた石の獅子像と円形の閲覧室の建物",
+      "zh": "玻璃屋顶下的石狮雕像与圆形阅览室建筑"
+    },
+    "유리 진열장 안에 놓인, 세 가지 문자로 새겨진 로제타 스톤": {
+      "en": "The Rosetta Stone, inscribed in three scripts, on display inside a glass case",
+      "ja": "三種類の文字が刻まれたロゼッタ・ストーンがガラスケースに収まっている",
+      "zh": "玻璃展柜中刻有三种文字的罗塞塔石碑"
+    },
     "김건우 교수": {
       "en": "Professor Geonwoo Kim",
       "ja": "金建佑教授",
@@ -3311,6 +3471,191 @@ window.FEI_I18N_DATA = {
       "en": "Live · v0.9.2",
       "ja": "公開中 · v0.9.2",
       "zh": "已上线 · v0.9.2"
+    },
+    "영국": {
+      "en": "United Kingdom",
+      "ja": "イギリス",
+      "zh": "英国"
+    },
+    "풍경": {
+      "en": "Scenery",
+      "ja": "風景",
+      "zh": "风景"
+    },
+    "우리는": {
+      "en": "We study ",
+      "ja": "私たちは",
+      "zh": "我们研究"
+    },
+    "을 연구합니다": {
+      "en": ".",
+      "ja": "を研究します",
+      "zh": "。"
+    },
+    "FEI · HEL 인간환경연구실": {
+      "en": "FEI · HEL Human & Environmental Lab",
+      "ja": "FEI · HEL 人間環境研究室",
+      "zh": "FEI · HEL 人类环境研究室"
+    },
+    "히어로 슬라이드 선택": {
+      "en": "Choose hero slide",
+      "ja": "ヒーロースライドを選択",
+      "zh": "选择主视觉幻灯片"
+    },
+    "배경음악: Kevin MacLeod (incompetech.com),": {
+      "en": "Music: Kevin MacLeod (incompetech.com),",
+      "ja": "BGM: Kevin MacLeod (incompetech.com),",
+      "zh": "背景音乐：Kevin MacLeod (incompetech.com),"
+    },
+    "산림치유와 건강영향": {
+      "en": "forest healing and health impacts",
+      "ja": "森林癒しと健康影響",
+      "zh": "森林疗愈与健康影响"
+    },
+    "숲이 사람에게 닿는 방식을 측정합니다.": {
+      "en": "We measure how the forest reaches people.",
+      "ja": "森が人に届く方法を測ります。",
+      "zh": "我们测量森林触及人的方式。"
+    },
+    "숲의 미기상과 열환경": {
+      "en": "the microclimate and thermal environment of forests",
+      "ja": "森の微気象と熱環境",
+      "zh": "森林的微气象与热环境"
+    },
+    "계절·기온·습도·바람을 변수로 다룹니다.": {
+      "en": "We treat season, temperature, humidity and wind as variables.",
+      "ja": "季節・気温・湿度・風を変数として扱います。",
+      "zh": "我们把季节、气温、湿度与风作为变量。"
+    },
+    "사람의 이동 경로": {
+      "en": "people's movement paths",
+      "ja": "人の移動経路",
+      "zh": "人的移动路径"
+    },
+    "실제 숲 이용을 데이터로 재구성합니다.": {
+      "en": "We reconstruct real forest use from data.",
+      "ja": "実際の森の利用をデータで再構成します。",
+      "zh": "我们用数据重构真实的森林利用。"
+    },
+    "환경과 건강의 연결": {
+      "en": "the link between environment and health",
+      "ja": "環境と健康のつながり",
+      "zh": "环境与健康的联系"
+    },
+    "가명정보 결합으로 건강 결과와 잇습니다.": {
+      "en": "We link them to health outcomes through pseudonymized data linkage.",
+      "ja": "仮名情報の結合で健康結果と結びます。",
+      "zh": "通过去标识化信息结合，将其与健康结果相连。"
+    },
+    "산림복지 서비스": {
+      "en": "forest welfare services",
+      "ja": "森林福祉サービス",
+      "zh": "森林福祉服务"
+    },
+    "근거를 설계의 영역으로 옮깁니다.": {
+      "en": "We move evidence into the realm of design.",
+      "ja": "根拠を設計の領域へ移します。",
+      "zh": "把证据带入设计领域。"
+    },
+    "자연의 공식": {
+      "en": "the formula of nature",
+      "ja": "自然の公式",
+      "zh": "自然的公式"
+    },
+    "그 공식을 사람의 건강으로 번역합니다.": {
+      "en": "We translate that formula into human health.",
+      "ja": "その公式を人の健康へ翻訳します。",
+      "zh": "把这套公式翻译为人的健康。"
+    },
+    "계절이 주는 자극": {
+      "en": "the stimuli each season brings",
+      "ja": "季節がもたらす刺激",
+      "zh": "季节带来的刺激"
+    },
+    "같은 숲도 계절마다 다르게 닿습니다.": {
+      "en": "The same forest reaches us differently with each season.",
+      "ja": "同じ森も季節ごとに違う形で届きます。",
+      "zh": "同一片森林在每个季节的触达都不相同。"
+    },
+    "치유환경의 설계": {
+      "en": "the design of healing environments",
+      "ja": "癒し環境の設計",
+      "zh": "疗愈环境的设计"
+    },
+    "머무는 공간이 회복을 돕도록 설계합니다.": {
+      "en": "We design spaces where staying helps recovery.",
+      "ja": "滞在する空間が回復を助けるよう設計します。",
+      "zh": "设计让停留的空间有助于恢复。"
+    },
+    "환경지능과 정책": {
+      "en": "environmental intelligence and policy",
+      "ja": "環境知能と政策",
+      "zh": "环境智能与政策"
+    },
+    "데이터 기반 의사결정을 돕습니다.": {
+      "en": "We support data-driven decision-making.",
+      "ja": "データに基づく意思決定を支援します。",
+      "zh": "助力基于数据的决策。"
+    },
+    "현장의 근거": {
+      "en": "evidence from the field",
+      "ja": "現場の根拠",
+      "zh": "来自现场的证据"
+    },
+    "측정하고, 모델링하고, 검증합니다.": {
+      "en": "We measure, model and verify.",
+      "ja": "測定し、モデリングし、検証します。",
+      "zh": "测量、建模并验证。"
+    },
+    "1번 슬라이드": {
+      "en": "Slide 1",
+      "ja": "スライド1",
+      "zh": "幻灯片1"
+    },
+    "2번 슬라이드": {
+      "en": "Slide 2",
+      "ja": "スライド2",
+      "zh": "幻灯片2"
+    },
+    "3번 슬라이드": {
+      "en": "Slide 3",
+      "ja": "スライド3",
+      "zh": "幻灯片3"
+    },
+    "4번 슬라이드": {
+      "en": "Slide 4",
+      "ja": "スライド4",
+      "zh": "幻灯片4"
+    },
+    "5번 슬라이드": {
+      "en": "Slide 5",
+      "ja": "スライド5",
+      "zh": "幻灯片5"
+    },
+    "6번 슬라이드": {
+      "en": "Slide 6",
+      "ja": "スライド6",
+      "zh": "幻灯片6"
+    },
+    "7번 슬라이드": {
+      "en": "Slide 7",
+      "ja": "スライド7",
+      "zh": "幻灯片7"
+    },
+    "8번 슬라이드": {
+      "en": "Slide 8",
+      "ja": "スライド8",
+      "zh": "幻灯片8"
+    },
+    "9번 슬라이드": {
+      "en": "Slide 9",
+      "ja": "スライド9",
+      "zh": "幻灯片9"
+    },
+    "10번 슬라이드": {
+      "en": "Slide 10",
+      "ja": "スライド10",
+      "zh": "幻灯片10"
     }
   },
   "html": {
