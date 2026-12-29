@@ -33,7 +33,6 @@
 
   // Real jazz recordings — Kevin MacLeod (incompetech.com), CC BY 3.0,
   // streamed from Wikimedia Commons (upload.wikimedia.org);
-  // Big Swing Band by Jason Shaw (audionautix.com), CC BY 4.0.
   var TRACKS = [
     { num: "01", title: "Apero Hour", src: "https://upload.wikimedia.org/wikipedia/commons/9/94/Apero_Hour_%28ISRC_USUAN1700070%29.mp3" },
     { num: "02", title: "George Street Shuffle", src: "https://upload.wikimedia.org/wikipedia/commons/d/df/George_Street_Shuffle_%28ISRC_USUAN1300035%29.mp3" },
@@ -46,7 +45,7 @@
     // Fast big-band swing (144 bpm, saxes/clarinet/trombone/trumpet).
     { num: "07", title: "Hot Swing", src: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Hot_Swing_%28ISRC_USUAN1100202%29.mp3" },
     // Fast big-band swing — Jason Shaw (audionautix.com), CC BY 4.0.
-    { num: "08", title: "Big Swing Band", src: "https://audionautix.com/Music/BigSwingBand.mp3" }
+    { num: "08", title: "Porch Swing Days", src: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Porch_Swing_Days_-_faster_%28ISRC_USUAN1100716%29.mp3" }
   ];
   // Random opening track; `ended` and the dock track button rotate through all eight.
   var trackIndex = Math.floor(Math.random() * TRACKS.length);
