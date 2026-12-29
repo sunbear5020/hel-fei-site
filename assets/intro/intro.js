@@ -3,8 +3,9 @@
    - Overlay only: never touches the page content or SEO markup.
    - Sound is on by default: the opening play() runs at once, and if
      the browser blocks it, the first gesture starts the music.
-   - Seven real recordings by Kevin MacLeod (CC BY 3.0,
-     incompetech.com, hosted on Wikimedia Commons): a random one
+   - Eight real recordings (Kevin MacLeod, CC BY 3.0, incompetech.com,
+     hosted on Wikimedia Commons; Jason Shaw, CC BY 4.0,
+     audionautix.com): a random one
      opens the visit, `ended` rotates to the next, and the dock's
      track button switches at any time.
    - sessionStorage "fei-intro-seen" keeps a visit from being
@@ -30,8 +31,9 @@
   var trackNameEl = doc.getElementById("trackName");
   var audio = doc.getElementById("introAudio");
 
-  // Real jazz recordings — Kevin MacLeod (incompetech.com), CC BY 3.0.
-  // Streamed from Wikimedia Commons (upload.wikimedia.org).
+  // Real jazz recordings — Kevin MacLeod (incompetech.com), CC BY 3.0,
+  // streamed from Wikimedia Commons (upload.wikimedia.org);
+  // Big Swing Band by Jason Shaw (audionautix.com), CC BY 4.0.
   var TRACKS = [
     { num: "01", title: "Apero Hour", src: "https://upload.wikimedia.org/wikipedia/commons/9/94/Apero_Hour_%28ISRC_USUAN1700070%29.mp3" },
     { num: "02", title: "George Street Shuffle", src: "https://upload.wikimedia.org/wikipedia/commons/d/df/George_Street_Shuffle_%28ISRC_USUAN1300035%29.mp3" },
@@ -40,9 +42,13 @@
     // Jazz hip-hop beats (boom-bap groove, 80 bpm).
     { num: "05", title: "Too Cool", src: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Too_Cool_%28ISRC_USUAN1600068%29.mp3" },
     // Fast big-band bebop (210 bpm, trumpet/trombone/piano/drums).
-    { num: "06", title: "Rollin at 5", src: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rollin_at_5_%28ISRC_USUAN1400029%29.mp3" }
+    { num: "06", title: "Rollin at 5", src: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rollin_at_5_%28ISRC_USUAN1400029%29.mp3" },
+    // Fast big-band swing (144 bpm, saxes/clarinet/trombone/trumpet).
+    { num: "07", title: "Hot Swing", src: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Hot_Swing_%28ISRC_USUAN1100202%29.mp3" },
+    // Fast big-band swing — Jason Shaw (audionautix.com), CC BY 4.0.
+    { num: "08", title: "Big Swing Band", src: "https://audionautix.com/Music/BigSwingBand.mp3" }
   ];
-  // Random opening track; `ended` and the dock track button rotate through all six.
+  // Random opening track; `ended` and the dock track button rotate through all eight.
   var trackIndex = Math.floor(Math.random() * TRACKS.length);
 
   var PHOTOS = [
