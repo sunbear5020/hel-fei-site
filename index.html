@@ -2067,6 +2067,7 @@
   <div class="shell footer-bottom">
     <p>© <span id="year">2026</span> FEI · HEL, Gyeongsang National University. All rights reserved.</p>
     <p>경남 진주시 진주대로 501 · 452동 237호</p>
+    <p>배경음악: Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></p>
   </div>
 </footer>
 
@@ -2190,7 +2191,8 @@
 <script src="data/members-i18n.js?v=20261224a"></script>
 <script src="app.js?v=20261229a"></script>
 
-<!-- Smooth-jazz intro sound (WebAudio synth) + floating dock -->
+<!-- Jazz intro sound + floating dock (sound on/off, track switch, replay intro) -->
+<audio id="introAudio" preload="none"></audio>
 <div class="site-fx" id="siteFx" aria-label="인트로·배경음악">
   <button class="fx-btn fx-btn--intro" id="introReplay" type="button" aria-label="인트로 다시 보기">INTRO</button>
   <button class="fx-btn fx-sound" id="soundToggle" type="button" aria-pressed="false" aria-label="배경음악 켜기 또는 끄기">
@@ -2200,10 +2202,10 @@
   <button class="fx-btn fx-track" id="trackSwitch" type="button" aria-label="트랙 전환">
     <span class="fx-note" aria-hidden="true">♪</span>
     <span class="fx-track-num" id="trackNum">01</span>
-    <span class="fx-track-name" id="trackName">Morning Light Groove</span>
+    <span class="fx-track-name" id="trackName">Apero Hour</span>
   </button>
 </div>
 
-<script src="assets/intro/intro.js?v=20261229jazz"></script>
+<script src="assets/intro/intro.js?v=20261229jazz2"></script>
 </body>
 </html>
