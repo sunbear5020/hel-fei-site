@@ -2819,7 +2819,7 @@ body { background: #fff; }
 @media (max-width: 640px) { .hero-slider { aspect-ratio: 4/3; } .hero-slider-pill { white-space: normal; text-align: center; } }
 
 /* white / black section contrast */
-.section { background: #fff; }
+.section:not(.section--sand):not(.gallery):not(.project) { background: #fff; }
 .section--sand { background: #111; color: #f5f4ef; border-block: 0; }
 .section--sand .display, .section--sand h2, .section--sand h3 { color: #fff; }
 .section--sand .section-desc, .section--sand p, .section--sand li { color: rgba(245,244,239,.78); }
@@ -2952,5 +2952,12 @@ body { background: #fff; }
 /* Pentagram-like warm off-white light bands (not pure white) */
 body { background: #f3f0e9; }
 .hero { background: #f3f0e9; }
-.section:not(.section--sand):not(.gallery) { background: #f3f0e9; }
+.section:not(.section--sand):not(.gallery):not(.project) { background: #f3f0e9; }
+/* Featured project (숲결) is a black band — keep it black */
+.section.project { background: var(--ink); color: var(--cream); }
 .banner-band, .partners { background: #f3f0e9; }
+
+/* Gallery note sits on the black gallery band */
+.gallery .gallery-note { color: rgba(245, 244, 239, 0.62); }
+/* 숲결 small print on black: raise from 0.42 alpha for legibility */
+.project-note, .project-visual figcaption { color: rgba(250, 249, 245, 0.58); }
