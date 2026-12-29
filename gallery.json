@@ -911,6 +911,139 @@
       "alt": "유리 진열장 안에 놓인, 세 가지 문자로 새겨진 로제타 스톤",
       "caption": "로제타 스톤",
       "tag": "영국"
+    },
+    {
+      "src": "assets/gallery/full/tree-sensor-installation.webp",
+      "thumb": "assets/gallery/thumb/tree-sensor-installation.webp",
+      "alt": "숲속에서 사다리에 올라 큰 나무줄기에 센서를 고정하고, 다른 사람이 사다리를 잡아 주는 모습",
+      "caption": "나무줄기에 기록계를 다는 현장",
+      "tag": "연구실 · 현장"
+    },
+    {
+      "src": "assets/gallery/full/bark-data-logger.webp",
+      "thumb": "assets/gallery/thumb/bark-data-logger.webp",
+      "alt": "붉은 껍질의 나무줄기에 금속 브래킷으로 매단 흰색 소형 기록계",
+      "caption": "수피에 고정한 소형 기록계",
+      "tag": "연구실 · 현장"
+    },
+    {
+      "src": "assets/gallery/full/canopy-red-fruit.webp",
+      "thumb": "assets/gallery/thumb/canopy-red-fruit.webp",
+      "alt": "푸른 하늘을 배경으로 우거진 나뭇잎 사이에 달린 붉은 열매와 노란 꽃",
+      "caption": "나뭇잎 사이 붉은 열매",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/forest-soil-sample-check.webp",
+      "thumb": "assets/gallery/thumb/forest-soil-sample-check.webp",
+      "alt": "숲바닥에 쪼그려 앉아 비닐봉지 속 시료를 함께 들여다보는 연구원들",
+      "caption": "숲바닥에서 시료를 살피는 연구원들",
+      "tag": "연구실 · 현장"
+    },
+    {
+      "src": "assets/gallery/full/path-to-shore-boat.webp",
+      "thumb": "assets/gallery/thumb/path-to-shore-boat.webp",
+      "alt": "무성한 해안 식물 사이 모래 오솔길 너머로 바다와 흰 돛단배가 보인다",
+      "caption": "바다로 이어지는 모래 오솔길",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/green-ridge-lake.webp",
+      "thumb": "assets/gallery/thumb/green-ridge-lake.webp",
+      "alt": "잔잔한 물 건너로 병풍처럼 펼쳐진 초록 산줄기와 그 아래 야자수 숲",
+      "caption": "물 건너 우뚝 선 초록 산줄기",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/surf-beach-walk.webp",
+      "thumb": "assets/gallery/thumb/surf-beach-walk.webp",
+      "alt": "하얀 파도가 밀려오는 해변에서 노란 보디보드를 들고 물가로 걸어가는 사람",
+      "caption": "파도 치는 해변의 보디보더",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/sea-sunset-sailboats.webp",
+      "thumb": "assets/gallery/thumb/sea-sunset-sailboats.webp",
+      "alt": "수평선 너머로 지는 해와 잔물결 위로 떠 있는 돛단배들",
+      "caption": "수평선으로 지는 해와 돛단배",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/turquoise-bay-coast.webp",
+      "thumb": "assets/gallery/thumb/turquoise-bay-coast.webp",
+      "alt": "가파른 초록 산허리에서 내려다본 청록빛 만과 검은 바위 해안, 모래사장",
+      "caption": "산허리에서 내려다본 청록빛 만",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/castle-pine.webp",
+      "thumb": "assets/gallery/thumb/castle-pine.webp",
+      "alt": "성곽 앞뜰에 잘 다듬어져 서 있는 큰 소나무와 그 뒤로 줄 서 있는 사람들",
+      "caption": "성 앞뜰의 큰 소나무",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/dogo-onsen-poster.webp",
+      "thumb": "assets/gallery/thumb/dogo-onsen-poster.webp",
+      "alt": "유리 진열창 안에 붙어 있는 '道後 REBORN' 도고온천 본관 라이트업 포스터",
+      "caption": "도고온천 본관 라이트업 포스터",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/woven-flower-bed.webp",
+      "thumb": "assets/gallery/thumb/woven-flower-bed.webp",
+      "alt": "하얗게 마른 나뭇가지로 둥근 테두리를 엮은 꽃단지에 분홍과 보라 꽃이 피어 있다",
+      "caption": "나뭇가지로 테두리를 엮은 꽃단지",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/dried-pods-closeup.webp",
+      "thumb": "assets/gallery/thumb/dried-pods-closeup.webp",
+      "alt": "대나무 같은 줄기 끝에 마른 꼬투리와 씨방이 매달린 근접 사진",
+      "caption": "줄기에 매달린 마른 꼬투리",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/pond-boardwalk.webp",
+      "thumb": "assets/gallery/thumb/pond-boardwalk.webp",
+      "alt": "붓꽃이 자란 연못 위로 지그재그로 놓인 나무 데크 산책로",
+      "caption": "연못을 가로지르는 나무 산책로",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/garden-arched-bridge.webp",
+      "thumb": "assets/gallery/thumb/garden-arched-bridge.webp",
+      "alt": "소나무와 철쭉 사이로 아치형 다리가 놓인 일본식 정원과 그 뒤 건물",
+      "caption": "정원의 아치교",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/viewpoint-sketching.webp",
+      "thumb": "assets/gallery/thumb/viewpoint-sketching.webp",
+      "alt": "초록 난간이 있는 산 전망대에 앉아 스케치북에 그림을 그리는 사람",
+      "caption": "전망대에서의 스케치",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/aerial-snow-lake.webp",
+      "thumb": "assets/gallery/thumb/aerial-snow-lake.webp",
+      "alt": "구름 위로 솟은 눈 덮인 산봉우리와 그 너머로 펼쳐진 푸른 호수와 들판",
+      "caption": "비행기에서 본 설산과 호수",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/suspension-bridge-river.webp",
+      "thumb": "assets/gallery/thumb/suspension-bridge-river.webp",
+      "alt": "위에서 내려다본 청록빛 강과 강을 가로지르는 다리, 강가의 계단",
+      "caption": "푸른 강을 건너는 현수교",
+      "tag": "풍경"
+    },
+    {
+      "src": "assets/gallery/full/geothermal-valley.webp",
+      "thumb": "assets/gallery/thumb/geothermal-valley.webp",
+      "alt": "고사리와 수풀 사이로 증기가 피어오르는 계곡과 멀리 보이는 다리",
+      "caption": "김이 오르는 지열 계곡",
+      "tag": "풍경"
     }
   ]
 }

@@ -3017,6 +3017,196 @@ window.FEI_I18N_DATA = {
       "ja": "三種類の文字が刻まれたロゼッタ・ストーンがガラスケースに収まっている",
       "zh": "玻璃展柜中刻有三种文字的罗塞塔石碑"
     },
+    "나무줄기에 기록계를 다는 현장": {
+      "en": "Fitting a logger to a tree trunk",
+      "ja": "幹に記録計を取り付ける現場",
+      "zh": "在树干上安装记录仪的现场"
+    },
+    "수피에 고정한 소형 기록계": {
+      "en": "A small logger fixed to the bark",
+      "ja": "樹皮に固定した小型記録計",
+      "zh": "固定在树皮上的小型记录仪"
+    },
+    "나뭇잎 사이 붉은 열매": {
+      "en": "Red fruit among the leaves",
+      "ja": "木の葉の間の赤い実",
+      "zh": "树叶间的红色果实"
+    },
+    "숲바닥에서 시료를 살피는 연구원들": {
+      "en": "Researchers examining a sample on the forest floor",
+      "ja": "林床で試料を確かめる研究員たち",
+      "zh": "在林间地面查看样品的研究人员"
+    },
+    "바다로 이어지는 모래 오솔길": {
+      "en": "A sandy path leading to the sea",
+      "ja": "海へ続く砂の小道",
+      "zh": "通向大海的沙土小径"
+    },
+    "물 건너 우뚝 선 초록 산줄기": {
+      "en": "A green ridge rising across the water",
+      "ja": "水の向こうにそびえる緑の山並み",
+      "zh": "水对岸高耸的绿色山脊"
+    },
+    "파도 치는 해변의 보디보더": {
+      "en": "A bodyboarder on a surf beach",
+      "ja": "波打ち際のボディーボーダー",
+      "zh": "海浪沙滩上的趴板冲浪者"
+    },
+    "수평선으로 지는 해와 돛단배": {
+      "en": "The sun setting on the horizon with sailboats",
+      "ja": "水平線に沈む夕日と帆船",
+      "zh": "沉向地平线的落日与帆船"
+    },
+    "산허리에서 내려다본 청록빛 만": {
+      "en": "A turquoise bay seen from the mountainside",
+      "ja": "山腹から見下ろすターコイズ色の入り江",
+      "zh": "从山腰俯瞰的青绿色海湾"
+    },
+    "성 앞뜰의 큰 소나무": {
+      "en": "A great pine in the castle courtyard",
+      "ja": "城の前庭の大きな松",
+      "zh": "城堡前院的大松树"
+    },
+    "도고온천 본관 라이트업 포스터": {
+      "en": "A Dogo Onsen Main Building light-up poster",
+      "ja": "道後温泉本館ライトアップのポスター",
+      "zh": "道后温泉本馆灯光秀海报"
+    },
+    "나뭇가지로 테두리를 엮은 꽃단지": {
+      "en": "A flower bed ringed with woven branches",
+      "ja": "枝を編んで縁取った花壇",
+      "zh": "用树枝编成边圈的圆形花坛"
+    },
+    "줄기에 매달린 마른 꼬투리": {
+      "en": "Dried pods hanging from the stems",
+      "ja": "茎にぶら下がる乾いた莢",
+      "zh": "垂挂在茎上的干枯荚果"
+    },
+    "연못을 가로지르는 나무 산책로": {
+      "en": "A boardwalk crossing the pond",
+      "ja": "池を渡る木道",
+      "zh": "横跨池塘的木栈道"
+    },
+    "정원의 아치교": {
+      "en": "An arched bridge in the garden",
+      "ja": "庭園のアーチ橋",
+      "zh": "庭园中的拱桥"
+    },
+    "전망대에서의 스케치": {
+      "en": "Sketching at the lookout",
+      "ja": "展望台でのスケッチ",
+      "zh": "在观景台写生"
+    },
+    "비행기에서 본 설산과 호수": {
+      "en": "Snowy mountains and a lake seen from the air",
+      "ja": "飛行機から見た雪山と湖",
+      "zh": "从飞机上看到的雪山与湖泊"
+    },
+    "푸른 강을 건너는 현수교": {
+      "en": "A suspension bridge over a blue-green river",
+      "ja": "青い川に架かるつり橋",
+      "zh": "横跨碧绿河流的吊桥"
+    },
+    "김이 오르는 지열 계곡": {
+      "en": "A steaming geothermal valley",
+      "ja": "湯気の立つ地熱の谷",
+      "zh": "升腾着蒸汽的地热山谷"
+    },
+    "숲속에서 사다리에 올라 큰 나무줄기에 센서를 고정하고, 다른 사람이 사다리를 잡아 주는 모습": {
+      "en": "One person on a ladder fixing a sensor to a tall tree trunk in the forest while another holds the ladder",
+      "ja": "森の中で脚立に上がって大木の幹にセンサーを固定し、別の人が脚立を支えている様子",
+      "zh": "在森林里有人登上梯子把传感器固定在粗树干上，另一人扶着梯子"
+    },
+    "붉은 껍질의 나무줄기에 금속 브래킷으로 매단 흰색 소형 기록계": {
+      "en": "A small white logger hung by a metal bracket on the reddish bark of a tree",
+      "ja": "赤みがかった樹皮の幹に金属ブラケットで留められた白い小型記録計",
+      "zh": "用金属支架挂在红褐色树皮树干上的白色小型记录仪"
+    },
+    "푸른 하늘을 배경으로 우거진 나뭇잎 사이에 달린 붉은 열매와 노란 꽃": {
+      "en": "Red fruit and yellow blossoms hanging among dense leaves against a blue sky",
+      "ja": "青空を背に茂る葉の間に実る赤い実と黄色い花",
+      "zh": "以蓝天为背景、浓密树叶间挂着的红色果实与黄色花朵"
+    },
+    "숲바닥에 쪼그려 앉아 비닐봉지 속 시료를 함께 들여다보는 연구원들": {
+      "en": "Researchers crouching on the forest floor, looking together at a sample in a plastic bag",
+      "ja": "林床にしゃがみ込み、ビニール袋の中の試料を一緒にのぞき込む研究員たち",
+      "zh": "蹲在林间地面、一起查看塑料袋里样品的研究人员"
+    },
+    "무성한 해안 식물 사이 모래 오솔길 너머로 바다와 흰 돛단배가 보인다": {
+      "en": "A sandy path between lush coastal plants, with the sea and a white sailboat beyond",
+      "ja": "生い茂る海浜植物の間の砂の小道の向こうに海と白い帆船が見える",
+      "zh": "穿过茂密海岸植物的沙土小径尽头，可见大海与白色帆船"
+    },
+    "잔잔한 물 건너로 병풍처럼 펼쳐진 초록 산줄기와 그 아래 야자수 숲": {
+      "en": "A green ridge spreading like a folding screen across calm water, with a palm grove below",
+      "ja": "静かな水の向こうに屏風のように広がる緑の山並みと、その下のヤシの林",
+      "zh": "平静水面对岸如屏风般展开的绿色山脊及其下方的棕榈林"
+    },
+    "하얀 파도가 밀려오는 해변에서 노란 보디보드를 들고 물가로 걸어가는 사람": {
+      "en": "A person walking toward the water carrying a yellow bodyboard as white waves roll onto the beach",
+      "ja": "白い波が打ち寄せる浜辺で、黄色いボディーボードを持って水際へ歩く人",
+      "zh": "在白浪涌上的海滩上，提着黄色趴板走向水边的人"
+    },
+    "수평선 너머로 지는 해와 잔물결 위로 떠 있는 돛단배들": {
+      "en": "The sun sinking beyond the horizon and sailboats resting on the ripples",
+      "ja": "水平線の彼方へ沈む夕日と、さざ波に浮かぶ帆船たち",
+      "zh": "沉入地平线的夕阳与浮在细波上的帆船"
+    },
+    "가파른 초록 산허리에서 내려다본 청록빛 만과 검은 바위 해안, 모래사장": {
+      "en": "A turquoise bay, black rocky shore and sandy beach seen from a steep green mountainside",
+      "ja": "切り立った緑の山腹から見下ろしたターコイズ色の入り江と黒い岩の海岸、砂浜",
+      "zh": "从陡峭的绿色山腰俯瞰的青绿色海湾、黑色岩石海岸与沙滩"
+    },
+    "성곽 앞뜰에 잘 다듬어져 서 있는 큰 소나무와 그 뒤로 줄 서 있는 사람들": {
+      "en": "A large, carefully pruned pine standing in the castle courtyard, with people queuing behind it",
+      "ja": "城の前庭に手入れよく立つ大きな松と、その向こうに列を作る人々",
+      "zh": "精心修剪的大松树伫立在城堡前院，后面排着队的人群"
+    },
+    "유리 진열창 안에 붙어 있는 '道後 REBORN' 도고온천 본관 라이트업 포스터": {
+      "en": "A '道後 REBORN' Dogo Onsen Main Building light-up poster pasted inside a glass display case",
+      "ja": "ガラスケースの中に貼られた「道後 REBORN」道後温泉本館ライトアップのポスター",
+      "zh": "贴在玻璃橱窗内的“道後 REBORN”道后温泉本馆灯光秀海报"
+    },
+    "하얗게 마른 나뭇가지로 둥근 테두리를 엮은 꽃단지에 분홍과 보라 꽃이 피어 있다": {
+      "en": "Pink and purple flowers bloom in a flower bed edged with a round ring of pale dried branches",
+      "ja": "白く乾いた枝で丸い縁を編んだ花壇に、ピンクと紫の花が咲いている",
+      "zh": "以泛白干枝编成圆形边圈的花坛里，开着粉色与紫色的花"
+    },
+    "대나무 같은 줄기 끝에 마른 꼬투리와 씨방이 매달린 근접 사진": {
+      "en": "A close-up of dried pods and seed cases dangling from bamboo-like stems",
+      "ja": "竹のような茎の先に乾いた莢と子房がぶら下がる接写",
+      "zh": "竹状茎端垂挂着干枯荚果与子房的近景"
+    },
+    "붓꽃이 자란 연못 위로 지그재그로 놓인 나무 데크 산책로": {
+      "en": "A wooden boardwalk laid out in a zigzag over a pond where irises grow",
+      "ja": "アヤメが育つ池の上に、ジグザグに渡された木のデッキの散策路",
+      "zh": "在长有鸢尾的池塘上以之字形铺设的木栈道"
+    },
+    "소나무와 철쭉 사이로 아치형 다리가 놓인 일본식 정원과 그 뒤 건물": {
+      "en": "A Japanese-style garden with an arched bridge among pines and azaleas, and a building behind",
+      "ja": "松とツツジの間にアーチ形の橋が架かる日本庭園と、その奥の建物",
+      "zh": "松树与杜鹃之间架着拱桥的日式庭园及其后的建筑"
+    },
+    "초록 난간이 있는 산 전망대에 앉아 스케치북에 그림을 그리는 사람": {
+      "en": "A person sitting at a mountain lookout with green railings, drawing in a sketchbook",
+      "ja": "緑の手すりのある山の展望台に座り、スケッチブックに絵を描く人",
+      "zh": "坐在绿色栏杆的山上观景台、在速写本上画画的人"
+    },
+    "구름 위로 솟은 눈 덮인 산봉우리와 그 너머로 펼쳐진 푸른 호수와 들판": {
+      "en": "A snow-capped peak rising above the clouds, with a blue lake and plains stretching beyond",
+      "ja": "雲の上にそびえる雪をかぶった山頂と、その向こうに広がる青い湖と平野",
+      "zh": "耸立于云层之上的雪峰，以及其远方延展的蓝色湖泊与平原"
+    },
+    "위에서 내려다본 청록빛 강과 강을 가로지르는 다리, 강가의 계단": {
+      "en": "A blue-green river seen from above, with a bridge crossing it and steps along the bank",
+      "ja": "上から見下ろした青緑の川と川を渡る橋、川辺の階段",
+      "zh": "从高处俯瞰的青绿色河流、横跨河流的桥与河岸的阶梯"
+    },
+    "고사리와 수풀 사이로 증기가 피어오르는 계곡과 멀리 보이는 다리": {
+      "en": "Steam rising among ferns and shrubs in a valley, with a bridge visible in the distance",
+      "ja": "シダや茂みの間から湯気が立ちのぼる谷と、遠くに見える橋",
+      "zh": "蕨类与灌木间蒸汽升腾的山谷和远处可见的桥"
+    },
     "김건우 교수": {
       "en": "Professor Geonwoo Kim",
       "ja": "金建佑教授",
