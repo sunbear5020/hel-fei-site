@@ -3846,6 +3846,81 @@ window.FEI_I18N_DATA = {
       "en": "Slide 10",
       "ja": "スライド10",
       "zh": "幻灯片10"
+    },
+    "숲의 향과 공기": {
+      "en": "the scent and air of the forest",
+      "ja": "森の香りと空気",
+      "zh": "森林的香气与空气"
+    },
+    "휘발성 물질을 측정해 향의 지도를 그립니다.": {
+      "en": "We measure volatile compounds to map the scents of the forest.",
+      "ja": "揮発性物質を測定し、香りの地図を描きます。",
+      "zh": "测量挥发性物质，绘制香气地图。"
+    },
+    "걷는 속도와 머무는 시간": {
+      "en": "walking speed and time spent",
+      "ja": "歩く速さと滞在時間",
+      "zh": "步行的速度与停留的时间"
+    },
+    "이동 궤적에서 이용 강도를 읽습니다.": {
+      "en": "We read intensity of use from movement trajectories.",
+      "ja": "移動の軌跡から利用の強度を読み取ります。",
+      "zh": "从移动轨迹中读出利用强度。"
+    },
+    "물가와 그늘의 온도": {
+      "en": "the temperature of watersides and shade",
+      "ja": "水辺と木陰の温度",
+      "zh": "水边与树荫的温度"
+    },
+    "미세한 환경 차이가 몸에 닿는 방식을 봅니다.": {
+      "en": "We look at how subtle environmental differences reach the body.",
+      "ja": "わずかな環境の違いが体に届く様子を見ます。",
+      "zh": "观察细微的环境差异如何作用于身体。"
+    },
+    "겨울 숲의 고요": {
+      "en": "the stillness of the winter forest",
+      "ja": "冬の森の静けさ",
+      "zh": "冬日森林的静谧"
+    },
+    "계절마다 달라지는 자극을 비교합니다.": {
+      "en": "We compare the stimuli that change with each season.",
+      "ja": "季節ごとに変わる刺激を比べます。",
+      "zh": "比较随季节变化的刺激。"
+    },
+    "사람과 자연의 거리": {
+      "en": "the distance between people and nature",
+      "ja": "人と自然の距離",
+      "zh": "人与自然之间的距离"
+    },
+    "가까워질수록 건강해지는 조건을 찾습니다.": {
+      "en": "We look for the conditions under which closeness to nature makes us healthier.",
+      "ja": "近づくほど健康になれる条件を探します。",
+      "zh": "寻找越亲近自然就越健康的条件。"
+    },
+    "11번 슬라이드": {
+      "en": "Slide 11",
+      "ja": "スライド11",
+      "zh": "幻灯片11"
+    },
+    "12번 슬라이드": {
+      "en": "Slide 12",
+      "ja": "スライド12",
+      "zh": "幻灯片12"
+    },
+    "13번 슬라이드": {
+      "en": "Slide 13",
+      "ja": "スライド13",
+      "zh": "幻灯片13"
+    },
+    "14번 슬라이드": {
+      "en": "Slide 14",
+      "ja": "スライド14",
+      "zh": "幻灯片14"
+    },
+    "15번 슬라이드": {
+      "en": "Slide 15",
+      "ja": "スライド15",
+      "zh": "幻灯片15"
     }
   },
   "html": {
