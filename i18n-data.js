@@ -192,10 +192,15 @@ window.FEI_I18N_DATA = {
       "ja": "癒しの森",
       "zh": "疗愈林"
     },
-    "숲결 프로토타입 평가 대상": {
-      "en": "Rated in the Soopgyeol prototype",
-      "ja": "スプキョル試作の評価対象",
-      "zh": "Soopgyeol 原型评估对象"
+    "산림복지시설": {
+      "en": "Forest welfare facilities",
+      "ja": "森林福祉施設",
+      "zh": "森林福利设施"
+    },
+    "숲결 추천 대상 · 상세 프로필 12곳": {
+      "en": "Recommended in Soopgyeol · 12 detailed profiles",
+      "ja": "スプキョル推薦対象・詳細プロフィール12か所",
+      "zh": "Soopgyeol 推荐对象·详细资料12处"
     },
     "학술 논문": {
       "en": "Peer-reviewed papers",
@@ -912,20 +917,20 @@ window.FEI_I18N_DATA = {
       "ja": "市民のための森林癒し試作サービス",
       "zh": "面向公众的森林疗愈原型服务"
     },
-    "기상환경 · 지역환경 · 임상도 · 치유목적, 네 개의 축으로 전국 12곳 치유의 숲을 평가해 지금 조건에 가장 잘 맞는 숲과 프로그램을 제안하는 대국민 프로토타입입니다. 같은 숲이라도 기온과 미세먼지, 이동 거리에 따라 순위가 달라지고, 기상이 나빠지면 실내 프로그램으로 자동 전환됩니다.": {
-      "en": "A public prototype that scores 12 healing forests across the country on four axes — weather, local environment, stand type and healing purpose — and suggests the forest and programme that fit today's conditions best. The same forest can rank differently with temperature, particulate levels and travel distance, and when the weather turns it switches automatically to indoor programmes.",
-      "ja": "気象環境・地域環境・林況図・癒しの目的という四つの軸で全国12か所の癒しの森を評価し、いまの条件に最も合う森とプログラムを提案する国民向け試作サービスです。同じ森でも気温・微粒子・移動距離によって順位は変わり、天候が悪化すると屋内プログラムへ自動的に切り替わります。",
-      "zh": "以气象环境、地域环境、林相图、疗愈目的四个支轴评价全国12处疗愈林，推荐最符合当下条件的森林与项目的公众原型服务。同一片森林，也会因气温、颗粒物和出行距离而排名不同；天气转差时会自动切换为室内项目。"
+    "기상환경 · 지역환경 · 임상도 · 치유목적, 네 개의 축으로 전국 국공립 산림복지시설 218곳을 평가해 지금 조건에 가장 잘 맞는 숲과 프로그램을 제안하는 대국민 프로토타입입니다. 같은 숲이라도 기온과 미세먼지, 이동 거리에 따라 순위가 달라지고, 기상이 나빠지면 실내 프로그램으로 자동 전환됩니다. v0.9는 ECMWF 51멤버 앙상블로 7일 적합 확률을 계산하고, 추천 대상을 치유의 숲 12곳에서 국공립 산림복지시설 218곳(산림치유원·치유의숲·숲체원·자연휴양림)으로 넓혔습니다.": {
+      "en": "A public prototype that scores 218 national and public forest welfare facilities across the country on four axes — weather, local environment, stand type and healing purpose — and suggests the forest and programme that fit today's conditions best. The same forest can rank differently with temperature, particulate levels and travel distance, and when the weather turns it switches automatically to indoor programmes. v0.9 computes a 7-day fit probability from a 51-member ECMWF ensemble and widens the candidate pool from 12 healing forests to 218 national and public facilities (forest healing centres, healing forests, forest centres and recreational forests).",
+      "ja": "気象環境・地域環境・林況図・癒しの目的という四つの軸で、全国の国公営森林福祉施設218か所を評価し、いまの条件に最も合う森とプログラムを提案する国民向け試作サービスです。同じ森でも気温・微粒子・移動距離によって順位は変わり、天候が悪化すると屋内プログラムへ自動的に切り替わります。v0.9 は ECMWF の51メンバーアンサンブルで7日先までの適合確率を計算し、推薦対象を癒しの森12か所から国公営森林福祉施設218か所（森林癒しセンター・癒しの森・森の館・自然休養林）に広げました。",
+      "zh": "以气象环境、地域环境、林相图、疗愈目的四个支轴评价全国218处国立与公立森林福利设施，推荐最符合当下条件的森林与项目的公众原型服务。同一片森林，也会因气温、颗粒物和出行距离而排名不同；天气转差时会自动切换为室内项目。v0.9 使用 ECMWF 51 成员集合计算 7 天适配概率，并将推荐范围从 12 处疗愈林扩大到 218 处国立与公立森林福利设施（森林疗愈中心、疗愈林、森林会馆、自然休养林）。"
     },
     "평가 대상": {
       "en": "Coverage",
       "ja": "評価対象",
       "zh": "评估范围"
     },
-    "전국 치유의 숲 12곳 · 등록 프로그램 37개": {
-      "en": "12 healing forests nationwide · 37 registered programmes",
-      "ja": "全国の癒しの森12か所・登録プログラム37件",
-      "zh": "全国12处疗愈林·已登记项目37个"
+    "국공립 산림복지시설 218곳(상세 프로필 12곳 + 공공데이터 206곳) · 등록 프로그램 37개": {
+      "en": "218 national and public forest welfare facilities (12 detailed profiles + 206 from open data) · 37 registered programmes",
+      "ja": "国公営森林福祉施設218か所（詳細プロフィール12か所＋公開データ206か所）・登録プログラム37件",
+      "zh": "218处国立与公立森林福利设施（详细资料12处＋公开数据206处）·已登记项目37个"
     },
     "점수 모델": {
       "en": "Scoring model",
@@ -937,10 +942,10 @@ window.FEI_I18N_DATA = {
       "ja": "連携データ",
       "zh": "关联数据"
     },
-    "산림청 숲나들e · 임상도 · 기상청 단기예보 · 에어코리아": {
-      "en": "Korea Forest Service Soopnadeul-e · stand maps · KMA short-range forecast · AirKorea",
-      "ja": "山林庁スプナドゥレ・林況図・気象庁短期予報・エアコリア",
-      "zh": "山林厅 Soopnadeul-e·林相图·气象厅短期预报·AirKorea"
+    "산림청 숲나들e · 임상도 · 기상청 단기예보 · 에어코리아 · Open-Meteo ECMWF 앙상블(51멤버)": {
+      "en": "Korea Forest Service Soopnadeul-e · stand maps · KMA short-range forecast · AirKorea · Open-Meteo ECMWF ensemble (51 members)",
+      "ja": "山林庁スプナドゥレ・林況図・気象庁短期予報・エアコリア・Open-Meteo ECMWF アンサンブル（51メンバー）",
+      "zh": "山林厅 Soopnadeul-e·林相图·气象厅短期预报·AirKorea·Open-Meteo ECMWF 集合（51成员）"
     },
     "프로토타입 체험하기": {
       "en": "Open the prototype",
@@ -3236,6 +3241,76 @@ window.FEI_I18N_DATA = {
       "en": "Mixed models (intercept · slope) · crossover (period · carry-over · treatment) · KR/EN",
       "ja": "混合効果モデル（切片・傾き）・クロスオーバー（時期・持ち越し・処理効果）・KR/EN",
       "zh": "混合效应模型（截距·斜率）·交叉设计（时期·延续·处理效应）·KR/EN"
+    },
+    "인용 복사": {
+      "en": "Cite",
+      "ja": "引用をコピー",
+      "zh": "复制引用"
+    },
+    "APA 형식으로 인용 복사": {
+      "en": "Copy APA citation",
+      "ja": "APA形式で引用をコピー",
+      "zh": "复制 APA 格式引用"
+    },
+    "복사됨 ✓": {
+      "en": "Copied ✓",
+      "ja": "コピーしました ✓",
+      "zh": "已复制 ✓"
+    },
+    "APA 인용을 복사했습니다": {
+      "en": "APA citation copied",
+      "ja": "APA 引用をコピーしました",
+      "zh": "已复制 APA 引用"
+    },
+    "복사하지 못했습니다. 인용문을 직접 선택해 주세요": {
+      "en": "Could not copy. Please select the citation text directly.",
+      "ja": "コピーできませんでした。引用文を直接選択してください。",
+      "zh": "复制失败。请直接选择引用文本。"
+    },
+    "상태별로 연구과제 보기": {
+      "en": "View research projects by status",
+      "ja": "研究課題を状態別に表示",
+      "zh": "按状态查看研究课题"
+    },
+    "선택한 조건에 맞는 연구과제가 없습니다.": {
+      "en": "No research projects match the selected filters.",
+      "ja": "選択した条件に合う研究課題がありません。",
+      "zh": "没有符合所选条件的研究课题。"
+    },
+    "맨 위로 이동": {
+      "en": "Back to top",
+      "ja": "ページの先頭へ戻る",
+      "zh": "回到顶部"
+    },
+    "숲결을 새 창에서 체험하기": {
+      "en": "Try Soopgyeol in a new window",
+      "ja": "スプキョルを新しいウィンドウで体験する",
+      "zh": "在新窗口中体验 Soopgyeol"
+    },
+    "숲결 프로토타입을 새 창에서 열기": {
+      "en": "Open the Soopgyeol prototype in a new window",
+      "ja": "スプキョルの試作サービスを新しいウィンドウで開く",
+      "zh": "在新窗口中打开 Soopgyeol 原型服务"
+    },
+    "HEARTMETRIC 워크벤치를 새 창에서 열기": {
+      "en": "Open the HEARTMETRIC workbench in a new window",
+      "ja": "HEARTMETRIC ワークベンチを新しいウィンドウで開く",
+      "zh": "在新窗口中打开 HEARTMETRIC 工作台"
+    },
+    "OLFACTRA 워크벤치를 새 창에서 열기": {
+      "en": "Open the OLFACTRA workbench in a new window",
+      "ja": "OLFACTRA ワークベンチを新しいウィンドウで開く",
+      "zh": "在新窗口中打开 OLFACTRA 工作台"
+    },
+    "GAZERA 워크벤치를 새 창에서 열기": {
+      "en": "Open the GAZERA workbench in a new window",
+      "ja": "GAZERA ワークベンチを新しいウィンドウで開く",
+      "zh": "在新窗口中打开 GAZERA 工作台"
+    },
+    "Live · v0.9.2": {
+      "en": "Live · v0.9.2",
+      "ja": "公開中 · v0.9.2",
+      "zh": "已上线 · v0.9.2"
     }
   },
   "html": {

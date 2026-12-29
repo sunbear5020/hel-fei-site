@@ -175,7 +175,7 @@
     });
   }
 
-  /* ---------- Active section in navigation ---------- */
+  /* ---------- Scroll UI: progress bar · active nav · back to top ---------- */
 
   var navLinks = Array.prototype.slice.call(doc.querySelectorAll(".nav > a")).filter(function (link) {
     return (link.getAttribute("href") || "").charAt(0) === "#";
@@ -186,21 +186,57 @@
     })
     .filter(Boolean);
 
-  if (sections.length && "IntersectionObserver" in window) {
-    var spy = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          var id = entry.target.id;
-          navLinks.forEach(function (link) {
-            link.classList.toggle("is-active", link.getAttribute("href") === "#" + id);
-          });
-        });
-      },
-      { rootMargin: "-45% 0px -50% 0px", threshold: 0 }
-    );
-    sections.forEach(function (section) {
-      spy.observe(section);
+  var progressBar = doc.querySelector(".scroll-progress span");
+  var toTopBtn = doc.getElementById("toTop");
+  var scrollFrame = null;
+
+  function updateScrollUI() {
+    scrollFrame = null;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var rootEl = doc.documentElement;
+    var max = rootEl.scrollHeight - window.innerHeight;
+    var ratio = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+    if (progressBar) progressBar.style.transform = "scaleX(" + ratio.toFixed(4) + ")";
+    if (toTopBtn) toTopBtn.classList.toggle("is-visible", y > 640);
+
+    var activeId = null;
+    if (sections.length) {
+      var probe = y + (header ? header.offsetHeight : 0) + window.innerHeight * 0.3;
+      for (var i = 0; i < sections.length; i += 1) {
+        var top = sections[i].getBoundingClientRect().top + y;
+        if (top <= probe) activeId = sections[i].id;
+      }
+      if (max > 0 && y >= max - 2) activeId = sections[sections.length - 1].id;
+    }
+    navLinks.forEach(function (link) {
+      var on = !!activeId && link.getAttribute("href") === "#" + activeId;
+      link.classList.toggle("is-active", on);
+      if (on) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+  }
+
+  function requestScrollUI() {
+    if (scrollFrame != null) return;
+    scrollFrame = window.requestAnimationFrame(updateScrollUI);
+  }
+
+  window.addEventListener("scroll", requestScrollUI, { passive: true });
+  window.addEventListener("resize", requestScrollUI);
+  window.addEventListener("load", requestScrollUI);
+  updateScrollUI();
+
+  if (toTopBtn) {
+    toTopBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      var brand = doc.querySelector(".brand");
+      if (brand && typeof brand.focus === "function") {
+        try {
+          brand.focus({ preventScroll: true });
+        } catch (err) {
+          brand.focus();
+        }
+      }
     });
   }
 
@@ -295,6 +331,9 @@
     var yearButtons = Array.prototype.slice.call(
       doc.querySelectorAll(config.filterSelector)
     );
+    var statusButtons = config.statusSelector
+      ? Array.prototype.slice.call(doc.querySelectorAll(config.statusSelector))
+      : [];
     var items = [];
     lists.forEach(function (list) {
       if (!list) return;
@@ -306,7 +345,7 @@
     });
     if (!input || !items.length) return;
 
-    var state = { year: "all", query: "" };
+    var state = { year: "all", query: "", status: "all" };
 
     function indexItems() {
       items.forEach(function (li) {
@@ -328,8 +367,12 @@
 
       items.forEach(function (li) {
         var inYear = state.year === "all" || li.getAttribute("data-year") === state.year;
-        if (inYear) yearTotal += 1;
-        var ok = inYear && (!terms.length || matchesTerms(li.__searchIndex || "", terms));
+        var inStatus =
+          state.status === "all" ||
+          li.getAttribute(config.statusAttr || "data-status") === state.status;
+        var inFilter = inYear && inStatus;
+        if (inFilter) yearTotal += 1;
+        var ok = inFilter && (!terms.length || matchesTerms(li.__searchIndex || "", terms));
         if (ok) {
           li.removeAttribute("hidden");
           shown += 1;
@@ -343,12 +386,22 @@
       if (emptyEl) emptyEl.hidden = shown !== 0;
       if (emptyMsg && shown === 0) {
         emptyMsg.textContent = T(
-          state.query ? config.emptyQuery.replace("{q}", state.query) : config.emptyYear
+          state.query
+            ? config.emptyQuery.replace("{q}", state.query)
+            : state.status !== "all" && config.emptyStatus
+            ? config.emptyStatus
+            : config.emptyYear
         );
       }
 
       yearButtons.forEach(function (btn) {
         var on = btn.getAttribute("data-year") === state.year;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+
+      statusButtons.forEach(function (btn) {
+        var on = btn.getAttribute("data-status") === state.status;
         btn.classList.toggle("is-active", on);
         btn.setAttribute("aria-pressed", on ? "true" : "false");
       });
@@ -397,6 +450,7 @@
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
         state.year = "all";
+        state.status = "all";
         setQuery("");
         input.focus();
       });
@@ -404,6 +458,12 @@
     yearButtons.forEach(function (btn) {
       btn.addEventListener("click", function () {
         state.year = btn.getAttribute("data-year");
+        refresh();
+      });
+    });
+    statusButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.status = btn.getAttribute("data-status");
         refresh();
       });
     });
@@ -434,9 +494,114 @@
     extraListId: "projectPastItems",
     hideEmptyPast: true,
     filterSelector: ".project-filter .project-filter-btn",
+    statusSelector: ".project-status-filter .project-status-btn",
     unit: "건",
     emptyQuery: "‘{q}’와 일치하는 연구과제가 없습니다.",
-    emptyYear: "이 연도의 연구과제가 없습니다."
+    emptyYear: "이 연도의 연구과제가 없습니다.",
+    emptyStatus: "선택한 조건에 맞는 연구과제가 없습니다."
+  });
+
+  /* =========================================================
+     APA citation copy
+     The citation is built from each item's own markup, so the
+     list stays the single source of truth: authors · venue
+     come from .pub-meta, year from .pub-year, title from
+     .pub-title and the link from .pub-doi.
+     ========================================================= */
+
+  function apaInitials(part) {
+    return part.replace(/\.(?=[A-Za-z])/g, ". ").replace(/\s+/g, " ").trim();
+  }
+
+  function apaPerson(name) {
+    var text = String(name || "").trim();
+    if (!text) return "";
+    if (/[\uac00-\ud7a3]/.test(text)) return text;
+    var gap = text.lastIndexOf(" ");
+    if (gap < 1) return text;
+    var surname = text.slice(0, gap).trim();
+    var initials = text.slice(gap + 1).trim();
+    if (!/^[A-Z]\.(-?[A-Z]\.)*$/.test(initials)) return text;
+    return surname + ", " + apaInitials(initials);
+  }
+
+  function apaAuthors(raw) {
+    var text = String(raw || "").replace(/\s+/g, " ").trim();
+    if (!text) return "";
+    var etal = /\s외$/.test(text);
+    if (etal) text = text.replace(/\s외$/, "");
+    var korean = /[\uac00-\ud7a3]/.test(text);
+    var people = text.split(",").map(apaPerson).filter(Boolean);
+    if (!people.length) return "";
+    var out;
+    if (people.length === 1) out = people[0];
+    else if (korean || etal) out = people.join(", ");
+    else out = people.slice(0, -1).join(", ") + ", & " + people[people.length - 1];
+    if (etal) out += korean ? " 외." : ", et al.";
+    return out;
+  }
+
+  function citationOf(item) {
+    if (!item) return "";
+    var titleEl = item.querySelector(".pub-title");
+    var metaEl = item.querySelector(".pub-meta");
+    var yearEl = item.querySelector(".pub-year");
+    var linkEl = item.querySelector(".pub-doi");
+    if (!titleEl || !metaEl) return "";
+    var metaClone = metaEl.cloneNode(true);
+    Array.prototype.slice
+      .call(metaClone.querySelectorAll(".badge, .pub-cites"))
+      .forEach(function (node) {
+        if (node.parentNode) node.parentNode.removeChild(node);
+      });
+    var metaText = (metaClone.textContent || "").replace(/\s+/g, " ").trim();
+    var sep = metaText.indexOf(" · ");
+    var authorsRaw = sep >= 0 ? metaText.slice(0, sep) : "";
+    var source = (sep >= 0 ? metaText.slice(sep + 3) : metaText).trim();
+    var title = (titleEl.textContent || "").replace(/\s+/g, " ").trim();
+    var year = yearEl ? (yearEl.textContent || "").trim() : "";
+    var url = linkEl && linkEl.href ? linkEl.href : "";
+    var authors = apaAuthors(authorsRaw);
+    var sentence = "";
+    if (authors) sentence += authors + " ";
+    sentence += "(" + year + "). " + title;
+    if (!/[.?!]$/.test(title)) sentence += ".";
+    if (source) sentence += " " + source + (/[.]$/.test(source) ? "" : ".");
+    if (url) sentence += " " + url;
+    return sentence.replace(/\s+/g, " ").trim();
+  }
+
+  var citeTimers = new WeakMap();
+
+  function resetCite(btn) {
+    if (!btn) return;
+    var timer = citeTimers.get(btn);
+    if (timer) window.clearTimeout(timer);
+    citeTimers.delete(btn);
+    btn.classList.remove("is-copied");
+    btn.textContent = T("인용 복사");
+  }
+
+  doc.addEventListener("click", function (event) {
+    var btn = event.target.closest ? event.target.closest(".pub-cite") : null;
+    if (!btn) return;
+    var citation = citationOf(btn.closest("li"));
+    if (!citation) return;
+    copyText(
+      citation,
+      T("APA 인용을 복사했습니다"),
+      T("복사하지 못했습니다. 인용문을 직접 선택해 주세요")
+    );
+    btn.classList.add("is-copied");
+    btn.textContent = T("복사됨 ✓");
+    var timer = citeTimers.get(btn);
+    if (timer) window.clearTimeout(timer);
+    citeTimers.set(
+      btn,
+      window.setTimeout(function () {
+        resetCite(btn);
+      }, 1800)
+    );
   });
 
   /* ---------- Media type filter ---------- */
@@ -1312,6 +1477,7 @@
       controller.reindex();
       controller.refresh();
     });
+    Array.prototype.slice.call(doc.querySelectorAll(".pub-cite.is-copied")).forEach(resetCite);
     if (dialog && dialog.open) updateComposer();
   });
 })();

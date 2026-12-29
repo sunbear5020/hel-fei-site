@@ -713,3 +713,31 @@ EXTRA += [
      "混合効果モデル（切片・傾き）・クロスオーバー（時期・持ち越し・処理効果）・KR/EN",
      "混合效应模型（截距·斜率）·交叉设计（时期·延续·处理效应）·KR/EN"),
 ]
+
+EXTRA += [
+    # ---- 2026-12-29 UX upgrade: APA citation copy · project status filter · scroll UI ----
+    ("인용 복사", "Cite", "引用をコピー", "复制引用"),
+    ("APA 형식으로 인용 복사", "Copy APA citation", "APA形式で引用をコピー", "复制 APA 格式引用"),
+    ("복사됨 ✓", "Copied ✓", "コピーしました ✓", "已复制 ✓"),
+    ("APA 인용을 복사했습니다", "APA citation copied", "APA 引用をコピーしました", "已复制 APA 引用"),
+    ("복사하지 못했습니다. 인용문을 직접 선택해 주세요",
+     "Could not copy. Please select the citation text directly.",
+     "コピーできませんでした。引用文を直接選択してください。",
+     "复制失败。请直接选择引用文本。"),
+    ("상태별로 연구과제 보기", "View research projects by status", "研究課題を状態別に表示", "按状态查看研究课题"),
+    ("선택한 조건에 맞는 연구과제가 없습니다.",
+     "No research projects match the selected filters.",
+     "選択した条件に合う研究課題がありません。",
+     "没有符合所选条件的研究课题。"),
+    ("맨 위로 이동", "Back to top", "ページの先頭へ戻る", "回到顶部"),
+    ("숲결을 새 창에서 체험하기", "Try Soopgyeol in a new window", "スプキョルを新しいウィンドウで体験する", "在新窗口中体验 Soopgyeol"),
+    ("숲결 프로토타입을 새 창에서 열기", "Open the Soopgyeol prototype in a new window",
+     "スプキョルの試作サービスを新しいウィンドウで開く", "在新窗口中打开 Soopgyeol 原型服务"),
+    ("HEARTMETRIC 워크벤치를 새 창에서 열기", "Open the HEARTMETRIC workbench in a new window",
+     "HEARTMETRIC ワークベンチを新しいウィンドウで開く", "在新窗口中打开 HEARTMETRIC 工作台"),
+    ("OLFACTRA 워크벤치를 새 창에서 열기", "Open the OLFACTRA workbench in a new window",
+     "OLFACTRA ワークベンチを新しいウィンドウで開く", "在新窗口中打开 OLFACTRA 工作台"),
+    ("GAZERA 워크벤치를 새 창에서 열기", "Open the GAZERA workbench in a new window",
+     "GAZERA ワークベンチを新しいウィンドウで開く", "在新窗口中打开 GAZERA 工作台"),
+    ("Live · v0.9.2", "Live · v0.9.2", "公開中 · v0.9.2", "已上线 · v0.9.2"),
+]
