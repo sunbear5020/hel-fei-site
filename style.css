@@ -2832,3 +2832,6 @@ body { background: #fff; }
 .stat-band .stat-body em { color: rgba(245,244,239,.55); }
 .stat-band .stat + .stat { border-left-color: rgba(245,244,239,.16); }
 .site-footer { background: #000; }
+.gallery { background: #111; color: #f5f4ef; }
+.gallery .display, .gallery h2, .gallery h3 { color: #fff; }
+.gallery p, .gallery li { color: rgba(245,244,239,.78); }
