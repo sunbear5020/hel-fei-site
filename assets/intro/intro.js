@@ -3,7 +3,7 @@
    - Overlay only: never touches the page content or SEO markup.
    - Sound is on by default: the opening play() runs at once, and if
      the browser blocks it, the first gesture starts the music.
-   - Three original smooth-jazz tracks synthesized live with the
+   - Four original jazz tracks synthesized live with the
      WebAudio API (Rhodes-style chords, syncopated bass, light
      drums, soft melody — no audio files): a random one opens the
      visit, each track rotates to the next after a few loops, and
@@ -48,7 +48,12 @@
       [43,[55,59,62,66,69]], [40,[52,55,59,62,66]], [45,[57,60,64,67,71]], [38,[50,54,57,60,64]],
       [47,[59,62,66,69,73]], [40,[52,56,59,62,66]], [45,[57,60,64,67,71]], [38,[50,54,57,60,64]]],
       melody: [[0,74,2],[3,71,1],[4,69,2],[7,71,1],[8,72,3],[12,69,2],[14,67,2],[16,69,2],[19,66,1],[20,64,2],[24,62,3],[28,64,2],[30,66,2],
-               [32,67,2],[35,69,1],[36,71,2],[40,74,3],[44,72,2],[46,71,2],[48,69,3],[52,67,2],[56,64,4],[62,66,2]] }
+               [32,67,2],[35,69,1],[36,71,2],[40,74,3],[44,72,2],[46,71,2],[48,69,3],[52,67,2],[56,64,4],[62,66,2]] },
+    { num: "04", title: "Falling Leaves in G Minor", bpm: 92, bars: [
+      [45,[57,60,63,67,71]], [38,[54,57,60,63,66]], [43,[55,58,62,65,69]], [43,[55,58,62,65,69]],
+      [36,[48,51,55,58,62]], [41,[53,57,60,63,67]], [46,[58,62,65,69,72]], [39,[51,55,58,62,65]]],
+      melody: [[0,74,3],[4,70,2],[7,69,1],[8,66,4],[14,65,2],[16,67,3],[20,63,2],[24,62,3],[28,65,2],[30,67,2],
+               [32,70,3],[36,67,2],[40,65,3],[44,63,2],[46,62,2],[48,63,3],[52,65,2],[56,62,6]] }
   ];
   var trackIndex = Math.floor(Math.random() * TRACKS.length);
 
