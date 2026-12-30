@@ -334,9 +334,10 @@
           desc.textContent=slides[i].desc;
         }
         function play(){
-          if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+          clearInterval(timer);
           timer=setInterval(function(){show(i+1);},2000);
         }
+        document.addEventListener('visibilitychange',function(){if(!document.hidden)play();});
         dots.forEach(function(el){el.addEventListener('click',function(){clearInterval(timer);show(+el.dataset.slide);play();});});
         play();
       })();
