@@ -1142,10 +1142,10 @@ window.FEI_I18N_DATA = {
       "ja": "都市の森・森林癒し環境",
       "zh": "城市森林·森林疗愈环境"
     },
-    "고대 향의 역사와 후각 과학을 연결해 맞춤 향수 추천과 DIY 조향 가이드를 제공하고, GC-MS 조성표를 공개 분자 라이브러리에 매칭해 머무름 지수(RI)로 동정을 교차 검증하며, 같은 조성을 피부·공간·시향 세 노선으로 일괄 평가하는 플랫폼입니다. v0.5는 아코드를 버전별로 쌓고 이전 버전과의 원료·노트·3노선 안전 여유 차이를 비교하며, KR/EN 전환과 문헌 검증 산림 정유 성분 10종(53개 분자)을 더했습니다.": {
-      "en": "A platform that connects the history of ancient aromas with olfactory science to offer personalised fragrance recommendations and DIY blending guides, matches a GC-MS composition table against a public molecule library and cross-checks each identification with a literature retention index, and judges one concentrate on skin, ambient and scent-card routes at once. v0.5 adds a numbered accord version history with material, note and three-route safety diffs, a KR/EN toggle, and ten literature-verified forest essential-oil constituents (53 molecules).",
-      "ja": "古代の香りの歴史と嗅覚科学をつなぎ、パーソナルな香水の推薦とDIY調香ガイドを提供し、GC-MSの組成表を公開分子ライブラリに照合して文献の保持指数（RI）で同定を照合、同じ組成を皮膚・空間・匂い紙の三つの条件で一括評価するプラットフォームです。v0.5はアコードをバージョンごとに蓄積し、前のバージョンとの原料・ノート・3ルート安全余裕の差を比較できるようにし、KR/EN切替と文献検証済みの森林精油成分10種（53分子）を加えました。",
-      "zh": "连接古代香史与嗅觉科学，提供个性化香水推荐与DIY调香指南，将GC-MS组成表与公开分子库比对并用文献保留指数（RI）核对每一处鉴定，同时把同一组成在皮肤、空间与闻香纸三种条件下统一评估的平台。v0.5新增按版本保存香基的历史记录并可比较原料、香调与三条路线安全余量的差异，加入韩英切换以及10种经文献核实的森林精油成分（共53个分子）。"
+    "고대 향의 역사와 후각 과학을 연결해 맞춤 향수 추천과 DIY 조향 가이드를 제공하고, GC-MS 조성표를 공개 분자 라이브러리에 매칭해 머무름 지수(RI)로 동정을 교차 검증하며, 같은 조성을 피부·공간·시향 세 노선으로 일괄 평가하는 플랫폼입니다. v0.6은 부향률 0.5–40% 스윕으로 판정이 주의·초과로 전환되는 임계 부향률을 찾고 원료 1종 ±1%p 민감도를 계산하며, 부향률 곡선·노트 피라미드·GC-MS 프로파일을 출판용 그림(SVG·PNG·PDF)으로 내보내고 브라우저 워크벤치에 스윕 곡선과 민감도 표를 더했습니다.": {
+      "en": "A platform that connects the history of ancient aromas with olfactory science to offer personalised fragrance recommendations and DIY blending guides, matches a GC-MS composition table against a public molecule library and cross-checks each identification with a literature retention index, and judges one concentrate on skin, ambient and scent-card routes at once. v0.6 sweeps the fragrance load from 0.5–40% to find the loads where the verdict turns to caution or over ceiling, computes a one-material sensitivity (±1 pp), exports publication figures (load sweep, note pyramid, GC-MS profile; SVG · PNG · PDF) and adds the sweep curve and sensitivity table to the browser workbench.",
+      "ja": "古代の香りの歴史と嗅覚科学をつなぎ、パーソナルな香水の推薦とDIY調香ガイドを提供し、GC-MSの組成表を公開分子ライブラリに照合して文献の保持指数（RI）で同定を照合、同じ組成を皮膚・空間・匂い紙の三つの条件で一括評価するプラットフォームです。v0.6は香料濃度0.5–40%のスイープで判定が注意・超過に切り替わる臨界濃度を求め、原料1種±1%pの感度を計算し、濃度曲線・ノートピラミッド・GC-MSプロファイルを出版用の図（SVG・PNG・PDF）として書き出して、ウェブワークベンチにスイープ曲線と感度表を加えました。",
+      "zh": "连接古代香史与嗅觉科学，提供个性化香水推荐与DIY调香指南，将GC-MS组成表与公开分子库比对并用文献保留指数（RI）核对每一处鉴定，同时把同一组成在皮肤、空间与闻香纸三种条件下统一评估的平台。v0.6 通过 0.5–40% 加香量扫描找出判定转为注意或超限的临界加香量，计算单一原料 ±1%p 的敏感度，将加香量曲线、香调金字塔与 GC-MS 谱图导出为出版用图（SVG・PNG・PDF），并在网页工作台中加入扫描曲线与敏感度表。"
     },
     "구성 모듈": {
       "en": "Modules",
@@ -1162,10 +1162,10 @@ window.FEI_I18N_DATA = {
       "ja": "提供機能",
       "zh": "功能"
     },
-    "맞춤 향수 추천 · DIY 조향 가이드 · GC-MS 조성 분석 · 분자 탐색": {
-      "en": "Personalised recommendations · DIY blending guides · GC-MS composition analysis · molecular exploration",
-      "ja": "パーソナル香水の推薦・DIY調香ガイド・GC-MS組成分析・分子探索",
-      "zh": "个性化香水推荐·DIY调香指南·GC-MS组成分析·分子探索"
+    "맞춤 향수 추천 · DIY 조향 가이드 · GC-MS 조성 분석 · 부향률 스윕 · 원료 민감도 · 출판용 그림": {
+      "en": "Personalised recommendations · DIY blending guides · GC-MS composition analysis · load sweep · material sensitivity · publication figures",
+      "ja": "パーソナル香水の推薦・DIY調香ガイド・GC-MS組成分析・濃度スイープ・原料感度・出版用の図",
+      "zh": "个性化香水推荐·DIY调香指南·GC-MS组成分析·加香量扫描·原料敏感度·出版用图"
     },
     "Tobii에서 내보낸 원자료를 정제해 응시(Fixation) · 도약(Saccade) · 관심영역(AOI)을 정량분석하고, 히트맵과 스캔패스로 시각화하며, 장면의 환경요소를 색채·위치 규칙으로 분할해 시선과 매칭하는 연구용 독립 분석 소프트웨어입니다. v0.3은 Ambient/Focal K-계수와 시간창 분석으로 시청 중 주의 모드의 변화를 보여 주고, BCEA·NNI·스캔패스 유사도로 시선의 분산과 피험자 간 일치도를 함께 보고합니다. v0.4는 히트맵·스캔패스· 시간창 추이를 논문용 SVG·600 dpi PNG 그림으로 내보내고, 조건 비교마다 평균차· 효과크기의 95% 신뢰구간과 Holm 다중비교 보정 p를 함께 붙입니다. v0.5는 장면 요소 (식생·하늘·수면·인공 구조·토양·미분류) 분할과 시선–요소 매칭(area·dwell· attention_index), 외부 마스크(SAM·SegFormer) 연동, PDF·다국어 그림, 웹 KR/EN 전환을 더했습니다. From Gaze Data to Visual Intelligence.": {
       "en": "A standalone research tool that cleans raw data exported from Tobii, quantifies fixations, saccades and areas of interest, visualises them as heatmaps and scanpaths, and segments environmental elements of the stimulus by colour/position rules to match them with gaze. v0.3 tracks how attention shifts while viewing through the Ambient/Focal coefficient K and time-bin analysis, and reports gaze dispersion together with inter-subject agreement through BCEA, NNI and scanpath similarity. v0.4 exports the heatmap, scanpath and time-bin trends as publication-ready SVG and 600 dpi PNG figures, and attaches a 95% confidence interval for every mean difference and effect size together with a Holm-adjusted p across the comparison family. v0.5 adds scene-element segmentation (vegetation · sky · water · built · earth · unclassified) and gaze–element matching (area, dwell, attention_index), external masks (SAM · SegFormer), PDF and bilingual figures, and a KR/EN toggle in the web workbench. From Gaze Data to Visual Intelligence.",
